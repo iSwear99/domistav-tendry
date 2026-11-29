@@ -574,7 +574,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-11-28",
+  "nen_detail": "2026-11-29",
   "predmet": "stavba útulku pro psy a služebny Městské policie Pardubice v k.ú. Popkovice, která je navržena jako jednopodlažní, nepodsklepená a zastřešená plochou střechou. Půdorysné řešení objektu je ve tvaru mnohoúhelníku s prostorovým řešením ve tvaru několika kvádrů k sobě spojených. Sestava objektu vytváří ze třech stran krytý, částečně oplocený vnitřní dvůr.  Útulek bude doplněn oplocenými plochami se čtyřmi výběhovými loukami a drobným objektem pro umístění zahradní techniky."
  },
  {
@@ -15262,6 +15262,12 @@
     "vyloucen": false
    },
    {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false
+   },
+   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -15277,12 +15283,6 @@
     "nazev": "RWX, s.r.o.",
     "ico": "14235111",
     "cena": 650676.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
     "vyloucen": false
    },
    {
