@@ -1,14 +1,14 @@
 {
  "meta": {
-  "updated": "2026-11-23T19:08:08+00:00",
+  "updated": "2026-11-30T19:30:05+00:00",
   "months": [
    "2026-10",
    "2026-11"
   ],
   "backfill": false,
-  "linked": 471,
-  "high": 298,
-  "low": 173,
+  "linked": 478,
+  "high": 304,
+  "low": 174,
   "oblibene": 0,
   "errors": []
  },
@@ -1340,9 +1340,16 @@
    "date": "2025-09-29",
    "price": 19300000.0,
    "confidence": "high",
-   "amendments": [],
-   "amendments_count": 0,
-   "amendments_total": 0
+   "amendments": [
+    {
+     "id": "38112142",
+     "date": "2026-11-26",
+     "value": 19299629.71,
+     "url": "https://smlouvy.gov.cz/smlouva/40514794"
+    }
+   ],
+   "amendments_count": 1,
+   "amendments_total": 19299629.71
   },
   "rvz:RVZ2500141208": {
    "contract_id": "32919037",
@@ -2244,9 +2251,9 @@
   },
   "rvz:RVZ2500192054": {
    "contract_id": "33965853",
-   "url": "https://smlouvy.gov.cz/smlouva/40428585",
+   "url": "https://smlouvy.gov.cz/smlouva/40454409",
    "date": "2025-12-22",
-   "price": 18000872.14,
+   "price": 18089123.73,
    "confidence": "high",
    "amendments": [],
    "amendments_count": 0,
@@ -2855,9 +2862,16 @@
    "date": "2026-04-01",
    "price": 5720000.0,
    "confidence": "high",
-   "amendments": [],
-   "amendments_count": 0,
-   "amendments_total": 0
+   "amendments": [
+    {
+     "id": "38094438",
+     "date": "2026-11-24",
+     "value": 6390000.0,
+     "url": "https://smlouvy.gov.cz/smlouva/40496546"
+    }
+   ],
+   "amendments_count": 1,
+   "amendments_total": 6390000.0
   },
   "rvz:RVZ2600070380": {
    "contract_id": "35198833",
@@ -3078,9 +3092,9 @@
   },
   "rvz:RVZ2500085052": {
    "contract_id": "32374933",
-   "url": "https://smlouvy.gov.cz/smlouva/40426701",
+   "url": "https://smlouvy.gov.cz/smlouva/40454405",
    "date": "2025-08-22",
-   "price": 72850711.52,
+   "price": 72347401.03,
    "confidence": "high",
    "amendments": [],
    "amendments_count": 0,
@@ -4340,9 +4354,16 @@
    "date": "2026-08-25",
    "price": 1439605.39,
    "confidence": "high",
-   "amendments": [],
-   "amendments_count": 0,
-   "amendments_total": 0
+   "amendments": [
+    {
+     "id": "38067085",
+     "date": "2026-11-19",
+     "value": 264640.31,
+     "url": "https://smlouvy.gov.cz/smlouva/40468301"
+    }
+   ],
+   "amendments_count": 1,
+   "amendments_total": 264640.31
   },
   "rvz:RVZ2600120642": {
    "contract_id": "36961763",
@@ -4420,9 +4441,16 @@
    "date": "2026-09-03",
    "price": 1652700.0,
    "confidence": "high",
-   "amendments": [],
-   "amendments_count": 0,
-   "amendments_total": 0
+   "amendments": [
+    {
+     "id": "38138214",
+     "date": "2026-11-27",
+     "value": 172700.0,
+     "url": "https://smlouvy.gov.cz/smlouva/40541922"
+    }
+   ],
+   "amendments_count": 1,
+   "amendments_total": 172700.0
   },
   "rvz:RVZ2600120528": {
    "contract_id": "37827009",
@@ -4580,9 +4608,15 @@
      "date": "2026-10-09",
      "value": 154345.0,
      "url": "https://smlouvy.gov.cz/smlouva/39879373"
+    },
+    {
+     "id": "38138218",
+     "date": "2026-11-27",
+     "value": null,
+     "url": "https://smlouvy.gov.cz/smlouva/40541926"
     }
    ],
-   "amendments_count": 1,
+   "amendments_count": 2,
    "amendments_total": 154345.0
   },
   "rvz:RVZ2600113644": {
@@ -4810,9 +4844,9 @@
    "amendments_total": 0
   },
   "profil:sken-00216208:VZ-12268": {
-   "contract_id": "37556481",
-   "url": "https://smlouvy.gov.cz/smlouva/39937113",
-   "date": "2026-10-14",
+   "contract_id": "38090794",
+   "url": "https://smlouvy.gov.cz/smlouva/40492778",
+   "date": "2026-11-25",
    "price": null,
    "confidence": "low",
    "amendments": [],
@@ -5108,10 +5142,10 @@
    "amendments_total": 0
   },
   "rvz:RVZ2500067298": {
-   "contract_id": "37799737",
-   "url": "https://smlouvy.gov.cz/smlouva/40190533",
-   "date": "2026-10-30",
-   "price": 102780.0,
+   "contract_id": "38063653",
+   "url": "https://smlouvy.gov.cz/smlouva/40464789",
+   "date": "2026-11-18",
+   "price": 95600.0,
    "confidence": "low",
    "amendments": [],
    "amendments_count": 0,
@@ -5148,9 +5182,9 @@
    "amendments_total": 0
   },
   "rvz:RVZ2600116696": {
-   "contract_id": "37397009",
-   "url": "https://smlouvy.gov.cz/smlouva/39771389",
-   "date": "2026-10-02",
+   "contract_id": "38092402",
+   "url": "https://smlouvy.gov.cz/smlouva/40494462",
+   "date": "2026-11-25",
    "price": null,
    "confidence": "low",
    "amendments": [],
@@ -5248,20 +5282,10 @@
    "amendments_total": 0
   },
   "rvz:RVZ2500080854": {
-   "contract_id": "37479957",
-   "url": "https://smlouvy.gov.cz/smlouva/39857205",
-   "date": "2026-10-08",
-   "price": 1214244.88,
-   "confidence": "low",
-   "amendments": [],
-   "amendments_count": 0,
-   "amendments_total": 0
-  },
-  "rvz:RVZ2500074615": {
-   "contract_id": "37660214",
-   "url": "https://smlouvy.gov.cz/smlouva/40045154",
-   "date": "2026-10-20",
-   "price": 14202829.46,
+   "contract_id": "38125222",
+   "url": "https://smlouvy.gov.cz/smlouva/40528506",
+   "date": "2026-11-26",
+   "price": 908165.16,
    "confidence": "low",
    "amendments": [],
    "amendments_count": 0,
@@ -5660,7 +5684,7 @@
   },
   "rvz:RVZ2500227805": {
    "contract_id": "33919565",
-   "url": "https://smlouvy.gov.cz/smlouva/40182605",
+   "url": "https://smlouvy.gov.cz/smlouva/40460553",
    "date": "2025-12-18",
    "price": 9877171.33,
    "confidence": "high",
@@ -5797,6 +5821,86 @@
    "amendments": [],
    "amendments_count": 0,
    "amendments_total": 0
+  },
+  "rvz:RVZ2600117842": {
+   "contract_id": "37813485",
+   "url": "https://smlouvy.gov.cz/smlouva/40204777",
+   "date": "2026-11-03",
+   "price": 1648000.0,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "rvz:RVZ2600262286": {
+   "contract_id": "38078745",
+   "url": "https://smlouvy.gov.cz/smlouva/40480293",
+   "date": "2026-11-18",
+   "price": 12699230.01,
+   "confidence": "low",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "rvz:RVZ2600290378": {
+   "contract_id": "37957113",
+   "url": "https://smlouvy.gov.cz/smlouva/40354569",
+   "date": "2026-11-11",
+   "price": 186695.0,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "profil:sken-00236195:VZ-596": {
+   "contract_id": "38043217",
+   "url": "https://smlouvy.gov.cz/smlouva/40443697",
+   "date": "2026-08-28",
+   "price": 599671.24,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "rvz:RVZ2600294093": {
+   "contract_id": "38051193",
+   "url": "https://smlouvy.gov.cz/smlouva/40451997",
+   "date": "2026-11-19",
+   "price": null,
+   "confidence": "low",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "profil:kr-pardubicky:VZ-6407": {
+   "contract_id": "38074693",
+   "url": "https://smlouvy.gov.cz/smlouva/40476165",
+   "date": "2026-11-24",
+   "price": 7813568.47,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "profil:sken-27520536:VZ-6445": {
+   "contract_id": "38076077",
+   "url": "https://smlouvy.gov.cz/smlouva/40477593",
+   "date": "2026-11-24",
+   "price": 1377777.22,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
+  },
+  "profil:kr-kralovehradecky:VZ-12963": {
+   "contract_id": "38097454",
+   "url": "https://smlouvy.gov.cz/smlouva/40499626",
+   "date": "2026-11-25",
+   "price": 13603960.43,
+   "confidence": "high",
+   "amendments": [],
+   "amendments_count": 0,
+   "amendments_total": 0
   }
  },
  "oblibene": {},
@@ -5919,7 +6023,7 @@
    {
     "nazev": "20260922_N_226600_KS_26115007312_podepsana(3975405901).pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/47911697/20260922_N_226600_KS_26115007312_podepsana%283975405901%29.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/40035197": [
@@ -6006,7 +6110,7 @@
    {
     "nazev": "R164.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/48090157/R164.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    },
    {
     "nazev": "Příloha k 164.pdf",
@@ -6139,7 +6243,7 @@
    {
     "nazev": "20261021_N_485401_smlouva_o_dilo_Praga_Export.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/48294457/20261021_N_485401_smlouva_o_dilo_Praga_Export.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/40214241": [
@@ -6293,7 +6397,7 @@
    {
     "nazev": "Q-EL PRO Nová Role osvětlení ostrahového pásma.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/47917177/Q-EL%20PRO%20Nov%C3%A1%20Role%20osv%C4%9Btlen%C3%AD%20ostrahov%C3%A9ho%20p%C3%A1sma.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/40190533": [
@@ -6337,7 +6441,7 @@
    {
     "nazev": "3691_Chládek_Tintěra_zapůjčení jeřábu.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/47956393/3691_Chl%C3%A1dek_Tint%C4%9Bra_zap%C5%AFj%C4%8Den%C3%AD%20je%C5%99%C3%A1bu.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39816201": [
@@ -6416,7 +6520,7 @@
    {
     "nazev": "SML 26125002277 20260918_N_1322_SML.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/48029973/SML%2026125002277%2020260918_N_1322_SML.pdf",
-    "rozpocet_zkontrolovano": false
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39857205": [
@@ -6448,31 +6552,41 @@
   "https://smlouvy.gov.cz/smlouva/39864493": [
    {
     "nazev": "6440-0110-2026-056 N 29391 - a.č. 26115007708 - podepsaná.pdf",
-    "url": "https://smlouvy.gov.cz/smlouva/soubor/48044453/6440-0110-2026-056%20N%2029391%20-%20a.%C4%8D.%2026115007708%20-%20podepsan%C3%A1.pdf"
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48044453/6440-0110-2026-056%20N%2029391%20-%20a.%C4%8D.%2026115007708%20-%20podepsan%C3%A1.pdf",
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39865517": [
    {
     "nazev": "08PT-001894_Smlouva vcetne priloh_Anonym.pdf",
-    "url": "https://smlouvy.gov.cz/smlouva/soubor/48045709/08PT-001894_Smlouva%20vcetne%20priloh_Anonym.pdf"
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48045709/08PT-001894_Smlouva%20vcetne%20priloh_Anonym.pdf",
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39897177": [
    {
     "nazev": "SMLOUVA O UMOŽNĚNÍ ODBĚRU ENERGIÍ.pdf",
-    "url": "https://smlouvy.gov.cz/smlouva/soubor/48081469/SMLOUVA%20O%20UMO%C5%BDN%C4%9AN%C3%8D%20ODB%C4%9ARU%20ENERGI%C3%8D.pdf"
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48081469/SMLOUVA%20O%20UMO%C5%BDN%C4%9AN%C3%8D%20ODB%C4%9ARU%20ENERGI%C3%8D.pdf",
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39904609": [
    {
     "nazev": "20261008_N_6440_Smlouva 0412-036 - a.č. 26115007826 - podepsaná.pdf",
-    "url": "https://smlouvy.gov.cz/smlouva/soubor/48089489/20261008_N_6440_Smlouva%200412-036%20-%20a.%C4%8D.%2026115007826%20-%20podepsan%C3%A1.pdf"
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48089489/20261008_N_6440_Smlouva%200412-036%20-%20a.%C4%8D.%2026115007826%20-%20podepsan%C3%A1.pdf",
+    "rozpocet_zkontrolovano": true
    }
   ],
   "https://smlouvy.gov.cz/smlouva/40038073": [
    {
     "nazev": "01048-2026.pdf",
-    "url": "https://smlouvy.gov.cz/smlouva/soubor/48240577/01048-2026.pdf"
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48240577/01048-2026.pdf",
+    "rozpocet_zkontrolovano": true,
+    "rozpocet": true,
+    "rozpocet_strany": [
+     22,
+     66
+    ]
    }
   ],
   "https://smlouvy.gov.cz/smlouva/39907265": [
@@ -13408,6 +13522,248 @@
    {
     "nazev": "anonymizace SOD-OMM-0229-2021.pdf",
     "url": "https://smlouvy.gov.cz/smlouva/soubor/21317911/anonymizace%20SOD-OMM-0229-2021.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40454409": [
+   {
+    "nazev": "SML_U-313-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/43884309/SML_U-313-00-25.pdf"
+   },
+   {
+    "nazev": "DOD_1_SML_U-313-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48136549/DOD_1_SML_U-313-00-25.pdf"
+   },
+   {
+    "nazev": "DOD_2_SML_U-313-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48688109/DOD_2_SML_U-313-00-25.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40454405": [
+   {
+    "nazev": "SML_U-147-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/41962045/SML_U-147-00-25.pdf"
+   },
+   {
+    "nazev": "DOD_1_SML_U-147-00-25 Redigováno.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/42251777/DOD_1_SML_U-147-00-25%20Redigov%C3%A1no.pdf"
+   },
+   {
+    "nazev": "DOD_2_SML_U-147-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/44907189/DOD_2_SML_U-147-00-25.pdf"
+   },
+   {
+    "nazev": "DOD_3_SML_U-147-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/45648777/DOD_3_SML_U-147-00-25.pdf"
+   },
+   {
+    "nazev": "DOD_4 SML U-147-00-25.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48685925/DOD_4%20SML%20U-147-00-25.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40492778": [
+   {
+    "nazev": "UK_81_OBJ_2610900354_10135_261125_125242_16946259.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48760818/UK_81_OBJ_2610900354_10135_261125_125242_16946259.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40464789": [
+   {
+    "nazev": "01PU-006249 - Kupni smlouva_signed_anonymizace.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48728297/01PU-006249%20-%20Kupni%20smlouva_signed_anonymizace.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40494462": [
+   {
+    "nazev": "smlouva.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48762742/smlouva.pdf"
+   },
+   {
+    "nazev": "35586_Přílloha č.1 Cenová nabídka (2).pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48762746/35586_P%C5%99%C3%ADlloha%20%C4%8D.1%20Cenov%C3%A1%20nab%C3%ADdka%20%282%29.pdf",
+    "rozpocet": true
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40528506": [
+   {
+    "nazev": "12PT-003315 03A.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48801414/12PT-003315%2003A.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40460553": [
+   {
+    "nazev": "SOD_vc_prilohy_1_anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/43828793/SOD_vc_prilohy_1_anonym.pdf"
+   },
+   {
+    "nazev": "Dodatek_č._1_-_most_Kletečná_anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/45096557/Dodatek_%C4%8D._1_-_most_Klete%C4%8Dn%C3%A1_anonym.pdf"
+   },
+   {
+    "nazev": "Dodatek_č._2_-_most_Kletečná_komplet_anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/47597965/Dodatek_%C4%8D._2_-_most_Klete%C4%8Dn%C3%A1_komplet_anonym.pdf"
+   },
+   {
+    "nazev": "Dodatek_č._3_-_most_Kletečná_komplet_anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48408541/Dodatek_%C4%8D._3_-_most_Klete%C4%8Dn%C3%A1_komplet_anonym.pdf"
+   },
+   {
+    "nazev": "Dohoda_predcasne_uzivani_Kletecna_Mitrenga_Humpolec_anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48723577/Dohoda_predcasne_uzivani_Kletecna_Mitrenga_Humpolec_anonym.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40204777": [
+   {
+    "nazev": "CES_20261840.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48433373/CES_20261840.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40480293": [
+   {
+    "nazev": "23-SOD-2026-133 Lipovka - OK Solnice anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746049/23-SOD-2026-133%20Lipovka%20-%20OK%20Solnice%20anonym.pdf"
+   },
+   {
+    "nazev": "formulář 2.3.1. - závazek odkoupení anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746053/formul%C3%A1%C5%99%202.3.1.%20-%20z%C3%A1vazek%20odkoupen%C3%AD%20anonym.pdf"
+   },
+   {
+    "nazev": "formulář 2.3.2. - seznam poddodavatelů anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746057/formul%C3%A1%C5%99%202.3.2.%20-%20seznam%20poddodavatel%C5%AF%20anonym.pdf"
+   },
+   {
+    "nazev": "formulář 2.3.3. - přehled technického vybavení vč. karty majetku Dynapac anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746061/formul%C3%A1%C5%99%202.3.3.%20-%20p%C5%99ehled%20technick%C3%A9ho%20vybaven%C3%AD%20v%C4%8D.%20karty%20majetku%20Dynapac%20anonym.pdf"
+   },
+   {
+    "nazev": "Příloha anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746065/P%C5%99%C3%ADloha%20anonym.pdf"
+   },
+   {
+    "nazev": "Příloha č. 10 – Smluvní podmínky pro stavby menšího rozsahu – Obecné podmínky anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746069/P%C5%99%C3%ADloha%20%C4%8D.%2010%20%E2%80%93%20Smluvn%C3%AD%20podm%C3%ADnky%20pro%20stavby%20men%C5%A1%C3%ADho%20rozsahu%20%E2%80%93%20Obecn%C3%A9%20podm%C3%ADnky%20anonym.pdf"
+   },
+   {
+    "nazev": "Příloha č. 11 – Smluvní podmínky pro stavby menšího rozsahu – Zvláštní podmínky anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746073/P%C5%99%C3%ADloha%20%C4%8D.%2011%20%E2%80%93%20Smluvn%C3%AD%20podm%C3%ADnky%20pro%20stavby%20men%C5%A1%C3%ADho%20rozsahu%20%E2%80%93%20Zvl%C3%A1%C5%A1tn%C3%AD%20podm%C3%ADnky%20anonym.pdf"
+   },
+   {
+    "nazev": "Příloha č. 13 – Smlouva o zpracování osobních údajů (vzor) anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746077/P%C5%99%C3%ADloha%20%C4%8D.%2013%20%E2%80%93%20Smlouva%20o%20zpracov%C3%A1n%C3%AD%20osobn%C3%ADch%20%C3%BAdaj%C5%AF%20%28vzor%29%20anonym.pdf"
+   },
+   {
+    "nazev": "Příloha č. 14 – Kupní smlouva – odkoupení vytěženého materiálu (vzor) anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746081/P%C5%99%C3%ADloha%20%C4%8D.%2014%20%E2%80%93%20Kupn%C3%AD%20smlouva%20%E2%80%93%20odkoupen%C3%AD%20vyt%C4%9B%C5%BEen%C3%A9ho%20materi%C3%A1lu%20%28vzor%29%20anonym.pdf"
+   },
+   {
+    "nazev": "Rozhodnuti a oznameni o vyberu dodavatele anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48746085/Rozhodnuti%20a%20oznameni%20o%20vyberu%20dodavatele%20anonym.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40354569": [
+   {
+    "nazev": "SoD_rs.docx",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48604621/SoD_rs.docx"
+   },
+   {
+    "nazev": "Priloha_rs.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48604625/Priloha_rs.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40443697": [
+   {
+    "nazev": "Masarykova 343 - dodatek č.1_final_anonym.docx",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48704241/Masarykova%20343%20-%20dodatek%20%C4%8D.1_final_anonym.docx"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40451997": [
+   {
+    "nazev": "Priloha_3_Cenova_nabidka_Modernizace_Wifi_site.rtf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48713533/Priloha_3_Cenova_nabidka_Modernizace_Wifi_site.rtf",
+    "rozpocet": true
+   },
+   {
+    "nazev": "Priloha_2_Nabidka_prodavajiciho_Modernizace_Wifi_site.rtf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48713537/Priloha_2_Nabidka_prodavajiciho_Modernizace_Wifi_site.rtf",
+    "rozpocet": true
+   },
+   {
+    "nazev": "Priloha_1_Technicka_specifikace_Modernizace_Wifi_site_20261119.rtf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48713541/Priloha_1_Technicka_specifikace_Modernizace_Wifi_site_20261119.rtf"
+   },
+   {
+    "nazev": "Smlouva_Modernizace_Wifi_site_20261119.rtf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48713545/Smlouva_Modernizace_Wifi_site_20261119.rtf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40476165": [
+   {
+    "nazev": "RS_SoD_Rybitvi_vytah_RPk.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48741381/RS_SoD_Rybitvi_vytah_RPk.pdf"
+   },
+   {
+    "nazev": "Harmonogram_RS_CNP_Rybitvi.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48741385/Harmonogram_RS_CNP_Rybitvi.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40477593": [
+   {
+    "nazev": "Stavitelství Háněl s.r.o. - Smlouva o dílo_LIN_spojení sesteren anonym.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48743061/Stavitelstv%C3%AD%20H%C3%A1n%C4%9Bl%20s.r.o.%20-%20Smlouva%20o%20d%C3%ADlo_LIN_spojen%C3%AD%20sesteren%20anonym.pdf"
+   },
+   {
+    "nazev": "Stavitelství Háněl s.r.o. - Příloha č. 1  Oceněný soupis prací_.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48743065/Stavitelstv%C3%AD%20H%C3%A1n%C4%9Bl%20s.r.o.%20-%20P%C5%99%C3%ADloha%20%C4%8D.%201%20%20Ocen%C4%9Bn%C3%BD%20soupis%20prac%C3%AD_.pdf",
+    "rozpocet": true
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40499626": [
+   {
+    "nazev": "05632_Smlouva_o_dilo_vc_priloh_redigováno.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48768638/05632_Smlouva_o_dilo_vc_priloh_redigov%C3%A1no.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/38925106": [
+   {
+    "nazev": "Odstranění reklam - Dolinek II - SoD-A.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/46978754/Odstran%C4%9Bn%C3%AD%20reklam%20-%20Dolinek%20II%20-%20SoD-A.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/40391797": [
+   {
+    "nazev": "ZZ_149-2026 Dodatek č.1 - sklad- KOMPLET.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/48646169/ZZ_149-2026%20Dodatek%20%C4%8D.1%20-%20sklad-%20KOMPLET.pdf"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/39210346?backlink=spb2a": [
+   {
+    "nazev": "PDFA smlouva o dílo - gymnázium Pacov_původní.pdf?backlink=spb2a",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/44280717/PDFA%20smlouva%20o%20d%C3%ADlo%20-%20gymn%C3%A1zium%20Pacov_p%C5%AFvodn%C3%AD.pdf?backlink=spb2a"
+   },
+   {
+    "nazev": "SKM_C250i26050612590.pdf?backlink=spb2a",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/45766749/SKM_C250i26050612590.pdf?backlink=spb2a"
+   },
+   {
+    "nazev": "SKM_C250i26062908500.pdf?backlink=spb2a",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/46561108/SKM_C250i26062908500.pdf?backlink=spb2a"
+   },
+   {
+    "nazev": "SKM_C250i26080411530.pdf?backlink=spb2a",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/47062838/SKM_C250i26080411530.pdf?backlink=spb2a"
+   },
+   {
+    "nazev": "SKM_C250i26082113490.pdf?backlink=spb2a",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/47300334/SKM_C250i26082113490.pdf?backlink=spb2a"
+   }
+  ],
+  "https://smlouvy.gov.cz/smlouva/34347253": [
+   {
+    "nazev": "22565_6440-0529-2025-12.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/41746057/22565_6440-0529-2025-12.pdf"
+   },
+   {
+    "nazev": "22565_CN VUSS.pdf",
+    "url": "https://smlouvy.gov.cz/smlouva/soubor/41746061/22565_CN%20VUSS.pdf"
    }
   ]
  }
