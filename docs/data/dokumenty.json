@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-11-29T19:09:39+00:00",
-  "zd": 656,
-  "zpravy": 1508,
-  "novych": 0,
+  "updated": "2026-11-30T20:01:11+00:00",
+  "zd": 658,
+  "zpravy": 1510,
+  "novych": 2,
   "errors": []
  },
  "zd": {
@@ -2037,6 +2037,12 @@
   },
   "profil:trutnov:VZ-1871": {
    "doc_url": "https://zakazky.trutnov.cz/document_download_9058.html"
+  },
+  "profil:trutnov:VZ-1881": {
+   "doc_url": "https://zakazky.trutnov.cz/document_download_9079.html"
+  },
+  "profil:pvu:26912643:P26V00007021": {
+   "nenalezeno": true
   }
  },
  "zpravy": {
@@ -6593,6 +6599,12 @@
    "doc_url": "https://zakazky.cenakhk.cz/document_download_151047.html"
   },
   "profil:kr-kralovehradecky:VZ-13195": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600112031": {
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6741162"
+  },
+  "rvz:RVZ2600291331": {
    "nenalezeno": true
   }
  }

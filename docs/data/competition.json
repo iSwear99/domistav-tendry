@@ -92,6 +92,37 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40499626"
  },
  {
+  "id": "rvz:RVZ2600112031",
+  "source": "profil:hradec-kralove",
+  "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – gastrotechnologie",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "Zich a spol., s.r.o.",
+  "winner_ico": "25267027",
+  "awarded": "2026-11-25",
+  "price_contracted": 12485800.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "45421151"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "Zich a spol., s.r.o.",
+    "ico": "25267027",
+    "cena": 12485800.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "profil:sken-27520536:VZ-6445",
   "source": "profil:sken-27520536",
   "title": "NPK, a.s., Litomyšlská nemocnice – stavební úpravy části 2NP pavilonu „I“, spojení sesteren",
@@ -196,6 +227,104 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40476165"
+ },
+ {
+  "id": "rvz:RVZ2600291331",
+  "source": "profil:pardubice",
+  "title": "Odstranění oplocení neveřejného pozemku města u Aquacentra",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "Ludva s.r.o.",
+  "winner_ico": "09743197",
+  "awarded": "2026-11-23",
+  "price_contracted": 193189.73,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45111300"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033315",
+  "bidders": [
+   {
+    "nazev": "Ludva s.r.o.",
+    "ico": "09743197",
+    "cena": 193189.73,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Petr Rafael",
+    "ico": "23972831",
+    "cena": 293482.65,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RWX, s.r.o.",
+    "ico": "14235111",
+    "cena": 251000.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MIGBAU s.r.o.",
+    "ico": "08742715",
+    "cena": 365657.9,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bentsa - stavební spol. s.r.o.",
+    "ico": "07462255",
+    "cena": 219716.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SAMMIS s.r.o.",
+    "ico": "05472806",
+    "cena": 263984.74,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M - STAV CZ s.r.o.",
+    "ico": "27557235",
+    "cena": 273059.48,
+    "vyloucen": false
+   },
+   {
+    "nazev": "LZ STAVBY A DEMOLICE s.r.o.",
+    "ico": "06978754",
+    "cena": 224146.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ŠTĚPÁNEK, spol. s r.o.",
+    "ico": "45535124",
+    "cena": 240135.85,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DEEM projekce s.r.o.",
+    "ico": "21374881",
+    "cena": 373508.94,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "04577671",
+    "cena": 267312.07,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 289724.68,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40524462"
  },
  {
   "id": "rvz:RVZ2600294093",
@@ -1825,13 +1954,6 @@
     "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669"
    },
    {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false,
-    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
-   },
-   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -1851,6 +1973,13 @@
     "cena": 650676.0,
     "vyloucen": false,
     "nid": "02673ba6-8463-4db2-998b-d41e925b05b7"
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false,
+    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
    },
    {
     "nazev": "Holding Construction s.r.o.",
@@ -5612,7 +5741,7 @@
     "vyloucen": false
    },
    {
-    "nazev": "CL-EVANS s.r.o.",
+    "nazev": "CL-EVANS a.s.",
     "ico": "26768607",
     "cena": 505906414.34,
     "vyloucen": true,

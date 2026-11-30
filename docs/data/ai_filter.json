@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-11-29T19:09:51+00:00",
+  "updated": "2026-11-30T20:01:29+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 0,
-  "celkem": 610,
+  "posouzeno_nyni": 2,
+  "celkem": 612,
   "counts": {
-   "ano": 276,
-   "ne": 223,
+   "ano": 277,
+   "ne": 224,
    "nejisto": 111
   },
   "errors": []
@@ -2415,6 +2415,14 @@
   "profil:trutnov:VZ-1871": {
    "verdikt": "ne",
    "duvod": "Nájem a servis měřicího zařízení, ne stavba"
+  },
+  "profil:trutnov:VZ-1881": {
+   "verdikt": "ano",
+   "duvod": "Přístavba domova pro seniory – pozemní stavitelství"
+  },
+  "profil:pvu:26912643:P26V00007021": {
+   "verdikt": "ne",
+   "duvod": "Výzkum a analýzy recyklace, nikoli stavební práce"
   },
   "rvz:RVZ2600086089": {
    "verdikt": "ano",
