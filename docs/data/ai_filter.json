@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-11-30T20:01:29+00:00",
+  "updated": "2026-12-01T10:42:52+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 2,
-  "celkem": 612,
+  "posouzeno_nyni": 5,
+  "celkem": 616,
   "counts": {
-   "ano": 277,
+   "ano": 279,
    "ne": 224,
-   "nejisto": 111
+   "nejisto": 113
   },
   "errors": []
  },
@@ -2416,18 +2416,6 @@
    "verdikt": "ne",
    "duvod": "Nájem a servis měřicího zařízení, ne stavba"
   },
-  "profil:trutnov:VZ-1881": {
-   "verdikt": "ano",
-   "duvod": "Přístavba domova pro seniory – pozemní stavitelství"
-  },
-  "profil:pvu:26912643:P26V00007021": {
-   "verdikt": "ne",
-   "duvod": "Výzkum a analýzy recyklace, nikoli stavební práce"
-  },
-  "rvz:RVZ2600086089": {
-   "verdikt": "ano",
-   "duvod": "Rekonstrukce zdravotnického objektu"
-  },
   "rvz:RVZ2600085422": {
    "verdikt": "ano",
    "duvod": "Stavební úpravy školního gastroprovozu"
@@ -2444,10 +2432,6 @@
    "verdikt": "ne",
    "duvod": "Dopravní infrastruktura, komunikace a železnice"
   },
-  "rvz:RVZ2600071624": {
-   "verdikt": "ne",
-   "duvod": "Rekonstrukce ulice, silniční stavba"
-  },
   "rvz:RVZ2600284530": {
    "verdikt": "ano",
    "duvod": "Oprava střechy budovy pavilonu"
@@ -2459,6 +2443,38 @@
   "rvz:RVZ2600290098": {
    "verdikt": "ano",
    "duvod": "Obnova fasády budovy kostela"
+  },
+  "profil:trutnov:VZ-1881": {
+   "verdikt": "ano",
+   "duvod": "Přístavba domova pro seniory, pozemní stavba"
+  },
+  "rvz:RVZ2600303172": {
+   "verdikt": "nejisto",
+   "duvod": "Venkovní prostranství, nejasný rozsah stavebních prací"
+  },
+  "profil:vamberk:P26V00007044": {
+   "verdikt": "nejisto",
+   "duvod": "Spíše technologie zdroje tepla než stavba"
+  },
+  "profil:hronov:P26V00006523": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce školní budovy"
+  },
+  "rvz:RVZ2600286298": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce budovy sociálních služeb"
+  },
+  "profil:pvu:26912643:P26V00007021": {
+   "verdikt": "ne",
+   "duvod": "Výzkum a analýzy recyklace, nikoli stavební práce"
+  },
+  "rvz:RVZ2600086089": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce zdravotnického objektu"
+  },
+  "rvz:RVZ2600071624": {
+   "verdikt": "ne",
+   "duvod": "Rekonstrukce ulice, silniční stavba"
   }
  }
 }

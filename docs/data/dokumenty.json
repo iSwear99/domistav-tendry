@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-11-30T20:01:11+00:00",
-  "zd": 658,
+  "updated": "2026-12-01T10:42:35+00:00",
+  "zd": 662,
   "zpravy": 1510,
-  "novych": 2,
+  "novych": 4,
   "errors": []
  },
  "zd": {
@@ -2041,7 +2041,19 @@
   "profil:trutnov:VZ-1881": {
    "doc_url": "https://zakazky.trutnov.cz/document_download_9079.html"
   },
-  "profil:pvu:26912643:P26V00007021": {
+  "rvz:RVZ2600303172": {
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6744554"
+  },
+  "profil:vamberk:P26V00007044": {
+   "nenalezeno": true
+  },
+  "profil:hronov:P26V00006523": {
+   "doc_url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3954085"
+  },
+  "rvz:RVZ2600284530": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600286298": {
    "nenalezeno": true
   }
  },

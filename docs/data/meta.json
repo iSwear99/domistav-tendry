@@ -1,16 +1,17 @@
 {
- "last_isvz": "2026-11-24",
- "updated": "2026-11-30T20:00:08+00:00",
+ "last_isvz": "2026-12-01",
+ "updated": "2026-12-01T10:41:08+00:00",
  "counts": {
-  "total": 8746,
-  "vz": 5552,
-  "vzmr": 3194,
-  "active": 76,
-  "changed": 150,
+  "total": 8775,
+  "vz": 5583,
+  "vzmr": 3192,
+  "active": 85,
+  "changed": 151,
   "competition": 1510,
   "previous": 8744
  },
  "errors": [
-  "proklik ezak.susupk.cz: <urlopen error [Errno -2] Name or service not known>"
+  "proklik ezak.susupk.cz: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "proklik e-zakazky.cz: <urlopen error [WinError 10060] Pokus o připojení selhal, protože připojená strana v časovém intervalu řádně neodpověděla, nebo vytvořené připojení selhalo, protože neodpověděl připojený hostitel>"
  ]
 }

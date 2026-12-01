@@ -3575,7 +3575,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://www.tenderarena.cz/profily/RSD",
+  "url": "https://tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "Skanska a.s.",
@@ -4379,7 +4379,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/RSD",
+  "url": "https://tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "Skanska a.s.",
@@ -9861,7 +9861,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/RSD",
+  "url": "https://tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "Chládek a Tintěra, Pardubice a.s.",
@@ -36567,7 +36567,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://zakazky.liberec.cz",
+  "url": "https://zakazky.liberec.cz/",
   "bidders": [
    {
     "nazev": "PEDASTA dopravní stavby, s.r.o.",
@@ -49690,7 +49690,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://zakazky.cenakhk.cz/profile_display_82.html",
+  "url": "",
   "bidders": [
    {
     "nazev": "PS - STAV Náchod s.r.o.",
@@ -50505,7 +50505,7 @@
  },
  {
   "id": "rvz:RVZ2600000910",
-  "source": "isvz",
+  "source": "profil:skutec",
   "title": "Oprava opěrné zdi v ulici Husova ve Skutči",
   "authority": "Město Skuteč",
   "authority_ico": "00270903",
