@@ -192,33 +192,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-70891095:VZ-19257",
-  "source": "profil:sken-70891095",
-  "title": "Realizace akce EPC V – energetické úspory  Středočeského kraje",
-  "authority": "Středočeský kraj",
-  "authority_ico": "70891095",
-  "cpv": [
-   "71314000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-29",
-  "deadline": "2027-01-07T10:00:00",
-  "url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html/contract_display_19257.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true,
-  "profile_url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html"
- },
- {
   "id": "profil:sken-48136450:VZ-1329",
   "source": "profil:sken-48136450",
   "title": "Servis a opravy manipulační techniky II.",
@@ -612,6 +585,116 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600301387",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Rámcová dohoda na opravy a servis komponentů výrobce EVPÚ a.s.",
+  "authority": "České dráhy, a.s.",
+  "authority_ico": "70994226",
+  "cpv": [
+   "50222000"
+  ],
+  "nuts": [],
+  "value": 28000000.0,
+  "published": "2026-11-23",
+  "deadline": "2027-01-04T10:00:00",
+  "url": "https://www.tenderarena.cz/profily/CD",
+  "place": "Kdekoliv v Evropském hospodářském prostoru",
+  "authority_seat": "",
+  "authority_profile": "https://www.tenderarena.cz/profily/CD",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": false,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600302719",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Revize a opravy vozidel MUV 75",
+  "authority": "Správa železnic, státní organizace",
+  "authority_ico": "70994234",
+  "cpv": [
+   "50222000",
+   "34621200"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-27",
+  "deadline": "2027-01-04T09:00:00",
+  "url": "https://www.spravazeleznic.cz/",
+  "place": "Kdekoliv v dané zemi; viz. Zadávací dokumentace",
+  "authority_seat": "",
+  "authority_profile": "https://www.spravazeleznic.cz/",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600292614",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Energetické úspory staveb v Komerčním výrobním areálu OVO Skuteč",
+  "authority": "OVO invest s.r.o.",
+  "authority_ico": "29321450",
+  "cpv": [
+   "45000000",
+   "42511110",
+   "09331200"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": null,
+  "published": "2026-10-16",
+  "deadline": "2027-01-02T10:00:00",
+  "url": "https://tenderarena.cz/dodavatel/zakazka/923371",
+  "place": "",
+  "authority_seat": "Příčná 1892/4, 11000 Praha",
+  "authority_profile": "https://tenderarena.cz/profily/OVOinvestsro",
+  "state": "Aktivní/Neukončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "TRASKO, a.s.",
+    "ico": "25549464",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FleetCom s.r.o.",
+    "ico": "29135389",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 43,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600297155",
   "source": "profil:sken-25702556",
   "title": "Modernizace zařízení obchodního měření",
@@ -702,32 +785,6 @@
   "no_value": true,
   "expired": false,
   "dist_km": 39,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600302346",
-  "source": "profil:sken-00245267",
-  "title": "ZTV v lokalitě Jižní město – pod Olejovým rybníkem pro výstavbu rodinných domů",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-26",
-  "deadline": "2026-12-28T08:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 47,
   "loc_unknown": false
  },
  {
@@ -1276,6 +1333,40 @@
   "loc_unknown": true
  },
  {
+  "id": "rvz:RVZ2600299039",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Novostavba ZŠ Stará Boleslav",
+  "authority": "DSO Svazková škola Stará Boleslav",
+  "authority_ico": "19968540",
+  "cpv": [
+   "45000000",
+   "45214800",
+   "45111200",
+   "45111291"
+  ],
+  "nuts": [
+   "CZ020"
+  ],
+  "value": 1380855557.0,
+  "published": "2026-11-11",
+  "deadline": "2026-12-14T10:00:00",
+  "url": "https://nen.nipez.cz/Profil/SZSST",
+  "place": "Stará Boleslav",
+  "authority_seat": "",
+  "authority_profile": "https://nen.nipez.cz/Profil/SZSST",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
   "id": "rvz:RVZ2600298059",
   "source": "profil:sken-68407700",
   "title": "Strojovna a areálové rozvody",
@@ -1325,7 +1416,7 @@
   "place": "Bolzanova 512, Valdické Předměstí, 50601 Jičín",
   "authority_seat": "Bolzanova 512 50601 Jičín",
   "authority_profile": "https://zakazky.cenakhk.cz/profile_display_301.html",
-  "state": "zahájen",
+  "state": "",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
@@ -1333,9 +1424,9 @@
   "no_nuts": false,
   "no_value": false,
   "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html",
   "dist_km": 38,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.cenakhk.cz/contract_display_13294.html"
  },
  {
   "id": "rvz:RVZ2600297502",
@@ -1565,31 +1656,6 @@
   "expired": false,
   "dist_km": null,
   "loc_unknown": true
- },
- {
-  "id": "profil:sken-00270211:P26V00000036",
-  "source": "profil:sken-00270211",
-  "title": "Demolice objektu č. p. 1044",
-  "authority": "Sportovní areály města Chrudim, s.r.o.",
-  "authority_ico": "27485013",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-25",
-  "deadline": "2026-12-11T09:00:00",
-  "url": "https://zakazky.chrudim-city.cz/contract_display_531.html",
-  "place": "Chrudim",
-  "authority_seat": "V Průhonech 503 53703 Chrudim",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 28,
-  "loc_unknown": false
  },
  {
   "id": "profil:pvu:00273767:P26V00006971",
@@ -2520,6 +2586,7 @@
   "no_nuts": true,
   "no_value": true,
   "expired": true,
+  "profile_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0002371",
   "dist_km": null,
   "loc_unknown": true
  },
@@ -2677,32 +2744,6 @@
   "expired": true,
   "dist_km": 4,
   "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600297087",
-  "source": "profil:sken-19517751",
-  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 5 - opakování",
-  "authority": "CPI eMobility, a.s.",
-  "authority_ico": "19517751",
-  "cpv": [
-   "45310000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-04",
-  "deadline": "2026-11-27T12:00:00",
-  "url": "https://tenderarena.cz/profily/CPIeMobility",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
  },
  {
   "id": "profil:sken-00234591:P26V00006600",
@@ -3930,7 +3971,6 @@
   "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
   "dist_km": 49,
   "loc_unknown": false
  },
@@ -5722,6 +5762,47 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600113957",
+  "source": "isvz",
+  "nen_id": "N006/26/V00024210",
+  "title": "Útulek pro psy a služebna městské policie - lokalita Popkovice",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": null,
+  "published": "2026-07-31",
+  "deadline": "2026-10-22T10:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024210",
+  "place": "",
+  "authority_seat": "Pernštýnské náměstí 1, Pardubice 53002",
+  "authority_profile": "https://nen.nipez.cz/profil/pardubice",
+  "state": "Aktivní/Neukončen",
+  "site_visit": "",
+  "clarifications": 3,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "VIXEL Group s.r.o.",
+    "ico": "09603115",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 36,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600284817",
   "source": "isvz",
   "nen_id": "",
@@ -6266,6 +6347,48 @@
  },
  {
   "id": "rvz:RVZ2600102950",
+  "source": "isvz",
+  "nen_id": "N006/26/V00018002",
+  "title": "OPRAVY A UDRŽOVÁNÍ STROJNÍHO ZAŘÍZENÍ EOP",
+  "authority": "Elektrárny Opatovice, a.s.",
+  "authority_ico": "27567320",
+  "cpv": [
+   "50530000"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": null,
+  "published": "2026-06-09",
+  "deadline": "2026-10-16T12:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00018002",
+  "place": "",
+  "authority_seat": "478, Opatovice nad Labem 53345",
+  "authority_profile": "https://nen.nipez.cz/profil/EOP1",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Energetické opravny, a.s.",
+    "ico": "",
+    "nid": "a7485b89-4909-4a15-b803-46e06a53bd2c",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 5,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600285102",
   "source": "isvz",
   "nen_id": "N006/26/V00018002",
   "title": "OPRAVY A UDRŽOVÁNÍ STROJNÍHO ZAŘÍZENÍ EOP",
@@ -6919,6 +7042,85 @@
   "expired": true,
   "dist_km": null,
   "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600288327",
+  "source": "isvz",
+  "nen_id": "N006/26/V00031992",
+  "title": "ZŠ Ohrazenice – oprava střechy nad přístavbou",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45261910"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": null,
+  "published": "2026-10-02",
+  "deadline": "2026-10-13T09:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031992",
+  "place": "",
+  "authority_seat": "Pernštýnské náměstí 1, Pardubice 53002",
+  "authority_profile": "https://nen.nipez.cz/profil/pardubice",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 2,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "ELAR Capital s.r.o.",
+    "ico": "",
+    "nid": "4c3a8129-20b6-42a7-a2b6-c3353ee7b2de",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PETRAlaan s.r.o.",
+    "ico": "",
+    "nid": "e3b9a79e-97ba-4e9d-bbbb-4eaeb4c7f79b",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "EVOSTA s.r.o.",
+    "ico": "",
+    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stami CZ s.r.o.",
+    "ico": "",
+    "nid": "85929e67-ba0e-441f-adfb-f5f40f30ffb6",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hozijiv s.r.o.",
+    "ico": "",
+    "nid": "e253f706-e643-4eaa-b7a1-0cafd79ca8f9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031992",
+  "dist_km": 19,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600288340",
@@ -11916,6 +12118,47 @@
   "state": "",
   "site_visit": "",
   "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "STEGG s.r.o.",
+    "ico": "19718144",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 45,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600098105",
+  "source": "isvz",
+  "nen_id": "N006/26/V00016501",
+  "title": "Informační centrum, mini ZOO v oboře „Zámecký kopec“ v Náchodě",
+  "authority": "MĚSTO NÁCHOD",
+  "authority_ico": "00272868",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 32306254.66,
+  "published": "2026-05-29",
+  "deadline": "2026-09-16T10:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00016501",
+  "place": "",
+  "authority_seat": "Masarykovo náměstí 40, Náchod 54701",
+  "authority_profile": "https://nen.nipez.cz/profil/mestonachod",
+  "state": "Aktivní/Neukončen",
+  "site_visit": "",
+  "clarifications": 6,
   "kind": "VZ",
   "bidders": [
    {
@@ -17658,9 +17901,21 @@
     "vyloucen": false
    },
    {
-    "nazev": "MONTFIX s.r.o.",
-    "ico": "21515174",
-    "cena": 441710.0,
+    "nazev": "RWX, s.r.o.",
+    "ico": "",
+    "nid": "02673ba6-8463-4db2-998b-d41e925b05b7",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Holding Construction s.r.o.",
+    "ico": "",
+    "nid": "60e39ef3-2e7e-4903-9b4e-02a47ec39908",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
     "vyloucen": false
    },
    {
@@ -28713,47 +28968,65 @@
   "loc_unknown": false
  },
  {
-  "id": "rvz:RVZ2600099359",
-  "source": "profil:pardubice",
-  "title": "ZŠ Kyjevská – výměna plynových kotlů",
+  "id": "rvz:RVZ2600099414",
+  "source": "isvz",
+  "nen_id": "N006/26/V00017302",
+  "title": "MŠ Raisova – výměna plynových kotlů",
   "authority": "Statutární město Pardubice",
   "authority_ico": "00274046",
   "cpv": [
    "45331110"
   ],
-  "nuts": [],
+  "nuts": [
+   "CZ053"
+  ],
   "value": null,
   "published": "2026-06-04",
   "deadline": "2026-06-16T09:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017271",
   "place": "",
-  "state": "ukončeno plnění",
+  "authority_seat": "Pernštýnské náměstí 1, Pardubice 53002",
+  "authority_profile": "https://nen.nipez.cz/profil/pardubice",
+  "state": "Ukončeno plnění smlouvy",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
   "bidders": [
    {
-    "nazev": "VK INVESTING s.r.o.",
-    "ico": "49287851",
-    "cena": 1199496.4,
-    "vyloucen": false
+    "nazev": "MONTFIX s.r.o.",
+    "ico": "",
+    "nid": "ee0f4ea0-5c92-478a-b4ed-3fbe47e16ec6",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false,
+    "odstoupil": true
    },
    {
     "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-    "ico": "46504621",
-    "cena": 890000.0,
+    "ico": "",
+    "nid": "bdef91e5-aea2-4aca-ba21-efe04829e70a",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
     "vyloucen": false
    },
    {
-    "nazev": "MONTFIX s.r.o.",
-    "ico": "21515174",
-    "cena": 786091.23,
+    "nazev": "VK INVESTING s.r.o.",
+    "ico": "",
+    "nid": "2bf7e484-3759-4b5b-a157-acb28a5ddd17",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
     "vyloucen": false
    },
    {
-    "nazev": "TERMOMONT s.r.o.",
-    "ico": "45538875",
-    "cena": 819955.98,
+    "nazev": "KRIKU-THERMMONT, s.r.o.",
+    "ico": "",
+    "nid": "4793d1e8-b3dc-4354-b4a4-db346d2fa7c6",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
     "vyloucen": false
    }
   ],
@@ -28761,6 +29034,7 @@
   "no_nuts": false,
   "no_value": true,
   "expired": true,
+  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017302",
   "dist_km": 19,
   "loc_unknown": false
  },
@@ -31141,6 +31415,94 @@
     "vyloucen": false
    },
    {
+    "nazev": "V.P.N., spol. s r. o.",
+    "ico": "",
+    "nid": "851e7cbc-216f-445b-8657-c4c61a3d49eb",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Concrete Pardubice s.r.o.",
+    "ico": "",
+    "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015837",
+  "dist_km": 19,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600096694",
+  "source": "isvz",
+  "nen_id": "N006/26/V00015828",
+  "title": "MŠ Grusova – venkovní markýza",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45421144"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": null,
+  "published": "2026-05-25",
+  "deadline": "2026-06-08T09:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015828",
+  "place": "",
+  "authority_seat": "Pernštýnské náměstí 1, Pardubice 53002",
+  "authority_profile": "https://nen.nipez.cz/profil/pardubice",
+  "state": "Ukončeno plnění smlouvy",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "ARCO INTERIER, s.r.o.",
+    "ico": "",
+    "nid": "9f249a8e-6a0f-48b7-a9e5-703fd8cdc3e9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Roman Doboš",
+    "ico": "",
+    "nid": "5b22a56a-20d0-499e-9d3f-0332a9e8e312",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
     "nazev": "Miroslav Sys",
     "ico": "",
     "nid": "414ac041-b0e8-4b33-a1f6-25e7656932e4",
@@ -31207,88 +31569,6 @@
   "no_value": true,
   "expired": true,
   "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015838",
-  "dist_km": 19,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600096708",
-  "source": "profil:pardubice",
-  "title": "Seniorcentrum, Pospíšilovo nám. 1693 – oprava zázemí",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-05-25",
-  "deadline": "2026-06-08T09:00:00",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015837",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "D-R 91 spol. s r.o.",
-    "ico": "05939011",
-    "cena": 735798.84,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": 679000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "IngPro Litoměřice, s.r.o.",
-    "ico": "27301176",
-    "cena": 720620.25,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VPS trade s.r.o.",
-    "ico": "04577671",
-    "cena": 724898.67,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Concrete Pardubice s.r.o.",
-    "ico": "27461068",
-    "cena": 918805.93,
-    "vyloucen": false
-   },
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "24832898",
-    "cena": 787777.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Bentsa - stavební spol. s.r.o.",
-    "ico": "07462255",
-    "cena": 681167.66,
-    "vyloucen": false
-   },
-   {
-    "nazev": "V.P.N., spol. s r. o.",
-    "ico": "25947281",
-    "cena": 794426.36,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Brickwork s.r.o.",
-    "ico": "04049217",
-    "cena": 950000.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
   "dist_km": 19,
   "loc_unknown": false
  },
@@ -38014,46 +38294,6 @@
   "expired": true,
   "dist_km": 33,
   "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600075332",
-  "source": "profil:sken-19517751",
-  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 3",
-  "authority": "CPI eMobility, a.s.",
-  "authority_ico": "19517751",
-  "cpv": [
-   "45310000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-03-30",
-  "deadline": "2026-04-21T12:00:00",
-  "url": "https://tenderarena.cz/profily/CPIeMobility",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "SIS RENEWABLES s.r.o.",
-    "ico": "08721815",
-    "cena": 1301613.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "NAVI Elektro s.r.o.",
-    "ico": "02338335",
-    "cena": 1058047.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2600078185",
@@ -214423,41 +214663,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00268097:P26V00000011",
-  "source": "profil:sken-00268097",
-  "title": "Modernizace VO Přibyslav 2026",
-  "authority": "Město Přibyslav",
-  "authority_ico": "00268097",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-24",
-  "deadline": "",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "ElektroMont HB s.r.o.",
-    "ico": "27536441",
-    "cena": 8828610.52,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
-  "dist_km": 34,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2600301153",
   "source": "isvz",
   "nen_id": "N006/26/V00038056",
@@ -215008,6 +215213,129 @@
   "no_value": true,
   "expired": false,
   "dist_km": 42,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600301090",
+  "source": "isvz",
+  "nen_id": "N006/26/V00036482",
+  "title": "SZ Náchod – Kompletní tapetářské práce v Zámecké obrazárně (Herně) v hlavní budově / paláci Smiřických",
+  "authority": "Národní památkový ústav",
+  "authority_ico": "75032333",
+  "cpv": [
+   "45432000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-06",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036482",
+  "place": "",
+  "authority_seat": "Valdštejnské náměstí 3/162, Praha 1-Malá Strana 11800",
+  "authority_profile": "https://nen.nipez.cz/profil/NPU",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Pavel Vícha",
+    "ico": "12120472",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 37,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600297472",
+  "source": "isvz",
+  "nen_id": "N006/26/V00036140",
+  "title": "VP č. 44 z RD č. 25105002322 Opravy a údržby osobních vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "cpv": [
+   "50112000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": null,
+  "published": "2026-11-06",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036140",
+  "place": "",
+  "authority_seat": "Tychonova 1/221, Praha 6-Hradčany 16000",
+  "authority_profile": "https://nen.nipez.cz/profil/MO",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "PROAUTO Hradec Králové, s.r.o.",
+    "ico": "",
+    "nid": "791bb8ef-1a3b-4979-8cf6-92aa0d90a591",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 36,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600297471",
+  "source": "isvz",
+  "nen_id": "N006/26/V00036213",
+  "title": "VP č. 7 z RD č. 26105002210 Záruční a pozáruční opravy a servis vozidel IVECO kategorie N2 a M3",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "cpv": [
+   "50110000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": null,
+  "published": "2026-11-06",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036213",
+  "place": "",
+  "authority_seat": "Tychonova 1/221, Praha 6-Hradčany 16000",
+  "authority_profile": "https://nen.nipez.cz/profil/MO",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "KAR-mobil s.r.o.",
+    "ico": "",
+    "nid": "4cc38685-a248-412e-a3f0-3870705b6557",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 36,
   "loc_unknown": false
  },
  {
@@ -216618,6 +216946,45 @@
  },
  {
   "id": "rvz:RVZ2600296653",
+  "source": "isvz",
+  "nen_id": "N006/26/V00030874",
+  "title": "Hospitál Kuks, restaurování faksimile sochy alegorie Náboženství",
+  "authority": "Národní památkový ústav",
+  "authority_ico": "75032333",
+  "cpv": [
+   "45454100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-23",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030874",
+  "place": "",
+  "authority_seat": "Valdštejnské náměstí 3/162, Praha 1-Malá Strana 11800",
+  "authority_profile": "https://nen.nipez.cz/profil/NPU",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Akademie výtvarných umění v Praze",
+    "ico": "60461446",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 22,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600285449",
   "source": "isvz",
   "nen_id": "N006/26/V00030874",
   "title": "Hospitál Kuks, restaurování faksimile sochy alegorie Náboženství",
@@ -221152,40 +221519,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 46,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600084454",
-  "source": "profil:pardubice",
-  "title": "OBJ_00761_26",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-05-05",
-  "deadline": "",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012707",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "Služby města Pardubic a.s.",
-    "ico": "25262572",
-    "cena": 521445.4,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 19,
   "loc_unknown": false
  },
  {
@@ -278676,50 +279009,6 @@
    "CZ053"
   ],
   "value": null,
-  "published": "",
-  "deadline": "",
-  "url": "https://ezak.suspk.cz",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "MADOS MT s.r.o.",
-    "ico": "25297899",
-    "cena": null,
-    "poradi": 8,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true,
-  "auto_expired": "2026-12-01",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500079251",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "\"Pardubice - letecká kasárna - b.č. 003 RSTD - rekonstrukce\" a \"Pardubice - letiště, b.č. 96 RSTD - rekonstrukce\"",
-  "authority": "Ministerstvo obrany",
-  "authority_ico": "60162694",
-  "cpv": [
-   "45000000",
-   "71000000"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 19586776.86,
   "published": "",
   "deadline": "",
   "url": "https://nen.nipez.cz/",

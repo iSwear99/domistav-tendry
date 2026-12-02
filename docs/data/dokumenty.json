@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-02T05:22:16+00:00",
-  "zd": 664,
-  "zpravy": 1510,
-  "novych": 1,
+  "updated": "2026-12-02T12:33:58+00:00",
+  "zd": 691,
+  "zpravy": 1627,
+  "novych": 7,
   "errors": []
  },
  "zd": {
@@ -1245,9 +1245,6 @@
   "rvz:RVZ2600111940": {
    "nenalezeno": true
   },
-  "rvz:RVZ2600111972": {
-   "nenalezeno": true
-  },
   "rvz:RVZ2600111143": {
    "nenalezeno": true
   },
@@ -1525,9 +1522,6 @@
   },
   "profil:pvu:00532304:P26V00005985": {
    "doc_url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3912095"
-  },
-  "profil:kr-pardubicky:VZ-6172": {
-   "doc_url": "https://zakazky.pardubickykraj.cz/document_download_60474.html"
   },
   "rvz:RVZ2600285068": {
    "doc_url": "https://nen.nipez.cz/file?id=4759982626"
@@ -1855,9 +1849,6 @@
   "rvz:RVZ2600286627": {
    "nenalezeno": true
   },
-  "profil:kr-kralovehradecky:VZ-13103": {
-   "doc_url": "https://zakazky.cenakhk.cz/document_download_147853.html"
-  },
   "rvz:RVZ2600294014": {
    "nenalezeno": true
   },
@@ -1906,21 +1897,11 @@
    "hodnota": 4193000.0,
    "misto": "pardubicky kraj"
   },
-  "profil:sken-70889546:P26V00000862": {
-   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13272.html?open=doc_zad",
-   "hodnota": 127742000.0,
-   "misto": "kralovehradecky kraj"
-  },
   "profil:sken-00236195:VZ-623": {
    "nenalezeno": true
   },
   "rvz:RVZ2600298059": {
    "nenalezeno": true
-  },
-  "profil:sken-70889546:P26V00000885": {
-   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13294.html?open=doc_zad",
-   "hodnota": 35000000.0,
-   "misto": "jicin"
   },
   "profil:sken-00274101:VZ-289": {
    "doc_url": "https://zakazky.mestoprelouc.cz/contract_display_289.html?open=doc_zad",
@@ -2010,9 +1991,6 @@
   "profil:pvu:00273767:P26V00006971": {
    "nenalezeno": true
   },
-  "profil:kr-kralovehradecky:VZ-13160": {
-   "doc_url": "https://zakazky.cenakhk.cz/document_download_148437.html"
-  },
   "profil:sken-48136450:VZ-1329": {
    "doc_url": "https://ezak.cnb.cz/contract_display_1329.html?open=doc_zad",
    "misto": "ceske budejovice"
@@ -2038,17 +2016,11 @@
   "profil:trutnov:VZ-1871": {
    "doc_url": "https://zakazky.trutnov.cz/document_download_9058.html"
   },
-  "profil:trutnov:VZ-1881": {
-   "doc_url": "https://zakazky.trutnov.cz/document_download_9079.html"
-  },
   "rvz:RVZ2600303172": {
    "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6744554"
   },
   "profil:vamberk:P26V00007044": {
    "nenalezeno": true
-  },
-  "profil:hronov:P26V00006523": {
-   "doc_url": "https://www.vhodne-uverejneni.cz/index.php?m=xenorders&h=orderdocument&a=detail&document=3954085"
   },
   "rvz:RVZ2600284530": {
    "nenalezeno": true
@@ -2056,11 +2028,118 @@
   "rvz:RVZ2600286298": {
    "nenalezeno": true
   },
+  "rvz:RVZ2600302688": {
+   "doc_url": "https://zakazky.kr-stredocesky.cz/contract_display_19544.html?open=doc_zad",
+   "misto": "rakovnik"
+  },
+  "rvz:RVZ2600297816": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302736": {
+   "doc_url": "https://zakazky.kr-stredocesky.cz/contract_display_18843.html?open=doc_zad",
+   "misto": "stredocesky kraj"
+  },
+  "rvz:RVZ2600302448": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302147": {
+   "doc_url": "https://zakazky.ceproas.cz/contract_display_3210.html?open=doc_zad"
+  },
+  "rvz:RVZ2600301395": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302444": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302127": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301388": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298598": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301387": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302719": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600292614": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600288081": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301157": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300695": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299350": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600290461": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299455": {
+   "nenalezeno": true
+  },
   "profil:pvu:26912643:P26V00007021": {
    "nenalezeno": true
   },
-  "profil:kr-kralovehradecky:VZ-13177": {
-   "doc_url": "https://zakazky.cenakhk.cz/document_download_148509.html"
+  "rvz:RVZ2600292525": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299039": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297834": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297502": {
+   "doc_url": "https://zakazky.ceproas.cz/contract_display_3204.html?open=doc_zad"
+  },
+  "rvz:RVZ2600299726": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297152": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299249": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296480": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298268": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297829": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297491": {
+   "doc_url": "https://zakazky.spravazeleznic.cz/contract_display_18486.html?open=doc_zad"
+  },
+  "rvz:RVZ2500228687": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298384": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297488": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301049": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299678": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300907": {
+   "nenalezeno": true
   }
  },
  "zpravy": {
@@ -5956,9 +6035,6 @@
   "profil:sken-00085031:VZ-1537": {
    "nenalezeno": true
   },
-  "rvz:RVZ2600069752": {
-   "nenalezeno": true
-  },
   "profil:sken-00085031:VZ-1528": {
    "nenalezeno": true
   },
@@ -6531,9 +6607,6 @@
   "rvz:RVZ2500198027": {
    "nenalezeno": true
   },
-  "profil:sken-48136450:VZ-1304": {
-   "nenalezeno": true
-  },
   "profil:sken-00085031:VZ-1611": {
    "nenalezeno": true
   },
@@ -6576,10 +6649,6 @@
   "rvz:RVZ2600289521": {
    "nenalezeno": true
   },
-  "rvz:RVZ2600085337": {
-   "doc_url": "https://nen.nipez.cz/file?id=4827642545&amp;amp;typ=.pdf&amp;amp;velikost=295654B",
-   "cena": 747003752.86
-  },
   "rvz:RVZ2600076257": {
    "nenalezeno": true
   },
@@ -6613,9 +6682,6 @@
   "profil:sken-00236691:P26V00006916": {
    "nenalezeno": true
   },
-  "profil:kr-kralovehradecky:VZ-12963": {
-   "doc_url": "https://zakazky.cenakhk.cz/document_download_151047.html"
-  },
   "profil:kr-kralovehradecky:VZ-13195": {
    "nenalezeno": true
   },
@@ -6623,6 +6689,370 @@
    "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6741162"
   },
   "rvz:RVZ2600291331": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302624": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302583": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600294802": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302884": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302091": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301945": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296645": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301506": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301153": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300794": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2500084427": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300847": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2500082346": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301090": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300475": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600291219": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600301049": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300026": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299994": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600102950": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600084397": {
+   "doc_url": "https://nen.nipez.cz/file?id=4827913602",
+   "cena": 111061529.84
+  },
+  "rvz:RVZ2600302183": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600110813": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600109017": {
+   "doc_url": "https://nen.nipez.cz/file?id=4830457792"
+  },
+  "rvz:RVZ2600293421": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600112522": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300946": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299466": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297471": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600294800": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299080": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298340": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297919": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600293543": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600284315": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600245262": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299582": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298345": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298657": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297955": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600118418": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600285828": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298384": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297472": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600295791": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600293276": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300513": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600108640": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297468": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600099859": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600290190": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600118611": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600097551": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600287721": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296428": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296653": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296247": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600296164": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600295901": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600295792": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600116366": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600083663": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600287089": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600289655": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297296": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600084136": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299678": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600107915": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600116966": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600284193": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298554": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300907": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600108039": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600299308": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600104393": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600298202": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600085284": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600118694": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600113793": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300264": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600297309": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600083921": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600100118": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600098871": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600097782": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600110684": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600110682": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600082138": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600103770": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600100902": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600109528": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600096695": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600099320": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600108307": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600096732": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600097527": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600086415": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600086683": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600098085": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600087191": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600080763": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300801": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600083547": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600084388": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600080772": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600078185": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600088530": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600088524": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600080717": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600078406": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600074710": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600071969": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600072066": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600066049": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600065206": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600070714": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600097192": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600064704": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600002977": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2500099818": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2500127870": {
    "nenalezeno": true
   }
  }

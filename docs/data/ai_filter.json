@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-02T12:05:21+00:00",
+  "updated": "2026-12-02T12:34:36+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 41,
+  "posouzeno_nyni": 36,
   "celkem": 658,
   "counts": {
-   "ano": 296,
-   "ne": 239,
+   "ano": 295,
+   "ne": 240,
    "nejisto": 123
   },
   "errors": []
@@ -2454,7 +2454,7 @@
   },
   "rvz:RVZ2600302736": {
    "verdikt": "ano",
-   "duvod": "Stavba objektu kostela v muzeu"
+   "duvod": "Postavení objektu kostela – pozemní stavba"
   },
   "rvz:RVZ2600302448": {
    "verdikt": "ano",
@@ -2462,15 +2462,15 @@
   },
   "rvz:RVZ2600302147": {
    "verdikt": "ne",
-   "duvod": "Produktovody, katodová ochrana – inženýrské sítě"
+   "duvod": "Produktovody, katodová ochrana – inženýrská síť"
   },
   "rvz:RVZ2600301395": {
    "verdikt": "nejisto",
-   "duvod": "CPV projektové služby, předmět nejasný"
+   "duvod": "Nejasný předmět, CPV projektové služby"
   },
   "rvz:RVZ2600302444": {
    "verdikt": "ne",
-   "duvod": "Opravy spalovacích motorů"
+   "duvod": "Opravy motorů, nikoli stavba"
   },
   "rvz:RVZ2600302127": {
    "verdikt": "ano",
@@ -2482,11 +2482,11 @@
   },
   "rvz:RVZ2600298598": {
    "verdikt": "ano",
-   "duvod": "Výstavba objektu učeben školy"
+   "duvod": "Výstavba učeben školy – pozemní stavba"
   },
   "rvz:RVZ2600301387": {
    "verdikt": "ne",
-   "duvod": "Servis komponentů, nikoli stavba"
+   "duvod": "Servis komponentů, nestavební"
   },
   "rvz:RVZ2600302719": {
    "verdikt": "ne",
@@ -2494,15 +2494,11 @@
   },
   "rvz:RVZ2600292614": {
    "verdikt": "ano",
-   "duvod": "Energetické úspory staveb v areálu"
+   "duvod": "Energetické úspory budov areálu"
   },
   "rvz:RVZ2600288081": {
    "verdikt": "ne",
    "duvod": "Mosty a silnice"
-  },
-  "rvz:RVZ2600302346": {
-   "verdikt": "nejisto",
-   "duvod": "ZTV – inženýrské sítě a komunikace"
   },
   "rvz:RVZ2600301157": {
    "verdikt": "ano",
@@ -2510,15 +2506,15 @@
   },
   "rvz:RVZ2600300695": {
    "verdikt": "ne",
-   "duvod": "Opěrná zeď a propustek u silnice"
+   "duvod": "Silnice, opěrná zeď, propustek"
   },
   "rvz:RVZ2600299350": {
    "verdikt": "nejisto",
-   "duvod": "Přístřešky, CPV projektové služby, nejasné"
+   "duvod": "Přístřešky, CPV projektové služby – nejasné"
   },
   "rvz:RVZ2600290461": {
-   "verdikt": "ano",
-   "duvod": "Revitalizace objektu muzea – stavební práce"
+   "verdikt": "nejisto",
+   "duvod": "Revitalizace tunelu muzea, nejasný charakter"
   },
   "rvz:RVZ2600299455": {
    "verdikt": "ne",
@@ -2526,7 +2522,7 @@
   },
   "rvz:RVZ2600292525": {
    "verdikt": "ne",
-   "duvod": "Údržba drážního zabezpečovacího zařízení"
+   "duvod": "Údržba železničního zabezpečovacího zařízení"
   },
   "rvz:RVZ2600299039": {
    "verdikt": "ano",
@@ -2537,56 +2533,40 @@
    "duvod": "Převážně technologie prádelny, část stavební"
   },
   "rvz:RVZ2600297502": {
-   "verdikt": "nejisto",
-   "duvod": "Slaboproudé elektroinstalace, bez stavební části"
+   "verdikt": "ne",
+   "duvod": "Slaboproudé elektroinstalace a LAN"
   },
   "rvz:RVZ2600299726": {
    "verdikt": "ne",
    "duvod": "Silnice, most, opěrná zeď"
   },
-  "rvz:RVZ2600297088": {
-   "verdikt": "nejisto",
-   "duvod": "Elektroinstalace dobíjecích stanic, stavební část nejasná"
-  },
   "rvz:RVZ2600297152": {
    "verdikt": "ne",
    "duvod": "Servis osobních vozidel"
   },
-  "profil:sken-00270211:P26V00000036": {
-   "verdikt": "ano",
-   "duvod": "Demolice objektu"
-  },
   "rvz:RVZ2600299249": {
    "verdikt": "ne",
-   "duvod": "ZTV – sítě a komunikace"
+   "duvod": "Technická vybavenost – komunikace, sítě, kanalizace"
   },
   "rvz:RVZ2600296480": {
    "verdikt": "ano",
-   "duvod": "Novostavba hasičské stanice"
+   "duvod": "Novostavba hasičské stanice – pozemní stavba"
   },
   "rvz:RVZ2600298268": {
    "verdikt": "ne",
-   "duvod": "Opravy trakčních motorů"
+   "duvod": "Opravy trakčních motorů, drážní technika"
   },
   "rvz:RVZ2600297829": {
    "verdikt": "ne",
-   "duvod": "Technologie chlazení, nikoli pozemní stavba"
-  },
-  "profil:sken-70889546:P26V00000922": {
-   "verdikt": "nejisto",
-   "duvod": "Pravděpodobně lesní cesta, předmět nejasný"
+   "duvod": "Dodávka a montáž chladicí technologie"
   },
   "rvz:RVZ2600297491": {
    "verdikt": "ne",
-   "duvod": "Železniční zabezpečovací zařízení"
-  },
-  "profil:sken-00268097:P26V00000011": {
-   "verdikt": "ne",
-   "duvod": "Veřejné osvětlení"
+   "duvod": "Údržba železničního zabezpečovacího zařízení"
   },
   "rvz:RVZ2500228687": {
    "verdikt": "ano",
-   "duvod": "Stavební úpravy budovy, požární bezpečnost"
+   "duvod": "Stavební práce v budově, požární bezpečnost"
   },
   "rvz:RVZ2600298384": {
    "verdikt": "ano",
@@ -2594,7 +2574,7 @@
   },
   "rvz:RVZ2600297488": {
    "verdikt": "nejisto",
-   "duvod": "Rekonstrukce budovy, CPV však projektové služby"
+   "duvod": "Rekonstrukce budovy, CPV však značí projekt"
   },
   "rvz:RVZ2600301049": {
    "verdikt": "ano",
@@ -2606,7 +2586,27 @@
   },
   "rvz:RVZ2600300907": {
    "verdikt": "nejisto",
-   "duvod": "Výstavba hal, CPV naznačuje projektové služby"
+   "duvod": "Výstavba hal, CPV a cena značí projekt"
+  },
+  "rvz:RVZ2600302346": {
+   "verdikt": "nejisto",
+   "duvod": "ZTV – inženýrské sítě a komunikace"
+  },
+  "rvz:RVZ2600297088": {
+   "verdikt": "nejisto",
+   "duvod": "Elektroinstalace dobíjecích stanic, stavební část nejasná"
+  },
+  "profil:sken-00270211:P26V00000036": {
+   "verdikt": "ano",
+   "duvod": "Demolice objektu"
+  },
+  "profil:sken-70889546:P26V00000922": {
+   "verdikt": "nejisto",
+   "duvod": "Pravděpodobně lesní cesta, předmět nejasný"
+  },
+  "profil:sken-00268097:P26V00000011": {
+   "verdikt": "ne",
+   "duvod": "Veřejné osvětlení"
   },
   "rvz:RVZ2600111972": {
    "verdikt": "ne",

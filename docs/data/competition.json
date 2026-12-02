@@ -320,6 +320,111 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600296645",
+  "source": "isvz",
+  "title": "Oprava koupelen a WC na budově Réva",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "winner": "M&D Building Group s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-24",
+  "price_contracted": 2883780.02,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 49,
+  "loc_unknown": false,
+  "cpv": [
+   "45453000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/927594",
+  "bidders": [
+   {
+    "nazev": "Kantora s.r.o.",
+    "ico": "",
+    "nid": "cd3dcd52-fe7d-4b25-b230-2e50e94fc612",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TERMGAS s.r.o.",
+    "ico": "",
+    "nid": "cd58f110-2293-4737-bda6-0b3186a80fe9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Otakar Tatera",
+    "ico": "",
+    "nid": "1febd121-bea1-47a9-b305-5fc13ca4bbb2",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hozijiv s.r.o.",
+    "ico": "",
+    "nid": "e253f706-e643-4eaa-b7a1-0cafd79ca8f9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Solution Construction s.r.o.",
+    "ico": "",
+    "nid": "7b914043-b585-4070-a3d2-df19d901ac0d",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Vedo s.r.o.",
+    "ico": "19163495",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M&D Building Group s.r.o.",
+    "ico": "",
+    "nid": "b673cd77-0a9d-4c5e-98ff-c09a51f20e2d",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Avantgarde Europa, a.s.",
+    "ico": "",
+    "nid": "dc401e77-d1aa-42ce-9901-7ff4d4fa347e",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Herdos s.r.o.",
+    "ico": "",
+    "nid": "01a9b835-8063-41a3-b336-0eca6c36f5f2",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600301506",
   "source": "isvz",
   "title": "Rekonstrukce obvodového pláště kostela sv. Vojtěcha",
@@ -454,85 +559,6 @@
   ]
  },
  {
-  "id": "rvz:RVZ2600296645",
-  "source": "profil:sken-00024007",
-  "title": "Oprava koupelen a WC na budově Réva",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "winner": "M&D Building Group s.r.o.",
-  "winner_ico": "22443673",
-  "awarded": "2026-11-24",
-  "price_contracted": 2883780.02,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "45453000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
-  "bidders": [
-   {
-    "nazev": "Kantora s.r.o.",
-    "ico": "21972320",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TERMGAS s.r.o.",
-    "ico": "26007967",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Otakar Tatera",
-    "ico": "16198433",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Hozijiv s.r.o.",
-    "ico": "06111092",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solution Construction s.r.o.",
-    "ico": "17708095",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Vedo s.r.o.",
-    "ico": "19163495",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "M&D Building Group s.r.o.",
-    "ico": "22443673",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Avantgarde Europa, a.s.",
-    "ico": "28182031",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Herdos s.r.o.",
-    "ico": "62027026",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "profil:sken-27520536:VZ-6445",
   "source": "profil:sken-27520536",
   "title": "NPK, a.s., Litomyšlská nemocnice – stavební úpravy části 2NP pavilonu „I“, spojení sesteren",
@@ -637,37 +663,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40476165"
- },
- {
-  "id": "profil:sken-x:VZ-13349",
-  "source": "profil:sken-x",
-  "title": "Oprava schodiště",
-  "authority": "Vyšší odborná škola zdravotnická a Střední zdravotnická škola, Hradec Králové, Komenského 234",
-  "authority_ico": "",
-  "winner": "Podlahy Tomek s.r.o.",
-  "winner_ico": "09299572",
-  "awarded": "2026-11-24",
-  "price_contracted": 1694179.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "44233000"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://zakazky.cenakhk.cz/profile_display_73.html",
-  "bidders": [
-   {
-    "nazev": "Podlahy Tomek s.r.o.",
-    "ico": "09299572",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2600300847",
@@ -2058,75 +2053,6 @@
     "cena": null,
     "poradi": 1,
     "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "profil:sken-00085031:VZ-1568",
-  "source": "profil:sken-00085031",
-  "title": "Výstavba FVE SÚS, Doubravice 98",
-  "authority": "Správa a údržba silnic Pardubického kraje",
-  "authority_ico": "00085031",
-  "winner": "ENVO s.r.o.",
-  "winner_ico": "08301514",
-  "awarded": "2026-11-12",
-  "price_contracted": 672013.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 23,
-  "loc_unknown": false,
-  "cpv": [
-   "09332000"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://ezak.suspk.cz",
-  "bidders": [
-   {
-    "nazev": "AC & HS, s.r.o.",
-    "ico": "03172007",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Coleman S.I., a.s.",
-    "ico": "25350048",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ENVO s.r.o.",
-    "ico": "08301514",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "GVHS, s.r.o.",
-    "ico": "08715670",
-    "cena": null,
-    "vyloucen": false,
-    "odstoupil": true,
-    "duvod": "odstoupil nebo odmítl uzavřít smlouvu nebo neposkytl potřebnou součinnost"
-   },
-   {
-    "nazev": "RWX, s.r.o.",
-    "ico": "14235111",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solar System CZ s.r.o.",
-    "ico": "11979453",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TRIDEX, a.s.",
-    "ico": "24760285",
-    "cena": null,
     "vyloucen": false
    }
   ]
@@ -15588,6 +15514,40 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39256530"
+ },
+ {
+  "id": "rvz:RVZ2600104930",
+  "source": "isvz",
+  "title": "Stavební opravy terasy - Aquacentrum",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "winner": "3K stavby s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-08-21",
+  "price_contracted": 2567955.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 49,
+  "loc_unknown": false,
+  "cpv": [
+   "45453000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/897740",
+  "bidders": [
+   {
+    "nazev": "3K stavby s.r.o.",
+    "ico": "03222683",
+    "nid": "578b653c-b085-4702-9fb4-de71baf4b181",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600052154",
