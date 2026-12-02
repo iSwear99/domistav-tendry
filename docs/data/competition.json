@@ -1,8 +1,197 @@
 [
  {
-  "id": "profil:kr-kralovehradecky:VZ-12963",
-  "source": "profil:kr-kralovehradecky",
-  "title": "Rekonstrukce internátu v Opočně – 1. NP – dva byty a zázemí pro ředitelství DD Sedloňov – stavební práce",
+  "id": "rvz:RVZ2600302624",
+  "source": "isvz",
+  "title": "VP č. 2 z RD č. 26105002431 - Roční kontroly, opravy a plnění RHP",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Karel Jandák",
+  "winner_ico": "15337880",
+  "awarded": "2026-11-30",
+  "price_contracted": 214965.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50413200"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038758",
+  "bidders": [
+   {
+    "nazev": "Karel Jandák",
+    "ico": "",
+    "nid": "7d0a6ef1-86ed-4a33-abee-23ee1ff71709",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40550694"
+ },
+ {
+  "id": "rvz:RVZ2600302583",
+  "source": "isvz",
+  "title": "DP oprava TJS 560, 024-50-98, 464/2026-7214",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "CROY s.r.o.",
+  "winner_ico": "45147647",
+  "awarded": "2026-11-30",
+  "price_contracted": 64594.6,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "34960000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038806",
+  "bidders": [
+   {
+    "nazev": "CROY s.r.o.",
+    "ico": "",
+    "nid": "013c6eab-51dc-455e-824d-210bb8df5a7f",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600294802",
+  "source": "isvz",
+  "title": "I/36 Holice, ul. Hradecká , oprava AB, (II. krok - program DGN)",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "CONSULTEST s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-27",
+  "price_contracted": 88768.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 21,
+  "loc_unknown": false,
+  "cpv": [
+   "45122000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/925787",
+  "bidders": [
+   {
+    "nazev": "VIAKONTROL, spol. s r.o.",
+    "ico": "",
+    "nid": "834c41db-e025-4b68-9795-8330f6f9a936",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "CONSULTEST s.r.o.",
+    "ico": "",
+    "nid": "7b6e1c8b-729e-437e-9954-7b7bd533ab05",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Silniční vývoj a laboratoř, s.r.o.",
+    "ico": "",
+    "nid": "49e4492e-55fa-477a-9165-9aab9e99c53d",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40530026"
+ },
+ {
+  "id": "rvz:RVZ2600302884",
+  "source": "isvz",
+  "title": "I/11, I/14, I/16 Výstavba ASD Petrovice, Červený Kostelec a Vidochov",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "CAMEA Technology, a.s.",
+  "winner_ico": "06230831",
+  "awarded": "2026-11-27",
+  "price_contracted": 3962242.09,
+  "estimated": false,
+  "value": 4220000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "cpv": [
+   "38127000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://www.tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "CAMEA Technology, a.s.",
+    "ico": "06230831",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600302091",
+  "source": "isvz",
+  "title": "VP č. 46 z RD č. 25105002322 Opravy a údržby osobních vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROAUTO Hradec Králové, s.r.o.",
+  "winner_ico": "27518141",
+  "awarded": "2026-11-26",
+  "price_contracted": 2922.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50112000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038346",
+  "bidders": [
+   {
+    "nazev": "PROAUTO Hradec Králové, s.r.o.",
+    "ico": "",
+    "nid": "791bb8ef-1a3b-4979-8cf6-92aa0d90a591",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600301945",
+  "source": "isvz",
+  "title": "Rekonstrukce internátu v Opočně - 1. NP - dva byty a zázemí pro ředitelství DD Sedloňov - stavební práce",
   "authority": "Královéhradecký kraj",
   "authority_ico": "70889546",
   "winner": "Kantora s.r.o.",
@@ -10,18 +199,29 @@
   "awarded": "2026-11-25",
   "price_contracted": 13603960.43,
   "estimated": false,
-  "value": null,
+  "value": 15512160.0,
   "price_paid": null,
   "growth_pct": null,
-  "dist_km": 42,
+  "dist_km": 24,
   "loc_unknown": false,
   "cpv": [
-   "45454100"
+   "45000000",
+   "45454100",
+   "45111100",
+   "45453000"
   ],
   "kind": "VZ",
   "kw_match": false,
   "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "bidders": [
+   {
+    "nazev": "Kantora s.r.o.",
+    "ico": "21972320",
+    "cena": 13603960.43,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
    {
     "nazev": "CE-ING s.r.o.",
     "ico": "04475631",
@@ -38,12 +238,6 @@
     "nazev": "IRBOS s.r.o.",
     "ico": "25933094",
     "cena": 15503606.49,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kantora s.r.o.",
-    "ico": "21972320",
-    "cena": 13603960.43,
     "vyloucen": false
    },
    {
@@ -89,7 +283,10 @@
     "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40499626"
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40499626",
+  "slouceno": [
+   "profil:kr-kralovehradecky:VZ-12963"
+  ]
  },
  {
   "id": "rvz:RVZ2600112031",
@@ -118,6 +315,219 @@
     "nazev": "Zich a spol., s.r.o.",
     "ico": "25267027",
     "cena": 12485800.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600301506",
+  "source": "isvz",
+  "title": "Rekonstrukce obvodového pláště kostela sv. Vojtěcha",
+  "authority": "Obec Slatina",
+  "authority_ico": "00234885",
+  "winner": "RE IN s.r.o.",
+  "winner_ico": "48109339",
+  "awarded": "2026-11-24",
+  "price_contracted": 2616145.03,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45212300"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/932715",
+  "bidders": [
+   {
+    "nazev": "RE IN s.r.o.",
+    "ico": "48109339",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600301153",
+  "source": "isvz",
+  "title": "Převzetí a odstranění odpadů a VŽP oprávněnou osobou – 22.DP",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "AVE CZ odpadové hospodářství s.r.o.",
+  "winner_ico": "49356089",
+  "awarded": "2026-11-24",
+  "price_contracted": 15162.7,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "90500000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038056",
+  "bidders": [
+   {
+    "nazev": "AVE CZ odpadové hospodářství s.r.o.",
+    "ico": "",
+    "nid": "085bd600-d6ed-43cd-86b3-a0593ac5c638",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300794",
+  "source": "isvz",
+  "title": "Převzetí a odstranění odpadů a VŽP oprávněnou osobou – 21.DP",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "AVE CZ odpadové hospodářství s.r.o.",
+  "winner_ico": "49356089",
+  "awarded": "2026-11-24",
+  "price_contracted": 36548.5,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "90500000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038053",
+  "bidders": [
+   {
+    "nazev": "AVE CZ odpadové hospodářství s.r.o.",
+    "ico": "",
+    "nid": "085bd600-d6ed-43cd-86b3-a0593ac5c638",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2500084427",
+  "source": "isvz",
+  "title": "ZBV  2 Zl 3 I/37 MÚK Medlešice, dostavba",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "STRABAG SIS a.s.",
+  "winner_ico": "45359041",
+  "awarded": "2026-11-24",
+  "price_contracted": 50398455.91,
+  "estimated": false,
+  "value": 76040821.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45233120"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "STRABAG SIS a.s.",
+    "ico": "45359041",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600296645",
+  "source": "profil:sken-00024007",
+  "title": "Oprava koupelen a WC na budově Réva",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "winner": "M&D Building Group s.r.o.",
+  "winner_ico": "22443673",
+  "awarded": "2026-11-24",
+  "price_contracted": 2883780.02,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45453000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
+  "bidders": [
+   {
+    "nazev": "Kantora s.r.o.",
+    "ico": "21972320",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TERMGAS s.r.o.",
+    "ico": "26007967",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Otakar Tatera",
+    "ico": "16198433",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hozijiv s.r.o.",
+    "ico": "06111092",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Solution Construction s.r.o.",
+    "ico": "17708095",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Vedo s.r.o.",
+    "ico": "19163495",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M&D Building Group s.r.o.",
+    "ico": "22443673",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Avantgarde Europa, a.s.",
+    "ico": "28182031",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Herdos s.r.o.",
+    "ico": "62027026",
+    "cena": null,
     "vyloucen": false
    }
   ]
@@ -229,6 +639,104 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40476165"
  },
  {
+  "id": "profil:sken-x:VZ-13349",
+  "source": "profil:sken-x",
+  "title": "Oprava schodiště",
+  "authority": "Vyšší odborná škola zdravotnická a Střední zdravotnická škola, Hradec Králové, Komenského 234",
+  "authority_ico": "",
+  "winner": "Podlahy Tomek s.r.o.",
+  "winner_ico": "09299572",
+  "awarded": "2026-11-24",
+  "price_contracted": 1694179.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "44233000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://zakazky.cenakhk.cz/profile_display_73.html",
+  "bidders": [
+   {
+    "nazev": "Podlahy Tomek s.r.o.",
+    "ico": "09299572",
+    "cena": null,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300847",
+  "source": "isvz",
+  "title": "DP 3/26 Havarijní oprava výdejní ohřevné vany,62823/26",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "T R E F A  spol. s r.o.",
+  "winner_ico": "15061451",
+  "awarded": "2026-11-23",
+  "price_contracted": 5209.92,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50883000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038074",
+  "bidders": [
+   {
+    "nazev": "T R E F A  spol. s r.o.",
+    "ico": "",
+    "nid": "ff38faff-138a-4db7-b48e-0608ab0246a2",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2500082346",
+  "source": "isvz",
+  "title": "ZBV  2 ZL 3  D35 Opatovice - Časy, III/32274 Městec - Turov, oprava návozových tras",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "STRABAG SIS a.s.",
+  "winner_ico": "45359041",
+  "awarded": "2026-11-23",
+  "price_contracted": 3783374.67,
+  "estimated": false,
+  "value": 6792245.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 17,
+  "loc_unknown": false,
+  "cpv": [
+   "45233223"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "STRABAG SIS a.s.",
+    "ico": "45359041",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600291331",
   "source": "profil:pardubice",
   "title": "Odstranění oplocení neveřejného pozemku města u Aquacentra",
@@ -327,6 +835,108 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40524462"
  },
  {
+  "id": "rvz:RVZ2600301090",
+  "source": "isvz",
+  "title": "SZ Náchod – Kompletní tapetářské práce v Zámecké obrazárně (Herně) v hlavní budově / paláci Smiřických",
+  "authority": "Národní památkový ústav",
+  "authority_ico": "75032333",
+  "winner": "Pavel Vícha",
+  "winner_ico": "12120472",
+  "awarded": "2026-11-19",
+  "price_contracted": 398900.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 37,
+  "loc_unknown": false,
+  "cpv": [
+   "45432000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036482",
+  "bidders": [
+   {
+    "nazev": "Pavel Vícha",
+    "ico": "12120472",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40419981"
+ },
+ {
+  "id": "rvz:RVZ2600300475",
+  "source": "isvz",
+  "title": "Úpa, Trutnov, rekonstrukce nábřežní zdi, ř. km 48,487 – 48,797",
+  "authority": "Povodí Labe, státní podnik",
+  "authority_ico": "70890005",
+  "winner": "MDS solution s.r.o.",
+  "winner_ico": "07674856",
+  "awarded": "2026-11-19",
+  "price_contracted": 16198206.38,
+  "estimated": false,
+  "value": 14305000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "cpv": [
+   "45246100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.eagri.cz/profile_display_1804.html",
+  "bidders": [
+   {
+    "nazev": "MDS solution s.r.o.",
+    "ico": "07674856",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600291219",
+  "source": "isvz",
+  "title": "Servis a opravy potápěčského vybavení v letech 2026 - 2028 - RD",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "FINNSUB s.r.o.",
+  "winner_ico": "26084091",
+  "awarded": "2026-11-19",
+  "price_contracted": 2479338.84,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "37412200"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033163",
+  "bidders": [
+   {
+    "nazev": "FINNSUB s.r.o.",
+    "ico": "",
+    "nid": "5591b154-dd88-481b-902f-4dcecb20eba7",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40419449"
+ },
+ {
   "id": "rvz:RVZ2600294093",
   "source": "profil:sken-68407700",
   "title": "EduInfra_02_23_023_192_Modernizace WiFi sítě",
@@ -365,6 +975,108 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40451997"
  },
  {
+  "id": "rvz:RVZ2600301049",
+  "source": "isvz",
+  "title": "Stavební úpravy západní části 1.NP pavilonu D pro potřeby onkologie III.",
+  "authority": "Oblastní nemocnice Trutnov a.s.",
+  "authority_ico": "26000237",
+  "winner": "ELEKTRO MOSEV spol. s r.o.",
+  "winner_ico": "42228573",
+  "awarded": "2026-11-18",
+  "price_contracted": 8409049.58,
+  "estimated": false,
+  "value": 10689173.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45215100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.cenakhk.cz/company_detail_1356.html",
+  "bidders": [
+   {
+    "nazev": "ELEKTRO MOSEV spol. s r.o.",
+    "ico": "42228573",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300026",
+  "source": "isvz",
+  "title": "DP oprava VW Transporter 212-46-36, 453/2026-7214",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Louda Auto a.s.",
+  "winner_ico": "46358714",
+  "awarded": "2026-11-18",
+  "price_contracted": 23380.76,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50110000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037634",
+  "bidders": [
+   {
+    "nazev": "Louda Auto a.s.",
+    "ico": "",
+    "nid": "5918a210-c0c6-4197-8ea7-3ae56c62ba1d",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600299994",
+  "source": "isvz",
+  "title": "VP č. 45 z RD č. 25105002322 Opravy a údržby osobních vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROAUTO Hradec Králové, s.r.o.",
+  "winner_ico": "27518141",
+  "awarded": "2026-11-18",
+  "price_contracted": 4142.1,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50112000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037239",
+  "bidders": [
+   {
+    "nazev": "PROAUTO Hradec Králové, s.r.o.",
+    "ico": "",
+    "nid": "791bb8ef-1a3b-4979-8cf6-92aa0d90a591",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600100917",
   "source": "profil:hradec-kralove",
   "title": "Cyklostezka Kamenný most Plácky – Skleníky Třebeš – I. etapa - PD",
@@ -392,6 +1104,315 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600102950",
+  "source": "isvz",
+  "title": "OPRAVY A UDRŽOVÁNÍ STROJNÍHO ZAŘÍZENÍ EOP",
+  "authority": "Elektrárny Opatovice, a.s.",
+  "authority_ico": "27567320",
+  "winner": "Energetické opravny, a.s.",
+  "winner_ico": "25040707",
+  "awarded": "2026-11-17",
+  "price_contracted": 300000000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 5,
+  "loc_unknown": false,
+  "cpv": [
+   "50530000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00018002",
+  "bidders": [
+   {
+    "nazev": "Energetické opravny, a.s.",
+    "ico": "",
+    "nid": "a7485b89-4909-4a15-b803-46e06a53bd2c",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600084397",
+  "source": "isvz",
+  "title": "Novostavba hasičské stanice Poděbrady HZS Stčk",
+  "authority": "Hasičský záchranný sbor Středočeského kraje",
+  "authority_ico": "70885371",
+  "winner": "S T A K O společnost s ručením omezeným",
+  "winner_ico": "42228468",
+  "awarded": "2026-11-16",
+  "price_contracted": 112419243.39,
+  "estimated": false,
+  "value": 116308666.32,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "cpv": [
+   "45216121"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011016",
+  "bidders": [
+   {
+    "nazev": "KAMI PROFIT, s.r.o.",
+    "ico": "",
+    "nid": "ecff9c0c-fc77-4c6c-946b-22af504f1fbe",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Polabská stavební CZ, s.r.o.",
+    "ico": "",
+    "nid": "a1e49e6c-e562-4e78-ae7a-bb26b37cd264",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "OHLA ŽS, a.s.",
+    "ico": "",
+    "nid": "3fa318ba-9aa3-4a44-bf5a-6a336f20a2e5",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Metrostav CZ s.r.o.",
+    "ico": "",
+    "nid": "7145b427-3292-401d-9054-b211fdb7e637",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "UNISTAV CONSTRUCTION a.s.",
+    "ico": "",
+    "nid": "3f5fb6c5-4c34-43e6-bd2b-c29791b538af",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPP Group a.s.",
+    "ico": "",
+    "nid": "3c43fb7d-5d6a-441b-8dbe-fd1d5ff41b6b",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STYLBAU, s.r.o.",
+    "ico": "",
+    "nid": "8fc37142-1be4-4aae-ab7a-8b51d36e0a79",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VALC, s.r.o.",
+    "ico": "",
+    "nid": "554b2996-8513-4961-9a96-b5437cad0b06",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "S T A K O společnost s ručením omezeným",
+    "ico": "42228468",
+    "nid": "22c054ee-0fc6-437d-a669-9b9e92b3c4b6",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "POZIMOS, a.s.",
+    "ico": "",
+    "nid": "bb470e3c-3eea-4d5c-bb3e-9d9460695bb1",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "BHSK, a.s.",
+    "ico": "",
+    "nid": "73cf3f1d-0021-4641-96f7-6ba5f9d74322",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RONELI Construction a.s.",
+    "ico": "",
+    "nid": "27c0c1b7-b949-4ad9-9156-6e8c8765f575",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Odstoupení dodavatele ze zadávacího řízení"
+   },
+   {
+    "nazev": "STAFIKO PODĚBRADY spol. s r.o.",
+    "ico": "",
+    "nid": "d08be818-c97b-4307-9db6-e2e205ed8274",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40384481",
+  "slouceno": [
+   "rvz:RVZ2600084324"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600302183",
+  "source": "isvz",
+  "title": "Hrubá stavba přístavby sociálního zařízení a příslušenství",
+  "authority": "OBEC ŠESTAJOVICE",
+  "authority_ico": "00529991",
+  "winner": "STAVIX s.r.o.",
+  "winner_ico": "27526984",
+  "awarded": "2026-11-16",
+  "price_contracted": 2792479.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 22,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038760",
+  "bidders": [
+   {
+    "nazev": "ŠTĚPÁNEK, spol. s r.o.",
+    "ico": "",
+    "nid": "7aa8b6df-3ab9-421e-b23b-34b4b492978e",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAVIX s.r.o.",
+    "ico": "",
+    "nid": "dc537158-9d2f-4d29-af05-ec2a1c2f7570",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavební firma Hanuš, s.r.o.",
+    "ico": "27523870",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600110813",
+  "source": "isvz",
+  "title": "Odkanalizování a čištění odpadních vod z obce Sloveč, včetně jejích místních částí Kamilov a Střihov",
+  "authority": "Vodovody a kanalizace Nymburk, a.s.",
+  "authority_ico": "46357009",
+  "winner": "VPK Suchý s.r.o.; POHL cz, a.s.",
+  "winner_ico": "27085201; 25606468",
+  "awarded": "2026-11-16",
+  "price_contracted": 162000000.0,
+  "estimated": false,
+  "value": 178492437.4,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 34,
+  "loc_unknown": false,
+  "cpv": [
+   "45232400",
+   "45232423",
+   "45112000",
+   "45232150",
+   "45317000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/vaknymburk",
+  "bidders": [
+   {
+    "nazev": "VPK Suchý s.r.o. + POHL cz, a.s.",
+    "ico": "27085201",
+    "icos": [
+     "27085201",
+     "25606468"
+    ],
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600086089",
+  "source": "isvz",
+  "title": "Revitalizace endoskopického oddělení ONN a. s",
+  "authority": "Oblastní nemocnice Náchod a.s.",
+  "authority_ico": "26000202",
+  "winner": "PS-STAV Náchod s. r. o.",
+  "winner_ico": "28858531",
+  "awarded": "2026-11-16",
+  "price_contracted": 28113302.63,
+  "estimated": false,
+  "value": 23450360.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 37,
+  "loc_unknown": false,
+  "cpv": [
+   "45215100",
+   "45215140"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.cenakhk.cz/profile_display_1330.html",
+  "bidders": [
+   {
+    "nazev": "PS-STAV Náchod s. r. o.",
+    "ico": "28858531",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39189854?backlink=gi2wp"
  },
  {
   "id": "profil:pvu:00256552:P26V00006100",
@@ -431,8 +1452,214 @@
   ]
  },
  {
-  "id": "profil:sken-48136450:VZ-1304",
-  "source": "profil:sken-48136450",
+  "id": "rvz:RVZ2600109017",
+  "source": "isvz",
+  "title": "KŘP Khk - Dopravní inspektorát Trutnov, Horská 78 - rekonstrukce objektu\"",
+  "authority": "Krajské ředitelství policie Královéhradeckého kraje",
+  "authority_ico": "75151545",
+  "winner": "J. Pišta a spol., společnost s r.o.",
+  "winner_ico": "00578894",
+  "awarded": "2026-11-13",
+  "price_contracted": 18763379.64,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020798",
+  "bidders": [
+   {
+    "nazev": "Ingplan s.r.o.",
+    "ico": "",
+    "nid": "ef0b8ef9-7b15-4ef3-badc-c6d5ba5749f2",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "ASJ s.r.o.",
+    "ico": "",
+    "nid": "1e8f0b1b-8ba1-4b46-8029-9e7aa142673f",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAVEBNĚ DOPRAVNÍ TRUTNOV s.r.o.",
+    "ico": "",
+    "nid": "a66f64ac-31d3-4323-b5e9-1c45757cc804",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELMON spol. s r.o.",
+    "ico": "",
+    "nid": "0f6e8434-189d-4779-ba67-7da01bcb0ac8",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Broumovské stavební sdružení s.r.o.",
+    "ico": "",
+    "nid": "c168b49b-20bb-4c76-878d-c1d4465e5528",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SILUS s.r.o.",
+    "ico": "",
+    "nid": "7fa49608-43a7-48b0-acfb-2c9c6fae240c",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "HAS STAVBY s.r.o.",
+    "ico": "",
+    "nid": "af248ce6-3b08-40f7-bc02-a8c18d25dcba",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "V-work s.r.o.",
+    "ico": "",
+    "nid": "e94fc32a-b86a-41e9-831f-7bbbae73a380",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ANTON A SYN s.r.o.",
+    "ico": "",
+    "nid": "dd38f179-ab1f-4b16-b4ee-ace36a679bac",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "J. Pišta a spol., společnost s r.o.",
+    "ico": "",
+    "nid": "a67ce1fb-4d04-4ea4-911c-4aa26cb385e0",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "OKTA GROUP s.r.o.",
+    "ico": "",
+    "nid": "f7b32e27-afeb-44b7-8aa2-ae48bfc3f225",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40354109"
+ },
+ {
+  "id": "rvz:RVZ2600293421",
+  "source": "isvz",
+  "title": "Pošta Hlinsko v Čechách – rekonstrukce kotelny",
+  "authority": "Česká pošta, s.p.",
+  "authority_ico": "47114983",
+  "winner": "VK INVESTING s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-13",
+  "price_contracted": 923649.73,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 49,
+  "loc_unknown": false,
+  "cpv": [
+   "45331110"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/924454",
+  "bidders": [
+   {
+    "nazev": "TERMGAS s.r.o.",
+    "ico": "",
+    "nid": "cd58f110-2293-4737-bda6-0b3186a80fe9",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FleetCom s.r.o.",
+    "ico": "",
+    "nid": "dfb6203b-0bb0-4ceb-aad8-a529adb7637f",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ENBRA, a.s.",
+    "ico": "",
+    "nid": "932c008c-86dc-423a-95f0-1bccc117fce0",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ERMONT spol. s r. o.",
+    "ico": "",
+    "nid": "10030096-045e-4dfe-bbef-10758e72b226",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Tojapa s.r.o.",
+    "ico": "",
+    "nid": "f4bd7b65-7748-41ce-b20f-36ff0c41525c",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VK INVESTING s.r.o.",
+    "ico": "",
+    "nid": "2bf7e484-3759-4b5b-a157-acb28a5ddd17",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40364021?backlink=pbgwq"
+ },
+ {
+  "id": "rvz:RVZ2600112522",
+  "source": "isvz",
   "title": "Servis a opravy manipulační techniky",
   "authority": "Česká národní banka",
   "authority_ico": "48136450",
@@ -441,27 +1668,464 @@
   "awarded": "2026-11-13",
   "price_contracted": 440120.0,
   "estimated": false,
-  "value": null,
+  "value": 2679200.0,
   "price_paid": null,
   "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
+  "dist_km": 4,
+  "loc_unknown": false,
   "cpv": [
-   "42410000"
+   "42410000",
+   "50000000"
   ],
   "kind": "VZ",
   "kw_match": true,
   "url": "https://ezak.cnb.cz",
   "bidders": [
    {
+    "nazev": "Jaroslav Brestovanský",
+    "ico": "60178523",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
     "nazev": "Belet a.s.",
     "ico": "47780321",
+    "cena": null,
+    "poradi": 1,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "slouceno": [
+   "profil:sken-48136450:VZ-1304"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300946",
+  "source": "isvz",
+  "title": "KŘP Khk - DI Trutnov, Horská 78 - rekonstrukce objektu",
+  "authority": "Krajské ředitelství policie Královéhradeckého kraje",
+  "authority_ico": "75151545",
+  "winner": "J. Pišta a spol., společnost s r.o.",
+  "winner_ico": "05789894",
+  "awarded": "2026-11-13",
+  "price_contracted": 18763379.64,
+  "estimated": false,
+  "value": 21372911.9,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45213150"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/profil/KRPHR",
+  "bidders": [
+   {
+    "nazev": "J. Pišta a spol., společnost s r.o.",
+    "ico": "05789894",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40354109"
+ },
+ {
+  "id": "rvz:RVZ2600299466",
+  "source": "isvz",
+  "title": "I/14 Červený Kostelec - Náchod, výměna oken",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "WH Develop s.r.o.",
+  "winner_ico": "28116992",
+  "awarded": "2026-11-13",
+  "price_contracted": 5870766.0,
+  "estimated": false,
+  "value": 5295000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "cpv": [
+   "45421100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "WH Develop s.r.o.",
+    "ico": "28116992",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false,
+    "nid": "5cea7119-3680-43d5-b848-8ba1a582b29c"
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40433157",
+  "slouceno": [
+   "rvz:RVZ2600289564"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600297471",
+  "source": "isvz",
+  "title": "VP č. 7 z RD č. 26105002210 Záruční a pozáruční opravy a servis vozidel IVECO kategorie N2 a M3",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "KAR-mobil s.r.o.",
+  "winner_ico": "25352776",
+  "awarded": "2026-11-13",
+  "price_contracted": 3503.5,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50110000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036213",
+  "bidders": [
+   {
+    "nazev": "KAR-mobil s.r.o.",
+    "ico": "",
+    "nid": "4cc38685-a248-412e-a3f0-3870705b6557",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600294800",
+  "source": "isvz",
+  "title": "2026/2 Vysočina sestavení programu DGN vozovek",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "Silniční vývoj a laboratoř, s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-12",
+  "price_contracted": 187500.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 47,
+  "loc_unknown": false,
+  "cpv": [
+   "45122000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/925784",
+  "bidders": [
+   {
+    "nazev": "VIAKONTROL, spol. s r.o.",
+    "ico": "",
+    "nid": "834c41db-e025-4b68-9795-8330f6f9a936",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Silniční vývoj a laboratoř, s.r.o.",
+    "ico": "",
+    "nid": "49e4492e-55fa-477a-9165-9aab9e99c53d",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40344385"
+ },
+ {
+  "id": "rvz:RVZ2600299080",
+  "source": "isvz",
+  "title": "Sil. I. tř. Pardubického kraje, oprava AHV, mikrovlnná technologie",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "FUTTEC REPAIRS, s.r.o.",
+  "winner_ico": "09743936",
+  "awarded": "2026-11-12",
+  "price_contracted": 8850700.0,
+  "estimated": false,
+  "value": 8851000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45233141"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://www.tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "FUTTEC REPAIRS, s.r.o.",
+    "ico": "09743936",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600298340",
+  "source": "isvz",
+  "title": "DP č.4 k RD opravy a servis vozidel Iveco",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "MALINA - VRŠE s.r.o.",
+  "winner_ico": "27462889",
+  "awarded": "2026-11-12",
+  "price_contracted": 22746.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50114000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036809",
+  "bidders": [
+   {
+    "nazev": "MALINA - VRŠE s.r.o.",
+    "ico": "",
+    "nid": "0e4a9ed7-3bae-4c93-874b-07ae92d04a85",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600297919",
+  "source": "isvz",
+  "title": "Opravy a revize SUEZ 3 v letech 2026-2027 - 1. DP",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "SOHOS, s.r.o.",
+  "winner_ico": "63076551",
+  "awarded": "2026-11-12",
+  "price_contracted": 229176.42,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50110000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036568",
+  "bidders": [
+   {
+    "nazev": "SOHOS, s.r.o.",
+    "ico": "",
+    "nid": "c6d7cb74-e358-4c75-b68f-4db4b8cc65b4",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600293543",
+  "source": "isvz",
+  "title": "RD - mytí, čištění a opravy stanů v období 11/2026 - 10/2028",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "TenTex line s.r.o.",
+  "winner_ico": "05462711",
+  "awarded": "2026-11-12",
+  "price_contracted": 2066115.7,
+  "estimated": false,
+  "value": 2066115.7,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50800000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034155",
+  "bidders": [
+   {
+    "nazev": "TenTex line s.r.o.",
+    "ico": "",
+    "nid": "b95440e1-5da6-41ea-9ee0-267d7bb9f3e2",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40327181"
+ },
+ {
+  "id": "rvz:RVZ2600284315",
+  "source": "isvz",
+  "title": "Kolín, nocležny a byt.j. - opravné práce",
+  "authority": "České dráhy",
+  "authority_ico": "70994226",
+  "winner": "Hozijiv s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-12",
+  "price_contracted": 11248091.13,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 45,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/910309",
+  "bidders": [
+   {
+    "nazev": "Hozijiv s.r.o.",
+    "ico": "",
+    "nid": "e253f706-e643-4eaa-b7a1-0cafd79ca8f9",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600245262",
+  "source": "isvz",
+  "title": "Sanace severního ohniska v lokalitě obalovny Modřec",
+  "authority": "Skanska Asfalt s.r.o.",
+  "authority_ico": "24123641",
+  "winner": "FCC Česká republika, s.r.o.",
+  "winner_ico": "45809712",
+  "awarded": "2026-11-12",
+  "price_contracted": 7609000.0,
+  "estimated": false,
+  "value": 8550000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "90700000",
+   "90711300",
+   "90722100",
+   "90722200",
+   "90730000",
+   "90733900",
+   "45111200",
+   "45112000",
+   "45255500"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.vhodne-uverejneni.cz/profil/skanska-asfalt-s-r-o",
+  "bidders": [
+   {
+    "nazev": "FCC Česká republika, s.r.o.",
+    "ico": "45809712",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "profil:sken-00085031:VZ-1568",
+  "source": "profil:sken-00085031",
+  "title": "Výstavba FVE SÚS, Doubravice 98",
+  "authority": "Správa a údržba silnic Pardubického kraje",
+  "authority_ico": "00085031",
+  "winner": "ENVO s.r.o.",
+  "winner_ico": "08301514",
+  "awarded": "2026-11-12",
+  "price_contracted": 672013.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 23,
+  "loc_unknown": false,
+  "cpv": [
+   "09332000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://ezak.suspk.cz",
+  "bidders": [
+   {
+    "nazev": "AC & HS, s.r.o.",
+    "ico": "03172007",
     "cena": null,
     "vyloucen": false
    },
    {
-    "nazev": "Jaroslav Brestovanský",
-    "ico": "60178523",
+    "nazev": "Coleman S.I., a.s.",
+    "ico": "25350048",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ENVO s.r.o.",
+    "ico": "08301514",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "GVHS, s.r.o.",
+    "ico": "08715670",
+    "cena": null,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "odstoupil nebo odmítl uzavřít smlouvu nebo neposkytl potřebnou součinnost"
+   },
+   {
+    "nazev": "RWX, s.r.o.",
+    "ico": "14235111",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Solar System CZ s.r.o.",
+    "ico": "11979453",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TRIDEX, a.s.",
+    "ico": "24760285",
     "cena": null,
     "vyloucen": false
    }
@@ -489,6 +2153,106 @@
   "kind": "VZMR",
   "kw_match": false,
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037444"
+ },
+ {
+  "id": "rvz:RVZ2600299582",
+  "source": "isvz",
+  "title": "Čáslav/Chotusice - Havarijní oprava/výměna elektro a technologie",
+  "authority": "Armádní Servisní, příspěvková organizace",
+  "authority_ico": "60460580",
+  "winner": "DISA s.r.o.",
+  "winner_ico": "29380367",
+  "awarded": "2026-11-11",
+  "price_contracted": 2631320.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 39,
+  "loc_unknown": false,
+  "cpv": [
+   "45200000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037466",
+  "bidders": [
+   {
+    "nazev": "DISA s.r.o.",
+    "ico": "",
+    "nid": "c122adb3-c9e4-4822-b589-02b6a125a6e3",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40347853"
+ },
+ {
+  "id": "rvz:RVZ2600298345",
+  "source": "isvz",
+  "title": "DP č.11 k RD opravy a servis vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Autoservis Fáblovka s.r.o.",
+  "winner_ico": "08871281",
+  "awarded": "2026-11-11",
+  "price_contracted": 107783.5,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50100000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036813",
+  "bidders": [
+   {
+    "nazev": "Autoservis Fáblovka s.r.o.",
+    "ico": "",
+    "nid": "5986d918-3c2c-4ed9-89c2-e7b8156874ac",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600290378",
+  "source": "isvz",
+  "title": "Rychnov nad Kněžnou - Oprava podlah a maleb po havárii ÚT II",
+  "authority": "VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY",
+  "authority_ico": "41197518",
+  "winner": "VIXEL Group s.r.o.",
+  "winner_ico": "09603115",
+  "awarded": "2026-11-11",
+  "price_contracted": 186695.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/921018",
+  "bidders": [
+   {
+    "nazev": "VIXEL Group s.r.o.",
+    "ico": "09603115",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600289521",
@@ -581,25 +2345,190 @@
   ]
  },
  {
-  "id": "rvz:RVZ2600290378",
-  "source": "profil:sken-41197518",
-  "title": "Rychnov nad Kněžnou - Oprava podlah a maleb po havárii ÚT II",
-  "authority": "VŠEOBECNÁ ZDRAVOTNÍ POJIŠŤOVNA ČESKÉ REPUBLIKY",
-  "authority_ico": "41197518",
-  "winner": "VIXEL Group s.r.o.",
-  "winner_ico": "09603115",
-  "awarded": "2026-11-11",
-  "price_contracted": 186695.0,
+  "id": "rvz:RVZ2600298657",
+  "source": "isvz",
+  "title": "DP 5/26 Oprava a servis vozidel kategorie M1-K Peugeot Expert",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Olfin Car Palace s.r.o.",
+  "winner_ico": "64256928",
+  "awarded": "2026-11-10",
+  "price_contracted": 80781.0,
   "estimated": false,
   "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 36,
   "loc_unknown": false,
-  "cpv": [],
+  "cpv": [
+   "50110000"
+  ],
   "kind": "VZMR",
   "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/vzp"
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036957",
+  "bidders": [
+   {
+    "nazev": "Olfin Car Palace s.r.o.",
+    "ico": "64256928",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40308829"
+ },
+ {
+  "id": "rvz:RVZ2600297955",
+  "source": "isvz",
+  "title": "DP č.12 k RD opravy a servis vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Autoservis Fáblovka s.r.o.",
+  "winner_ico": "08871281",
+  "awarded": "2026-11-10",
+  "price_contracted": 20535.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50100000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036598",
+  "bidders": [
+   {
+    "nazev": "Autoservis Fáblovka s.r.o.",
+    "ico": "",
+    "nid": "5986d918-3c2c-4ed9-89c2-e7b8156874ac",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600118418",
+  "source": "isvz",
+  "title": "VD Chroustovice, rekonstrukce hradící konstrukce",
+  "authority": "Povodí Labe, státní podnik",
+  "authority_ico": "70890005",
+  "winner": "PORR a.s.",
+  "winner_ico": "43005560",
+  "awarded": "2026-11-10",
+  "price_contracted": 37770000.0,
+  "estimated": false,
+  "value": 46074000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 31,
+  "loc_unknown": false,
+  "cpv": [
+   "45247220",
+   "45246400",
+   "45246200"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.eagri.cz/profile_display_1804.html",
+  "bidders": [
+   {
+    "nazev": "PORR a.s.",
+    "ico": "43005560",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600285828",
+  "source": "isvz",
+  "title": "Úprava stávajících inženýrských sítí, ŘSD-SSÚD 11 Nová Ves",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "Inženýrské stavby Mencl s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-09",
+  "price_contracted": 7392464.07,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 20,
+  "loc_unknown": false,
+  "cpv": [
+   "45230000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/917008",
+  "bidders": [
+   {
+    "nazev": "ALSTAP s.r.o.",
+    "ico": "",
+    "nid": "cf2fe328-219a-46d5-baf1-c63dba11d467",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Inženýrské stavby Mencl s.r.o.",
+    "ico": "",
+    "nid": "d77f942f-93a5-43cc-8d1c-0f6ad1b031ce",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40275045"
+ },
+ {
+  "id": "rvz:RVZ2600298384",
+  "source": "isvz",
+  "title": "Půdní vestavba výukových prostor – II. vyhlášení",
+  "authority": "Střední odborná škola a Střední odborné učiliště, Horky nad Jizerou 35",
+  "authority_ico": "00069558",
+  "winner": "Karlova Firma s.r.o.",
+  "winner_ico": "24248011",
+  "awarded": "2026-11-09",
+  "price_contracted": 9696365.72,
+  "estimated": false,
+  "value": 9738079.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45000000",
+   "45214200",
+   "45454100",
+   "45260000",
+   "45261310",
+   "45261910"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.kr-stredocesky.cz/profile_display_159.html/contract_display_18119.html",
+  "bidders": [
+   {
+    "nazev": "Karlova Firma s.r.o.",
+    "ico": "24248011",
+    "cena": null,
+    "poradi": 4,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40271341"
  },
  {
   "id": "rvz:RVZ2600288327",
@@ -713,6 +2642,284 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600297472",
+  "source": "isvz",
+  "title": "VP č. 44 z RD č. 25105002322 Opravy a údržby osobních vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROAUTO Hradec Králové, s.r.o.",
+  "winner_ico": "27518141",
+  "awarded": "2026-11-06",
+  "price_contracted": 28640.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50112000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036140",
+  "bidders": [
+   {
+    "nazev": "PROAUTO Hradec Králové, s.r.o.",
+    "ico": "",
+    "nid": "791bb8ef-1a3b-4979-8cf6-92aa0d90a591",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600295791",
+  "source": "isvz",
+  "title": "VP č. 3 z RD č. 26105002019 - Revize a opravy KTN na PHM",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "KOBIT, spol. s r.o.",
+  "winner_ico": "44792247",
+  "awarded": "2026-11-06",
+  "price_contracted": 37640.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50500000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00035022",
+  "bidders": [
+   {
+    "nazev": "KOBIT, spol. s r.o.",
+    "ico": "",
+    "nid": "91c6c470-a099-4822-836f-43b749558935",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600293276",
+  "source": "isvz",
+  "title": "Pobočka VoZP ČR Hradec Králové – oprava havárie litinového potrubí pod budovou",
+  "authority": "Vojenská zdravotní pojišťovna České republiky",
+  "authority_ico": "47114975",
+  "winner": "Petr Pekař",
+  "winner_ico": "66805520",
+  "awarded": "2026-11-06",
+  "price_contracted": 410400.0,
+  "estimated": false,
+  "value": 415000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "45232400",
+   "90000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00034073",
+  "bidders": [
+   {
+    "nazev": "Petr Pekař",
+    "ico": "",
+    "nid": "8b577796-43e5-4ab0-b878-e3fd133cfa0d",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40289301"
+ },
+ {
+  "id": "rvz:RVZ2600300513",
+  "source": "isvz",
+  "title": "Zateplení, tepelné čerpadlo v objektech obce Rušinov",
+  "authority": "Obec Rušinov",
+  "authority_ico": "00268160",
+  "winner": "Úsporné stavby s.r.o.",
+  "winner_ico": "28621115",
+  "awarded": "2026-11-05",
+  "price_contracted": 5401325.79,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 46,
+  "loc_unknown": false,
+  "cpv": [
+   "45211100"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037914",
+  "bidders": [
+   {
+    "nazev": "Úsporné stavby s.r.o.",
+    "ico": "28621115",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600108640",
+  "source": "isvz",
+  "title": "26-035.2 HM – strojně technologická část - Modernizace rozvodny NN Vrbice II. - realizace",
+  "authority": "Správa státních hmotných rezerv",
+  "authority_ico": "48133990",
+  "winner": "SYZA s.r.o.",
+  "winner_ico": "03567834",
+  "awarded": "2026-11-04",
+  "price_contracted": 7339998.38,
+  "estimated": false,
+  "value": 8999000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "45232221"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021456",
+  "bidders": [
+   {
+    "nazev": "CHOTĚMONT s.r.o.",
+    "ico": "",
+    "nid": "ebb65a6f-57fb-4fe1-97e1-7fcbc94b858a",
+    "cena": 8899371.6,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SYZA s.r.o.",
+    "ico": "",
+    "nid": "0985bf3c-c357-4b77-b5de-f3bca5cef114",
+    "cena": 7339998.38,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Elektroprim - Koutník, a.s.",
+    "ico": "",
+    "nid": "6dc667e1-d784-47fb-b3d8-343fdcc5019f",
+    "cena": 8732587.49,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "CLIQOR, s.r.o.",
+    "ico": "",
+    "nid": "5d013a15-aaea-45ae-b6cd-969cf26cbc4a",
+    "cena": 8555911.06,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Elektromont Brno, akciová společnost",
+    "ico": "",
+    "nid": "56772b76-6a25-48cb-b800-a2a2c2f2a0af",
+    "cena": 7962000.0,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40453609"
+ },
+ {
+  "id": "rvz:RVZ2600297468",
+  "source": "isvz",
+  "title": "FOTOVOLTAICKÁ ELEKTRÁRNA ČOV Okříšky - nové",
+  "authority": "Městys Okříšky",
+  "authority_ico": "00290050",
+  "winner": "ENERGOSOL s.r.o.",
+  "winner_ico": "11782005",
+  "awarded": "2026-11-04",
+  "price_contracted": 1213123.94,
+  "estimated": false,
+  "value": 2900000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 47,
+  "loc_unknown": false,
+  "cpv": [
+   "09332000",
+   "09331200",
+   "45310000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "http://www.e-zakazky.cz/Profil-Zadavatele/dcf2177a-a200-4fa6-8d87-8cf3ceccbb2f",
+  "bidders": [
+   {
+    "nazev": "ENERGOSOL s.r.o.",
+    "ico": "11782005",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600099859",
+  "source": "isvz",
+  "title": "ZZS KHK – zkapacitnění výjezdového stanoviště v Jaroměři – stavební práce",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "winner": "STYLBAU, s.r.o.",
+  "winner_ico": "25957481",
+  "awarded": "2026-11-04",
+  "price_contracted": 52576640.63,
+  "estimated": false,
+  "value": 70737373.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45110000",
+   "45233000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "bidders": [
+   {
+    "nazev": "STYLBAU, s.r.o.",
+    "ico": "25957481",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "profil:trutnov:VZ-1864",
   "source": "profil:trutnov",
   "title": "Zhotovení modelů, licích forem a sady fasádních odlitků pro historickou budovu ZUŠ Trutnov, Školní 13 - opakovaná zakázka",
@@ -818,6 +3025,110 @@
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036221"
  },
  {
+  "id": "rvz:RVZ2600290190",
+  "source": "isvz",
+  "title": "NS 184100 - VZ 115 - Oprava CAP6",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "ANZA s.r.o.",
+  "winner_ico": "42937256",
+  "awarded": "2026-11-03",
+  "price_contracted": 226319.92,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50114100"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032683",
+  "bidders": [
+   {
+    "nazev": "ANZA s.r.o.",
+    "ico": "",
+    "nid": "278e93a9-8a87-42a9-b338-43a9306d4587",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40214461"
+ },
+ {
+  "id": "rvz:RVZ2600118611",
+  "source": "isvz",
+  "title": "Revize elektroinstalace a hromosvodů středisek KSUS a jejich následná oprava",
+  "authority": "Krajská správa a údržba silnic Středočeského kraje, příspěvková organizace",
+  "authority_ico": "00066001",
+  "winner": "RPM Facility s.r.o.",
+  "winner_ico": "06151001",
+  "awarded": "2026-11-03",
+  "price_contracted": 5623080.0,
+  "estimated": false,
+  "value": 10000000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "50711000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://zakazky.kr-stredocesky.cz/profile_display_46.html",
+  "bidders": [
+   {
+    "nazev": "RPM Facility s.r.o.",
+    "ico": "06151001",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600097551",
+  "source": "isvz",
+  "title": "„Oprava zabezpečovacího zařízení v žst. Doudleby nad Orlicí“ a „Rekonstrukce PZM v km 64,614 (P4038) trati Týniště nad Orlicí - Letohrad\"",
+  "authority": "Správa železnic, státní organizace",
+  "authority_ico": "70994234",
+  "winner": "AŽD Praha s.r.o.",
+  "winner_ico": "48029483",
+  "awarded": "2026-11-03",
+  "price_contracted": 142880157.87,
+  "estimated": false,
+  "value": 170668452.15,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 22,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45232221",
+   "45231400",
+   "45234115"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.spravazelznic.cz",
+  "bidders": [
+   {
+    "nazev": "AŽD Praha s.r.o.",
+    "ico": "48029483",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600117842",
   "source": "profil:hradec-kralove",
   "title": "Výstavba MŠ Podzámčí II v Hradci Králové  – TDS + BOZP",
@@ -882,6 +3193,330 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40189681"
+ },
+ {
+  "id": "rvz:RVZ2600287721",
+  "source": "isvz",
+  "title": "Zajištění oprav a servisních služeb gastro zařízení",
+  "authority": "Nejvyšší kontrolní úřad",
+  "authority_ico": "49370227",
+  "winner": "INTERGAST SERVIS s.r.o.",
+  "winner_ico": "17342929",
+  "awarded": "2026-11-02",
+  "price_contracted": 1597857.4,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "50882000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://tendermarket.cz/zakazka/MVZ260000370",
+  "bidders": [
+   {
+    "nazev": "INTERGAST SERVIS s.r.o.",
+    "ico": "17342929",
+    "cena": 1597857.4,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600296428",
+  "source": "isvz",
+  "title": "OPRAVA KOUPELNY PRO IMOBILNÍ UŽIVATELE",
+  "authority": "Domov pro seniory Heřmanův Městec",
+  "authority_ico": "70876258",
+  "winner": "Instal Hanousek s.r.o.",
+  "winner_ico": "06671918",
+  "awarded": "2026-11-02",
+  "price_contracted": 464013.11,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/927375",
+  "bidders": [
+   {
+    "nazev": "Instal Hanousek s.r.o.",
+    "ico": "06671918",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RONING spol. s r.o.",
+    "ico": "62028405",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40165793"
+ },
+ {
+  "id": "rvz:RVZ2600296653",
+  "source": "isvz",
+  "title": "Hospitál Kuks, restaurování faksimile sochy alegorie Náboženství",
+  "authority": "Národní památkový ústav",
+  "authority_ico": "75032333",
+  "winner": "Akademie výtvarných umění v Praze",
+  "winner_ico": "60461446",
+  "awarded": "2026-11-02",
+  "price_contracted": 284400.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 22,
+  "loc_unknown": false,
+  "cpv": [
+   "45454100"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030874",
+  "bidders": [
+   {
+    "nazev": "Akademie výtvarných umění v Praze",
+    "ico": "60461446",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40185277"
+ },
+ {
+  "id": "rvz:RVZ2600296247",
+  "source": "isvz",
+  "title": "Dašice – ul. 28. října, Rekonstrukce ulice",
+  "authority": "Město Dašice",
+  "authority_ico": "00273481",
+  "winner": "SWIETELSKY stavební s.r.o.",
+  "winner_ico": "48035599",
+  "awarded": "2026-11-02",
+  "price_contracted": 29663918.41,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 21,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.profilzadavatele-vz.cz/profile_cent_1707.html",
+  "bidders": [
+   {
+    "nazev": "SWIETELSKY stavební s.r.o.",
+    "ico": "48035599",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600296164",
+  "source": "isvz",
+  "title": "VP č. 43 z RD č. 25105002322 Opravy a údržby osobních vozidel",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROAUTO Hradec Králové, s.r.o.",
+  "winner_ico": "27518141",
+  "awarded": "2026-11-02",
+  "price_contracted": 68305.9,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50112000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00035639",
+  "bidders": [
+   {
+    "nazev": "PROAUTO Hradec Králové, s.r.o.",
+    "ico": "",
+    "nid": "791bb8ef-1a3b-4979-8cf6-92aa0d90a591",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40155633"
+ },
+ {
+  "id": "rvz:RVZ2600295901",
+  "source": "isvz",
+  "title": "DP č.3 k RD opravy kuchyňského zařízení",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Gastro Blaník CZ spol. s r.o.",
+  "winner_ico": "04973631",
+  "awarded": "2026-11-02",
+  "price_contracted": 23160.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50882000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00035503",
+  "bidders": [
+   {
+    "nazev": "Gastro Blaník CZ spol. s r.o.",
+    "ico": "",
+    "nid": "9662dbbb-8b35-4930-865b-847dd25792d3",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600295792",
+  "source": "isvz",
+  "title": "VP č. 7 z RD č. 24105002622 - Servis a opravy klimatizačních jednotek",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Global Klima Servis s.r.o.",
+  "winner_ico": "06445462",
+  "awarded": "2026-11-02",
+  "price_contracted": 84190.67,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50730000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00035018",
+  "bidders": [
+   {
+    "nazev": "Global Klima Servis s.r.o.",
+    "ico": "",
+    "nid": "264aec99-5480-4afd-9910-0fd735b1eb67",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40175289"
+ },
+ {
+  "id": "rvz:RVZ2600116366",
+  "source": "isvz",
+  "title": "Světelné signalizační zařízení ve městě Kolín",
+  "authority": "Město Kolín",
+  "authority_ico": "00235440",
+  "winner": "STEGG s.r.o.",
+  "winner_ico": "19718144",
+  "awarded": "2026-11-02",
+  "price_contracted": 20520712.48,
+  "estimated": false,
+  "value": 21300000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 45,
+  "loc_unknown": false,
+  "cpv": [
+   "34996100",
+   "45316212",
+   "34923000",
+   "45314310",
+   "50232200",
+   "45310000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.mukolin.cz/",
+  "bidders": [
+   {
+    "nazev": "STEGG s.r.o.",
+    "ico": "19718144",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40191281?backlink=dtllg"
+ },
+ {
+  "id": "rvz:RVZ2600083663",
+  "source": "isvz",
+  "title": "Vzdělávací centrum Podmitrov - renovace budovy a areálu",
+  "authority": "Jihomoravský kraj",
+  "authority_ico": "70888337",
+  "winner": "Stylstav s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-02",
+  "price_contracted": 57897000.0,
+  "estimated": false,
+  "value": 73520000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45000000",
+   "45110000",
+   "45212410",
+   "45214000",
+   "71300000",
+   "71541000",
+   "71250000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.krajbezkorupce.cz/",
+  "bidders": [
+   {
+    "nazev": "Stylstav s.r.o.",
+    "ico": "",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600165614",
@@ -1022,6 +3657,246 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600287089",
+  "source": "isvz",
+  "title": "SPS 0529 Pardubice – Frézování pařezů",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "MATON forest s.r.o.",
+  "winner_ico": "21672750",
+  "awarded": "2026-10-30",
+  "price_contracted": 77000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45112710"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031256",
+  "bidders": [
+   {
+    "nazev": "Greon group s.r.o.",
+    "ico": "",
+    "nid": "aafffe83-f2a6-45b9-a96f-6b6150dd3ea7",
+    "cena": null,
+    "poradi": 7,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Atelier Lhotecký dvůr s.r.o.",
+    "ico": "",
+    "nid": "1479ebea-a332-418e-8c5f-078e481bb009",
+    "cena": null,
+    "poradi": 12,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 9,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ROZUM LES & STAVBA s.r.o.",
+    "ico": "",
+    "nid": "490ddefc-303d-470a-9b44-994c6cd3e2cd",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Lesní práce Krkonoše s.r.o.",
+    "ico": "",
+    "nid": "907b91eb-691b-432d-a326-ada1c26ee553",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M2 Lesy s.r.o.",
+    "ico": "",
+    "nid": "12880d5f-9536-4968-a67f-a02d0ca3ca27",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Vybraný dodavatel odstoupil z kapacitních důvodů."
+   },
+   {
+    "nazev": "MATON forest s.r.o.",
+    "ico": "",
+    "nid": "ebc6fb0d-1fec-4594-b63a-27c1c22a3bb7",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Standpro s.r.o.",
+    "ico": "",
+    "nid": "ef82172b-f1b1-4b55-845f-a684c6d6b99a",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Roman Snášel",
+    "ico": "",
+    "nid": "677de6a1-833e-4885-b780-18d15db59d82",
+    "cena": null,
+    "poradi": 8,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RWX, s.r.o.",
+    "ico": "",
+    "nid": "02673ba6-8463-4db2-998b-d41e925b05b7",
+    "cena": null,
+    "poradi": 11,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ondřej Paták",
+    "ico": "",
+    "nid": "3652657e-ef25-48c8-947c-645b9a13f4aa",
+    "cena": null,
+    "poradi": 10,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Marek Adamec",
+    "ico": "",
+    "nid": "d46658e3-5bd2-4c1a-9e4d-61834da21ae6",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DTomsaci s.r.o.",
+    "ico": "",
+    "nid": "2174d5e2-5208-4beb-bd02-9f997f4d2cbd",
+    "cena": null,
+    "poradi": 13,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "René König",
+    "ico": "",
+    "nid": "4395d876-b82c-45ec-91d4-3d447a8e9e7c",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40157041"
+ },
+ {
+  "id": "rvz:RVZ2600289655",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava žaluzií a sítí",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Belle Ombre s.r.o.",
+  "winner_ico": "24401323",
+  "awarded": "2026-10-30",
+  "price_contracted": 54029.75,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00032582",
+  "bidders": [
+   {
+    "nazev": "JMK elektro, s.r.o.",
+    "ico": "",
+    "nid": "1defad0a-5e58-4045-b6b8-a72c0955d1fc",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Belle Ombre s.r.o.",
+    "ico": "",
+    "nid": "39398258-b848-4e8a-b8c0-ff471683b726",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MAPUM construct s.r.o.",
+    "ico": "",
+    "nid": "6526fd23-a9da-4dda-b83b-549b7c8bcc1f",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40158513"
+ },
+ {
+  "id": "rvz:RVZ2500072600",
+  "source": "isvz",
+  "title": "I/11, 31, 33, 35, 37 Opravy asfaltových hutněných vrstev - oblast Hradec Králové",
+  "authority": "Ředitelství silnic a dálnic s. p.",
+  "authority_ico": "65993390",
+  "winner": "ÚDRŽBA SILNIC Královéhradeckého kraje a.s.",
+  "winner_ico": "27502988",
+  "awarded": "2026-10-30",
+  "price_contracted": 3220079.6,
+  "estimated": false,
+  "value": 41324800.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "45233141"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/profily/RSD",
+  "bidders": [
+   {
+    "nazev": "ÚDRŽBA SILNIC Královéhradeckého kraje a.s.",
+    "ico": "27502988",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600295336",
   "source": "isvz",
   "title": "VP č. 1 z RD č. 26105002431 - Roční kontroly, opravy a plnění RHP",
@@ -1100,7 +3975,7 @@
   "winner": "ENVITES, spol. s r.o.",
   "winner_ico": "13690035",
   "awarded": "2026-10-27",
-  "price_contracted": 7851909.0,
+  "price_contracted": 10627840.0,
   "estimated": false,
   "value": null,
   "price_paid": null,
@@ -1117,7 +3992,8 @@
    {
     "nazev": "DOVIRA B & O s.r.o.",
     "ico": "23301716",
-    "cena": null,
+    "nid": "562162e0-b8d9-46c2-a124-d7b3ef2c08ac",
+    "cena": 15845331.8,
     "poradi": null,
     "vybran": false,
     "vyloucen": false
@@ -1125,13 +4001,63 @@
    {
     "nazev": "ENVITES, spol. s r.o.",
     "ico": "13690035",
-    "cena": null,
+    "cena": 7851909.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Ivo Berger",
+    "ico": "",
+    "nid": "581108b6-86dc-4d3b-913b-59c13378245c",
+    "cena": 2997400.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ENVITES, spol. s r.o.",
+    "ico": "13690035",
+    "cena": 2775931.0,
     "poradi": null,
     "vybran": true,
     "vyloucen": false
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40136693"
+ },
+ {
+  "id": "rvz:RVZ2600297296",
+  "source": "isvz",
+  "title": "Technologie - Stavební úpravy ČDV Kutná Hora II",
+  "authority": "DIAMO, státní podnik",
+  "authority_ico": "00002739",
+  "winner": "ENVITES, spol. s r.o.",
+  "winner_ico": "13690035",
+  "awarded": "2026-10-27",
+  "price_contracted": 10627840.0,
+  "estimated": false,
+  "value": 7550000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 46,
+  "loc_unknown": false,
+  "cpv": [
+   "45252200"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0004730",
+  "bidders": [
+   {
+    "nazev": "ENVITES, spol. s r.o.",
+    "ico": "13690035",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600295798",
@@ -1490,6 +4416,39 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40062337"
  },
  {
+  "id": "rvz:RVZ2600084136",
+  "source": "isvz",
+  "title": "Rámcová dohoda na opravy podvozků jednopodlažních elektrických jednotek",
+  "authority": "České dráhy, a.s.",
+  "authority_ico": "70994226",
+  "winner": "ŠKODA PARS k.s.",
+  "winner_ico": "25860038",
+  "awarded": "2026-10-26",
+  "price_contracted": 76580000.0,
+  "estimated": false,
+  "value": 105000000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "50222000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://www.tenderarena.cz/profily/CD",
+  "bidders": [
+   {
+    "nazev": "ŠKODA PARS k.s.",
+    "ico": "25860038",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600295061",
   "source": "isvz",
   "title": "ZŠ Trutnov, snížení energetické náročnosti budov - objekt ZŠ R. Frimla",
@@ -1641,6 +4600,44 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600299678",
+  "source": "isvz",
+  "title": "STAVEBNÍ ÚPRAVY OBJEKTU č.p. 678/21 ul. TYRŠOVA A PŘÍSTAVBA EVAKUAČNÍHO VÝTAHU",
+  "authority": "LUXOR Poděbrady, poskytovatel sociálních služeb",
+  "authority_ico": "49534947",
+  "winner": "STAVEBNÍ FIRMA MILÁČEK s.r.o.",
+  "winner_ico": "06186050",
+  "awarded": "2026-10-23",
+  "price_contracted": 9656369.04,
+  "estimated": false,
+  "value": 11099369.89,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45100000",
+   "45111200",
+   "45113000",
+   "45313100",
+   "42416100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.kr-stredocesky.cz/contract_index.html",
+  "bidders": [
+   {
+    "nazev": "STAVEBNÍ FIRMA MILÁČEK s.r.o.",
+    "ico": "06186050",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600295937",
   "source": "isvz",
   "title": "SZ Náchod - Západní terasy - Sanace zdi - I.",
@@ -1674,6 +4671,44 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40106221"
+ },
+ {
+  "id": "rvz:RVZ2600107915",
+  "source": "isvz",
+  "title": "Realizace interiérů vybraných prostor budovy Archa",
+  "authority": "Muzeum východních Čech v Hradci Králové",
+  "authority_ico": "00088382",
+  "winner": "POLSTRIN DESIGN, s.r.o.",
+  "winner_ico": "49283120",
+  "awarded": "2026-10-23",
+  "price_contracted": 4806713.0,
+  "estimated": false,
+  "value": 4902385.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "39150000",
+   "39130000",
+   "39154000",
+   "31520000",
+   "45421153",
+   "45451000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.cenakhk.cz/profile_display_21.html",
+  "bidders": [
+   {
+    "nazev": "POLSTRIN DESIGN, s.r.o.",
+    "ico": "49283120",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600285266",
@@ -1902,6 +4937,44 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600116966",
+  "source": "isvz",
+  "title": "Snížení energetické náročnosti areálu Technických služeb města Dvora Králové nad Labem",
+  "authority": "Technické služby města Dvora Králové nad Labem",
+  "authority_ico": "00052981",
+  "winner": "Energy Construction Consulting&Development, a.s.; ALTERINVESTA CZ s.r.o.; SolarRoof s.r.o.",
+  "winner_ico": "21344949; 27507629; 24224545",
+  "awarded": "2026-10-22",
+  "price_contracted": 27669266.23,
+  "estimated": false,
+  "value": 24000000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 26,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://zakazky.mudk.cz/",
+  "bidders": [
+   {
+    "nazev": "Energy Construction Consulting&Development, a.s. + ALTERINVESTA CZ s.r.o. + SolarRoof s.r.o.",
+    "ico": "21344949",
+    "icos": [
+     "21344949",
+     "27507629",
+     "24224545"
+    ],
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600113108",
   "source": "profil:pardubice",
   "title": "Areál K Dolíčku – oprava šaten",
@@ -1990,6 +5063,58 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40046985"
+ },
+ {
+  "id": "rvz:RVZ2600284193",
+  "source": "isvz",
+  "title": "Valdice – obj. č. 30 oprava střechy",
+  "authority": "Vězeňská služba České republiky",
+  "authority_ico": "00212423",
+  "winner": "ABISKO stavební s.r.o.",
+  "winner_ico": "07731931",
+  "awarded": "2026-10-21",
+  "price_contracted": 2241016.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 40,
+  "loc_unknown": false,
+  "cpv": [
+   "45261910"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00029855",
+  "bidders": [
+   {
+    "nazev": "ABISKO stavební s.r.o.",
+    "ico": "",
+    "nid": "59741a25-7e52-4380-b552-195c55908a67",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAVBY PETR JOSEF",
+    "ico": "16744641",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SEADON s.r.o.",
+    "ico": "",
+    "nid": "26f23ec4-e5dc-4c0a-8e55-5df6a1436539",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40097577"
  },
  {
   "id": "rvz:RVZ2600292890",
@@ -2176,6 +5301,39 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40032965"
  },
  {
+  "id": "rvz:RVZ2600298554",
+  "source": "isvz",
+  "title": "Přístavba zastřešení zpevněné plochy sportovního klubu Neděliště",
+  "authority": "OBEC NEDĚLIŠTĚ",
+  "authority_ico": "00653357",
+  "winner": "DOMIS spol. s r.o.",
+  "winner_ico": "44444028",
+  "awarded": "2026-10-20",
+  "price_contracted": 4497464.41,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 9,
+  "loc_unknown": false,
+  "cpv": [
+   "03419100"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036919",
+  "bidders": [
+   {
+    "nazev": "DOMIS spol. s r.o.",
+    "ico": "44444028",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600105512",
   "source": "isvz",
   "title": "Rekonstrukce ul. Okružní mezi ul. Ovčárecká a ul. Veltrubská, Kolín V – kanalizace, komunikace, vodovod, veřejné osvětlení a sadové úpravy",
@@ -2324,6 +5482,39 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40009517",
   "slouceno": [
    "rvz:RVZ2600098095"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300907",
+  "source": "isvz",
+  "title": "Hradec Králové- sklady Vážní ulice- výstavba skladových hal",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Digitronic CZ s.r.o.",
+  "winner_ico": "48168017",
+  "awarded": "2026-10-19",
+  "price_contracted": 4460000.0,
+  "estimated": false,
+  "value": 2301818.18,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "71000000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/",
+  "bidders": [
+   {
+    "nazev": "Digitronic CZ s.r.o.",
+    "ico": "48168017",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
   ]
  },
  {
@@ -2498,6 +5689,71 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39990865"
  },
  {
+  "id": "rvz:RVZ2600108039",
+  "source": "isvz",
+  "title": "„SŠ Janské Lázně – odstranění havarijního stavu EPS“",
+  "authority": "Střední škola Olgy Havlové",
+  "authority_ico": "49290274",
+  "winner": "Gating Services, a.s.",
+  "winner_ico": "28999894",
+  "awarded": "2026-10-16",
+  "price_contracted": 2756059.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 49,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021123",
+  "bidders": [
+   {
+    "nazev": "ADC CZ spol. s r.o.",
+    "ico": "",
+    "nid": "d3504a04-0278-4d94-aa04-7086cd310a69",
+    "cena": 3817035.5,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": true,
+    "duvod": "Zadavatel a hodnotící komise při posouzení nabídky účastníka ADC CZ spol. s.r.o. zjistili, že nabídka nebyla zpracována v souladu s obchodními a platebními podmínkami v čl. 11 a bodu 10. 1. vymezení obchodních podmínek zadávací dokumentace. Účastník nepředložil všechny dokumenty požadované zadava…"
+   },
+   {
+    "nazev": "ASTOR-KOMPLEX s.r.o.",
+    "ico": "",
+    "nid": "83be032c-2ea5-4a52-8050-9ee87f4c67eb",
+    "cena": 3499254.0,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Gating Services, a.s.",
+    "ico": "",
+    "nid": "b3744539-8188-40e6-8dfc-0f8b7855bed9",
+    "cena": 2756059.0,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "DATA STYLE GROUP s.r.o.",
+    "ico": "",
+    "nid": "50bb4938-1734-4a45-a8d4-5f16dd846a9e",
+    "cena": 2482760.33,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": true,
+    "duvod": "Účastník v nabídce neprokázal splnění profesní způsobilosti v rozsahu požadovaném bodem 6.3 zadávací dokumentace. Nebyly v požadovaném rozsahu doloženy doklady o oprávnění k podnikání odpovídající předmětu veřejné zakázky, zejména oprávnění pro činnosti „Montáž, opravy, revize a zkoušky elektrick…"
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39991657"
+ },
+ {
   "id": "rvz:RVZ2600284968",
   "source": "isvz",
   "title": "RD Opravy zdrojů pro spoj, komunik. a dílenské prostř. na 12 měsíců",
@@ -2550,11 +5806,11 @@
   "winner": "SKS odpady s.r.o.",
   "winner_ico": "03609782",
   "awarded": "2026-10-16",
-  "price_contracted": 65950.0,
+  "price_contracted": 42404.58,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 42404.58,
+  "growth_pct": 0.0,
   "dist_km": 36,
   "loc_unknown": false,
   "cpv": [
@@ -2861,6 +6117,37 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39927101"
  },
  {
+  "id": "rvz:RVZ2600299308",
+  "source": "isvz",
+  "title": "Oprava fasády – ZŠ Horní Jelení",
+  "authority": "Město Horní Jelení",
+  "authority_ico": "00273589",
+  "winner": "HM STAVBY s.r.o.",
+  "winner_ico": "09572627",
+  "awarded": "2026-10-14",
+  "price_contracted": 1260977.55,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 28,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/930386",
+  "bidders": [
+   {
+    "nazev": "HM STAVBY s.r.o.",
+    "ico": "09572627",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "profil:kr-pardubicky:VZ-6572",
   "source": "profil:kr-pardubicky",
   "title": "Poskytování služeb dozoru projektanta při realizaci stavby „Rehabilitační ústav Brandýs nad Orlicí, výstavba nové budovy, KRANIOPROGRAM“",
@@ -2891,6 +6178,62 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39913621"
+ },
+ {
+  "id": "rvz:RVZ2600104393",
+  "source": "isvz",
+  "title": "Stará Boleslav – budova č. 23 operační středisko – rekonstrukce",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Digitronic CZ s.r.o.",
+  "winner_ico": "48168017",
+  "awarded": "2026-10-12",
+  "price_contracted": 3717500.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "71000000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00018818",
+  "bidders": [
+   {
+    "nazev": "INTAR a.s.",
+    "ico": "",
+    "nid": "4343c81c-fdd8-4449-9748-3c63d21162c5",
+    "cena": 8200000.0,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Digitronic CZ s.r.o.",
+    "ico": "48168017",
+    "nid": "a061c437-817e-4b37-b930-9720fa9537c9",
+    "cena": 3717500.0,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "JIKA - CZ s.r.o.",
+    "ico": "",
+    "nid": "5b8a8ef5-aacf-4c77-939e-706275e9c93e",
+    "cena": 11421380.0,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39904773",
+  "slouceno": [
+   "rvz:RVZ2600297488"
+  ]
  },
  {
   "id": "rvz:RVZ2600120178",
@@ -3835,6 +7178,40 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600298202",
+  "source": "isvz",
+  "title": "Zateplení a stavební úpravy městského úřadu Rokytnice v Orlických horách",
+  "authority": "Město Rokytnice v Orlických horách",
+  "authority_ico": "00275301",
+  "winner": "ISOTEP s.r.o.",
+  "winner_ico": "25263498",
+  "awarded": "2026-10-07",
+  "price_contracted": 32496447.4,
+  "estimated": false,
+  "value": 37670000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "cpv": [
+   "45211100",
+   "45454100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.vhodne-uverejneni.cz/profil/00275301",
+  "bidders": [
+   {
+    "nazev": "ISOTEP s.r.o.",
+    "ico": "25263498",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600293591",
   "source": "isvz",
   "title": "Opravy - meteorologické přístroje",
@@ -4071,28 +7448,49 @@
   ]
  },
  {
-  "id": "rvz:RVZ2600085337",
-  "source": "profil:pardubice",
+  "id": "rvz:RVZ2600085284",
+  "source": "isvz",
   "title": "Základní škola T.G.M. v Pardubicích",
   "authority": "Statutární město Pardubice",
   "authority_ico": "00274046",
-  "winner": "PKS stavby a.s.",
-  "winner_ico": "46980059",
+  "winner": "PKS stavby a.s.; Chládek a Tintěra, Pardubice a.s.",
+  "winner_ico": "46980059; 25253361",
   "awarded": "2026-10-06",
   "price_contracted": 716055380.43,
   "estimated": false,
-  "value": null,
+  "value": 732431000.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 19,
   "loc_unknown": false,
   "cpv": [
-   "45214210"
+   "45000000",
+   "45214210",
+   "45200000",
+   "45311000",
+   "45331000",
+   "45332000",
+   "45351000",
+   "45233100",
+   "09331200",
+   "45261000"
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013496",
+  "url": "https://www.nen.nipez.cz/profil/pardubice",
   "bidders": [
+   {
+    "nazev": "PKS stavby a.s. + Chládek a Tintěra, Pardubice a.s.",
+    "ico": "46980059",
+    "icos": [
+     "46980059",
+     "25253361"
+    ],
+    "cena": 716055380.43,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
    {
     "nazev": "BAK stavební společnost, a.s.",
     "ico": "28402758",
@@ -4118,13 +7516,11 @@
     "ico": "25021915",
     "cena": 727847777.0,
     "vyloucen": false
-   },
-   {
-    "nazev": "PKS stavby a.s.",
-    "ico": "46980059",
-    "cena": 716055380.43,
-    "vyloucen": false
    }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39816929",
+  "slouceno": [
+   "rvz:RVZ2600085337"
   ]
  },
  {
@@ -4169,6 +7565,59 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39862145"
+ },
+ {
+  "id": "rvz:RVZ2600118694",
+  "source": "isvz",
+  "title": "Výměna výplní stavebních otvorů objektu INSID Pardubice",
+  "authority": "Inspekce silniční dopravy",
+  "authority_ico": "23173289",
+  "winner": "Petr Pacanda",
+  "winner_ico": "62658603",
+  "awarded": "2026-10-04",
+  "price_contracted": 265002.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45421100"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00026736",
+  "bidders": [
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "",
+    "nid": "d47ad6d3-51d6-4954-bfc0-dda692a25d6d",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FastBuilder Soft, s.r.o.",
+    "ico": "",
+    "nid": "d2feda84-f1fd-41fc-aab7-6fe0cbfaa6eb",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Petr Pacanda",
+    "ico": "",
+    "nid": "52932e2a-c659-4bdd-ad65-85a9fbd73ac9",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40147265"
  },
  {
   "id": "rvz:RVZ2600116696",
@@ -4494,6 +7943,126 @@
   "slouceno": [
    "rvz:RVZ2600077767"
   ]
+ },
+ {
+  "id": "rvz:RVZ2600113793",
+  "source": "isvz",
+  "title": "Revitalizace části Podolského potoka",
+  "authority": "Obec Barchov",
+  "authority_ico": "00273317",
+  "winner": "Stavby rybníků s.r.o.",
+  "winner_ico": "02951746",
+  "awarded": "2026-09-30",
+  "price_contracted": 3397000.0,
+  "estimated": false,
+  "value": 4358968.96,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 15,
+  "loc_unknown": false,
+  "cpv": [
+   "45246000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024189",
+  "bidders": [
+   {
+    "nazev": "MDS solution s.r.o.",
+    "ico": "",
+    "nid": "816c779b-1bb8-4706-b1fa-bb143ca9a0b6",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ŠTĚPÁNEK, spol. s r.o.",
+    "ico": "",
+    "nid": "7aa8b6df-3ab9-421e-b23b-34b4b492978e",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Inženýrské stavby Mencl s.r.o.",
+    "ico": "",
+    "nid": "d77f942f-93a5-43cc-8d1c-0f6ad1b031ce",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ZEMPRASTAV spol. s r.o.",
+    "ico": "",
+    "nid": "340eea81-e15e-41b6-8559-1d8d07c033f0",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "P O P R spol. s r.o.",
+    "ico": "",
+    "nid": "46d18872-f740-4d7a-9b0c-f67e6d222082",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Zadavatel analog. k ust. § 46 odst. 1 ZZVZ oslovil Účastníka dne 7. 9. 2026 prostřednictvím elektronického nástroje zadavatele s žádostí o objasnění nabídky (dále jen „Žádost“). Účastník ve stanovené lhůtě na Žádost nereagoval ani nepožádal o prodloužení stanovené lhůty. Nabídka Účastníka tak neb…"
+   },
+   {
+    "nazev": "Vodní zdroje Ekomonitor spol. s r.o.",
+    "ico": "",
+    "nid": "35468896-b21a-49c5-8815-b2dab8736fd5",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "INSTAV Hlinsko a.s.",
+    "ico": "",
+    "nid": "d4762d56-b3e8-4dec-a647-56aef8cf2d84",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ADAPTO.space s.r.o.",
+    "ico": "",
+    "nid": "0256bc85-833b-4c59-a2d0-7bca0c58cd57",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "Stavby rybníků s.r.o.",
+    "ico": "",
+    "nid": "694d5e71-2136-4323-b24c-535b8995ffbc",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "STATING s.r.o.",
+    "ico": "",
+    "nid": "0f0ecc55-d77e-4a1a-b2f1-8930be8d3bef",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39732057"
  },
  {
   "id": "rvz:RVZ2600114626",
@@ -8223,6 +11792,34 @@
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024663",
   "bidders": [
    {
+    "nazev": "Standpro s.r.o.",
+    "ico": "",
+    "nid": "ef82172b-f1b1-4b55-845f-a684c6d6b99a",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "VV TOP s.r.o.",
+    "ico": "",
+    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Pavel Míka - FALIKO",
+    "ico": "",
+    "nid": "abc06c91-e34d-4b09-bb18-7e893a5ef849",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
     "nazev": "JITOZ s.r.o.",
     "ico": "",
     "nid": "c467d032-958a-4575-88f4-dc61aa14f38c",
@@ -8255,34 +11852,6 @@
     "nid": "7b914043-b585-4070-a3d2-df19d901ac0d",
     "cena": null,
     "poradi": 7,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Standpro s.r.o.",
-    "ico": "",
-    "nid": "ef82172b-f1b1-4b55-845f-a684c6d6b99a",
-    "cena": null,
-    "poradi": 4,
-    "vybran": false,
-    "vyloucen": false,
-    "odstoupil": true
-   },
-   {
-    "nazev": "VV TOP s.r.o.",
-    "ico": "",
-    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
-    "cena": null,
-    "poradi": 6,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Pavel Míka - FALIKO",
-    "ico": "",
-    "nid": "abc06c91-e34d-4b09-bb18-7e893a5ef849",
-    "cena": null,
-    "poradi": 5,
     "vybran": false,
     "vyloucen": false
    }
@@ -9109,39 +12678,6 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500072600",
-  "source": "isvz",
-  "title": "I/11, 31, 33, 35, 37 Opravy asfaltových hutněných vrstev - oblast Hradec Králové",
-  "authority": "Ředitelství silnic a dálnic s. p.",
-  "authority_ico": "65993390",
-  "winner": "ÚDRŽBA SILNIC Královéhradeckého kraje a.s.",
-  "winner_ico": "27502988",
-  "awarded": "2026-09-08",
-  "price_contracted": 3701462.8,
-  "estimated": false,
-  "value": 41324800.0,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 4,
-  "loc_unknown": false,
-  "cpv": [
-   "45233141"
-  ],
-  "kind": "VZ",
-  "kw_match": true,
-  "url": "https://tenderarena.cz/profily/RSD",
-  "bidders": [
-   {
-    "nazev": "ÚDRŽBA SILNIC Královéhradeckého kraje a.s.",
-    "ico": "27502988",
-    "cena": null,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600285154",
   "source": "isvz",
   "title": "Protierozní ochranná hráz Libotov",
@@ -9731,6 +13267,39 @@
     "nazev": "Wohnstav s.r.o.",
     "ico": "",
     "nid": "69122f9a-265a-4922-a3e6-c8987a20d25e",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600300264",
+  "source": "isvz",
+  "title": "Rekonstrukce střešního pláště na domě č.p. 391, 392 v Mladých Bukách",
+  "authority": "Městys Mladé Buky",
+  "authority_ico": "00278149",
+  "winner": "Oldřich Slanina",
+  "winner_ico": "49998013",
+  "awarded": "2026-09-03",
+  "price_contracted": 1358673.21,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 46,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00037791",
+  "bidders": [
+   {
+    "nazev": "Oldřich Slanina",
+    "ico": "49998013",
     "cena": null,
     "poradi": null,
     "vybran": true,
@@ -10745,8 +14314,8 @@
   "price_contracted": 1060930.37,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 1060930.37,
+  "growth_pct": 0.0,
   "dist_km": 48,
   "loc_unknown": false,
   "cpv": [
@@ -12021,39 +15590,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39256530"
  },
  {
-  "id": "rvz:RVZ2600104930",
-  "source": "isvz",
-  "title": "Stavební opravy terasy - Aquacentrum",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "winner": "3K stavby s.r.o.",
-  "winner_ico": "03222683",
-  "awarded": "2026-08-21",
-  "price_contracted": 2289811.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 49,
-  "loc_unknown": false,
-  "cpv": [
-   "45453000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://tenderarena.cz/dodavatel/zakazka/897740",
-  "bidders": [
-   {
-    "nazev": "3K stavby s.r.o.",
-    "ico": "03222683",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600052154",
   "source": "isvz",
   "title": "Sil. I tř. Pardubického kraje, opravy AHV, okr. CR",
@@ -12155,6 +15691,38 @@
     "poradi": null,
     "vybran": true,
     "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600104930",
+  "source": "profil:sken-00024007",
+  "title": "Stavební opravy terasy - Aquacentrum",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "winner": "3K stavby s.r.o.",
+  "winner_ico": "03222683",
+  "awarded": "2026-08-21",
+  "price_contracted": 2567955.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45453000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
+  "bidders": [
+   {
+    "nazev": "3K stavby s.r.o.",
+    "ico": "03222683",
+    "cena": null,
+    "vyloucen": false,
+    "vybran": true
    }
   ]
  },
@@ -12642,41 +16210,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39190618"
- },
- {
-  "id": "rvz:RVZ2600086089",
-  "source": "isvz",
-  "title": "Revitalizace endoskopického oddělení ONN a. s",
-  "authority": "Oblastní nemocnice Náchod a.s.",
-  "authority_ico": "26000202",
-  "winner": "PS-STAV Náchod s. r. o.",
-  "winner_ico": "28858531",
-  "awarded": "2026-08-19",
-  "price_contracted": 25579147.28,
-  "estimated": false,
-  "value": 23450360.0,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 37,
-  "loc_unknown": false,
-  "cpv": [
-   "45215100",
-   "45215140"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://zakazky.cenakhk.cz/profile_display_1330.html",
-  "bidders": [
-   {
-    "nazev": "PS-STAV Náchod s. r. o.",
-    "ico": "28858531",
-    "cena": null,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/39189854?backlink=gi2wp"
  },
  {
   "id": "rvz:RVZ2600078965",
@@ -14672,6 +18205,41 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600297309",
+  "source": "isvz",
+  "title": "SPS 0529 - PZ - Havarijní oprava přívodního kabelu b.č. 47",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "S U M O s.r.o.",
+  "winner_ico": "25257684",
+  "awarded": "2026-08-06",
+  "price_contracted": 785946.15,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036320",
+  "bidders": [
+   {
+    "nazev": "S U M O s.r.o.",
+    "ico": "",
+    "nid": "05051a32-7cb1-4938-ade7-ff3faa3e3e5a",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39175694"
+ },
+ {
   "id": "rvz:RVZ2600294919",
   "source": "isvz",
   "title": "SPS 0529 - PZ - Havarijní oprava turniketu, SOD 6440-0529-2026-20",
@@ -15205,6 +18773,7 @@
   "awarded": "2026-08-04",
   "price_contracted": 697191.0,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": null,
@@ -16933,6 +20502,80 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38909150"
  },
  {
+  "id": "rvz:RVZ2600277839",
+  "source": "profil:sken-19517751",
+  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 6 - opakování",
+  "authority": "CPI eMobility, a.s.",
+  "authority_ico": "19517751",
+  "winner": "NAVI Elektro s.r.o.",
+  "winner_ico": "02338335",
+  "awarded": "2026-07-27",
+  "price_contracted": 2527485.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45310000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/profily/CPIeMobility",
+  "bidders": [
+   {
+    "nazev": "LK Creation s.r.o.",
+    "ico": "10817751",
+    "cena": 3201184.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "NAVI Elektro s.r.o.",
+    "ico": "02338335",
+    "cena": 2527485.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600075332",
+  "source": "profil:sken-19517751",
+  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 3",
+  "authority": "CPI eMobility, a.s.",
+  "authority_ico": "19517751",
+  "winner": "NAVI Elektro s.r.o.",
+  "winner_ico": "02338335",
+  "awarded": "2026-07-27",
+  "price_contracted": 1058047.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "45310000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/profily/CPIeMobility",
+  "bidders": [
+   {
+    "nazev": "SIS RENEWABLES s.r.o.",
+    "ico": "08721815",
+    "cena": 1301613.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "NAVI Elektro s.r.o.",
+    "ico": "02338335",
+    "cena": 1058047.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600099790",
   "source": "isvz",
   "title": "Realizace rekonstrukce ulice Komenského (úsek mezi ulicemi Lidická a Nerudova) v České Skalici",
@@ -17144,6 +20787,51 @@
   ],
   "value": 1735535.0,
   "registr_url": "https://smlouvy.gov.cz/smlouva/38887874"
+ },
+ {
+  "id": "rvz:RVZ2600083921",
+  "source": "isvz",
+  "title": "SPS 0401 - Oprava dveří",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Doskočil & Suchan s.r.o.",
+  "winner_ico": "24564648",
+  "awarded": "2026-07-24",
+  "price_contracted": 269490.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012147",
+  "bidders": [
+   {
+    "nazev": "Doskočil & Suchan s.r.o.",
+    "ico": "",
+    "nid": "3d6a640d-e640-4944-82a9-a52bbf51b4d0",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Jakub Tecl",
+    "ico": "",
+    "nid": "b768f727-ce5e-4b32-bf8a-b9cc0889e488",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": true,
+    "duvod": "Vybraný dodavatel ve stanoveném termínu nedoložil požadovaný dokument - Povolení ministerstva kultury ČR k obnově kulturních památek nebo jejich částí, nesplnil tak podmínky zadání."
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38900794"
  },
  {
   "id": "rvz:RVZ2600294156",
@@ -17466,8 +21154,8 @@
   "price_contracted": 989908.26,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 989908.26,
+  "growth_pct": 0.0,
   "dist_km": 17,
   "loc_unknown": false,
   "cpv": [
@@ -18034,6 +21722,156 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38866394"
  },
  {
+  "id": "rvz:RVZ2600100118",
+  "source": "isvz",
+  "title": "SPS 0518 – Oprava osvětlení PHM",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "AMBI-Elektro s.r.o.",
+  "winner_ico": "08951900",
+  "awarded": "2026-07-21",
+  "price_contracted": 65442.3,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50532400"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00016884",
+  "bidders": [
+   {
+    "nazev": "Petr Bořek",
+    "ico": "",
+    "nid": "e66366a3-6053-4ae2-a905-434d5e9d88a6",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Jiří Škoch",
+    "ico": "",
+    "nid": "0ef40c8e-7ac1-4dfd-80a1-e5c93fee9c4b",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "foj-elektro s.r.o.",
+    "ico": "",
+    "nid": "a3c8195c-bba1-45e1-a6ca-8266beb5dde7",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AMBI-Elektro s.r.o.",
+    "ico": "",
+    "nid": "44888ad9-9e47-417e-9b0c-fbc0502399b8",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38857110"
+ },
+ {
+  "id": "rvz:RVZ2600098871",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava střechy",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Stanislav Kadluba",
+  "winner_ico": "65872452",
+  "awarded": "2026-07-21",
+  "price_contracted": 597408.19,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015983",
+  "bidders": [
+   {
+    "nazev": "Stanislav Kadluba",
+    "ico": "",
+    "nid": "fa0fdeee-9b70-4ab8-8657-d7a9356e5627",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M.L.M. company s.r.o.",
+    "ico": "",
+    "nid": "88afcced-c2ae-4499-b41a-8116d4c6a800",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38866606"
+ },
+ {
+  "id": "rvz:RVZ2600097782",
+  "source": "isvz",
+  "title": "SPS 0401 Oprava omítek, mříží, chodníku",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROFIS Frýdlant s.r.o.",
+  "winner_ico": "06093892",
+  "awarded": "2026-07-21",
+  "price_contracted": 1568856.98,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015331",
+  "bidders": [
+   {
+    "nazev": "PROFIS Frýdlant s.r.o.",
+    "ico": "",
+    "nid": "6db56d22-63ac-4bd6-b031-9327147be9f9",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stanislav Kadluba",
+    "ico": "",
+    "nid": "fa0fdeee-9b70-4ab8-8657-d7a9356e5627",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38866366"
+ },
+ {
   "id": "rvz:RVZ2600099090",
   "source": "isvz",
   "title": "Údržba a oprava přívěsů na KTN- RD",
@@ -18326,6 +22164,76 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600110684",
+  "source": "isvz",
+  "title": "VP č. 5 z RD č. 24105002622 Servis a opravy klimatizačních jednotek",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Global Klima Servis s.r.o.",
+  "winner_ico": "06445462",
+  "awarded": "2026-07-20",
+  "price_contracted": 331949.96,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50730000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021920",
+  "bidders": [
+   {
+    "nazev": "Global Klima Servis s.r.o.",
+    "ico": "",
+    "nid": "264aec99-5480-4afd-9910-0fd735b1eb67",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38821918"
+ },
+ {
+  "id": "rvz:RVZ2600110682",
+  "source": "isvz",
+  "title": "VP č. 4 z RD č. 24105002622 Servis a opravy klimatizačních jednotek",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Global Klima Servis s.r.o.",
+  "winner_ico": "06445462",
+  "awarded": "2026-07-20",
+  "price_contracted": 456333.3,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50730000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021918",
+  "bidders": [
+   {
+    "nazev": "Global Klima Servis s.r.o.",
+    "ico": "",
+    "nid": "264aec99-5480-4afd-9910-0fd735b1eb67",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38820942"
  },
  {
   "id": "rvz:RVZ2600077624",
@@ -18802,6 +22710,88 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38839142"
  },
  {
+  "id": "rvz:RVZ2600082138",
+  "source": "isvz",
+  "title": "SPS 0401 Oprava osvětlení (vč.nátěrů stožárů)",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "VV TOP s.r.o.",
+  "winner_ico": "49977202",
+  "awarded": "2026-07-16",
+  "price_contracted": 274690.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011973",
+  "bidders": [
+   {
+    "nazev": "ELEKTROBOSS s.r.o.",
+    "ico": "",
+    "nid": "090d3294-c1ac-4042-85f4-b9f861db49f5",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Vybraný dodavatel odstoupil od podané cenové nabídky."
+   },
+   {
+    "nazev": "M&D Building Group s.r.o.",
+    "ico": "",
+    "nid": "b673cd77-0a9d-4c5e-98ff-c09a51f20e2d",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KAMONT GROUP s.r.o.",
+    "ico": "",
+    "nid": "6c48efd2-ee5b-4316-a45e-498b85924f0d",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PROFITEAM topení - voda - plyn s.r.o.",
+    "ico": "",
+    "nid": "0ee3c88e-34e0-483b-bb4d-36726d9d242e",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VV TOP s.r.o.",
+    "ico": "",
+    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "",
+    "nid": "11f363e5-0c27-4125-a75a-db2547146331",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38462810"
+ },
+ {
   "id": "rvz:RVZ2600113455",
   "source": "isvz",
   "title": "Instalace klimatizace v mezonetovém bytě VZÚ na vlastním objektu SM Ženeva",
@@ -18848,6 +22838,41 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600103770",
+  "source": "isvz",
+  "title": "Demontáž a zpětná montáž paletového regálu",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "MN SOLUTIONS & SERVICES s.r.o.",
+  "winner_ico": "10847685",
+  "awarded": "2026-07-16",
+  "price_contracted": 136500.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45223100"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00018412",
+  "bidders": [
+   {
+    "nazev": "MN SOLUTIONS & SERVICES s.r.o.",
+    "ico": "",
+    "nid": "68630eda-7aaa-4c08-9dc6-8b543169004f",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38800928"
  },
  {
   "id": "profil:chrudim:VZ-523",
@@ -18947,6 +22972,96 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600100902",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava střechy, zdí a nátěry konstrukcí",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Milan Novák",
+  "winner_ico": "01745689",
+  "awarded": "2026-07-15",
+  "price_contracted": 149999.59,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017327",
+  "bidders": [
+   {
+    "nazev": "CRYSTAL MAGIC METAL s.r.o.",
+    "ico": "",
+    "nid": "9015941f-0e04-4cc2-aeb2-ffc7273dec5c",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KATRMONT s.r.o.",
+    "ico": "",
+    "nid": "efb46254-3c3a-4d2c-a187-0f0e00a7def6",
+    "cena": null,
+    "poradi": 7,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Jan Hlavizna",
+    "ico": "",
+    "nid": "b94cd08d-569e-44f0-b677-26c769decf4b",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "JK Constructions s.r.o.",
+    "ico": "",
+    "nid": "c8b606d4-865e-4991-94c7-559e0d324591",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "WN service s.r.o.",
+    "ico": "",
+    "nid": "10ecd6ba-663e-4f7e-b7cd-8909cf36b951",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38803824"
  },
  {
   "id": "rvz:RVZ2600104852",
@@ -19416,6 +23531,40 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600109528",
+  "source": "isvz",
+  "title": "VP č. 3 z RD č. 25105002564 Opravy a servisní údržby elektrocentrál Perkins",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "FORTE a.s.",
+  "winner_ico": "25322303",
+  "awarded": "2026-07-14",
+  "price_contracted": 4610.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "31121000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00021904",
+  "bidders": [
+   {
+    "nazev": "FORTE a.s.",
+    "ico": "",
+    "nid": "ad8f2910-c549-41c8-99fe-2a198a578a44",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600079785",
   "source": "isvz",
   "title": "Přístavba základní školy Hálkova č.p. 591 v Humpolci – vnitřní mobiliář",
@@ -19625,6 +23774,52 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38750604"
  },
  {
+  "id": "rvz:RVZ2600096695",
+  "source": "isvz",
+  "title": "SPS 0503 - Stavební opravy",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Stanislav Kadluba",
+  "winner_ico": "65872452",
+  "awarded": "2026-07-13",
+  "price_contracted": 904402.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015561",
+  "bidders": [
+   {
+    "nazev": "Stanislav Kadluba",
+    "ico": "",
+    "nid": "fa0fdeee-9b70-4ab8-8657-d7a9356e5627",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VV TOP s.r.o.",
+    "ico": "",
+    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Vybraný dodavatel odstoupil od podané cenové nabídky."
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38770116"
+ },
+ {
   "id": "rvz:RVZ2600294449",
   "source": "isvz",
   "title": "ÚP Nový Bydžov - Oprava oken",
@@ -19736,6 +23931,68 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38709648"
+ },
+ {
+  "id": "rvz:RVZ2600099320",
+  "source": "isvz",
+  "title": "SPS 0401 – Oprava nátěru střechy, oprava fasády",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "PROFITEAM topení - voda - plyn s.r.o.",
+  "winner_ico": "28287967",
+  "awarded": "2026-07-10",
+  "price_contracted": 578575.54,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017072",
+  "bidders": [
+   {
+    "nazev": "ZOOM INVEST s.r.o.",
+    "ico": "",
+    "nid": "d1dd51ec-1a54-4789-8630-94a770865d8d",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PROFITEAM topení - voda - plyn s.r.o.",
+    "ico": "",
+    "nid": "0ee3c88e-34e0-483b-bb4d-36726d9d242e",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VV TOP s.r.o.",
+    "ico": "",
+    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Valdemar Strnad",
+    "ico": "",
+    "nid": "f5239b47-7990-48b1-99fa-710d88d0234f",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38866366"
  },
  {
   "id": "profil:pvu:00256455:P26V00004557",
@@ -20376,6 +24633,7 @@
   "awarded": "2026-07-07",
   "price_contracted": 1713202.08,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 20,
@@ -21262,6 +25520,72 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600108307",
+  "source": "isvz",
+  "title": "Snížení energetické náročnosti č.p. 262 ulice Dr. Tyrše",
+  "authority": "Město Lázně Bohdaneč",
+  "authority_ico": "00273350",
+  "winner": "STAFI FINALIZACE STAVEB s.r.o.",
+  "winner_ico": "25968203",
+  "awarded": "2026-07-02",
+  "price_contracted": 19859351.0,
+  "estimated": false,
+  "value": 20086161.74,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 15,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
+  "bidders": [
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "25968203",
+    "cena": 19859351.02,
+    "poradi": 3,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavby-Eda s.r.o.",
+    "ico": "08600813",
+    "cena": 20198033.62,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": 19996161.74,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
+    "ico": "28762576",
+    "cena": 20010010.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELITSTAV s.r.o.",
+    "ico": "06552226",
+    "cena": 18716000.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 18640829.29,
+    "vyloucen": false
+   }
+  ],
+  "slouceno": [
+   "rvz:RVZ2600069752"
+  ]
+ },
+ {
   "id": "rvz:RVZ2600097725",
   "source": "isvz",
   "title": "Údržba a opravy valníkových přívěsů - RD",
@@ -21419,72 +25743,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38641808"
- },
- {
-  "id": "rvz:RVZ2600069752",
-  "source": "profil:lazne-bohdanec",
-  "title": "Snížení energetické náročnosti č.p. 262 ulice Dr. Tyrše",
-  "authority": "Město Lázně Bohdaneč",
-  "authority_ico": "00273350",
-  "winner": "STAFI FINALIZACE STAVEB s.r.o.",
-  "winner_ico": "25968203",
-  "awarded": "2026-07-02",
-  "price_contracted": 19859351.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 15,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
-  "bidders": [
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "08600813",
-    "cena": 20198033.62,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": 19859351.02,
-    "vyloucen": false,
-    "poradi": 3,
-    "vybran": true
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 19996161.74,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
-    "ico": "28762576",
-    "cena": 20010010.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": 18716000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 18640829.29,
-    "vyloucen": false
-   }
-  ],
-  "slouceno": [
-   "rvz:RVZ2600108307"
-  ]
  },
  {
   "id": "profil:pvu:00272809:P26V00004901",
@@ -21764,6 +26022,148 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38668324"
  },
  {
+  "id": "rvz:RVZ2600096732",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava oplocení",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Milan Novák",
+  "winner_ico": "01745689",
+  "awarded": "2026-07-01",
+  "price_contracted": 369000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015555",
+  "bidders": [
+   {
+    "nazev": "CRYSTAL MAGIC METAL s.r.o.",
+    "ico": "",
+    "nid": "9015941f-0e04-4cc2-aeb2-ffc7273dec5c",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stanislav Kadluba",
+    "ico": "",
+    "nid": "fa0fdeee-9b70-4ab8-8657-d7a9356e5627",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Standpro s.r.o.",
+    "ico": "",
+    "nid": "ef82172b-f1b1-4b55-845f-a684c6d6b99a",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DTomsaci s.r.o.",
+    "ico": "",
+    "nid": "2174d5e2-5208-4beb-bd02-9f997f4d2cbd",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38626864"
+ },
+ {
+  "id": "rvz:RVZ2600097527",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava stěny a střech",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Milan Novák",
+  "winner_ico": "01745689",
+  "awarded": "2026-07-01",
+  "price_contracted": 498370.64,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015573",
+  "bidders": [
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Standpro s.r.o.",
+    "ico": "",
+    "nid": "ef82172b-f1b1-4b55-845f-a684c6d6b99a",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38629880"
+ },
+ {
   "id": "rvz:RVZ2600110369",
   "source": "isvz",
   "title": "Rekonstrukce ulic Jiráskova a Bratrouchovská",
@@ -21872,6 +26272,68 @@
     "vybran": true
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600086415",
+  "source": "isvz",
+  "title": "SPS 0518 - Oprava střechy obj. č. 72",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "EVOSTA s.r.o.",
+  "winner_ico": "03054225",
+  "awarded": "2026-06-30",
+  "price_contracted": 1728675.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45261910"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013985",
+  "bidders": [
+   {
+    "nazev": "PUR-IZOLACE s.r.o.",
+    "ico": "",
+    "nid": "92951246-c179-4fc0-9c41-b691a84e0d28",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M.L.M. company s.r.o.",
+    "ico": "",
+    "nid": "88afcced-c2ae-4499-b41a-8116d4c6a800",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "EVOSTA s.r.o.",
+    "ico": "",
+    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38627132"
  },
  {
   "id": "rvz:RVZ2600083956",
@@ -22271,6 +26733,7 @@
   "awarded": "2026-06-28",
   "price_contracted": 3010771.62,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 26,
@@ -23336,8 +27799,8 @@
   "price_contracted": 1602415.4,
   "estimated": false,
   "value": null,
-  "price_paid": 413595.0,
-  "growth_pct": -74.2,
+  "price_paid": 2052925.4,
+  "growth_pct": 28.1,
   "dist_km": 34,
   "loc_unknown": false,
   "cpv": [
@@ -23356,6 +27819,41 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600086683",
+  "source": "isvz",
+  "title": "Statické posouzení objektů na výstavbu FVE -3.vlna",
+  "authority": "Služby města Pardubic a.s.",
+  "authority_ico": "25262572",
+  "winner": "Ústav stavebního zkušebnictví s.r.o.",
+  "winner_ico": "25281364",
+  "awarded": "2026-06-23",
+  "price_contracted": 402256.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "71000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00014487",
+  "bidders": [
+   {
+    "nazev": "Ústav stavebního zkušebnictví s.r.o.",
+    "ico": "",
+    "nid": "4e0e14e3-6894-4aa3-ae5a-ba104f911f95",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38502290"
  },
  {
   "id": "rvz:RVZ2600085947",
@@ -23589,8 +28087,9 @@
   "awarded": "2026-06-22",
   "price_contracted": 1626882.1,
   "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
+  "value": null,
+  "price_paid": 1626882.1,
+  "growth_pct": 0.0,
   "dist_km": 22,
   "loc_unknown": false,
   "cpv": [
@@ -24088,6 +28587,51 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38423142"
  },
  {
+  "id": "rvz:RVZ2600098085",
+  "source": "isvz",
+  "title": "Spotřební materiál pro výstavbu a provoz ÚVZ (21)",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "MATEP s.r.o.",
+  "winner_ico": "27500217",
+  "awarded": "2026-06-18",
+  "price_contracted": 1466145.13,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "44190000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00016533",
+  "bidders": [
+   {
+    "nazev": "SPECIAL PRO FORCE 1 s.r.o.",
+    "ico": "",
+    "nid": "51a9635c-d4f1-434a-b19d-fb756c70fd9e",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MATEP s.r.o.",
+    "ico": "",
+    "nid": "4f189c6a-7364-4efd-9cae-19bd2938fe15",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false,
+    "odstoupil": true
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38426874"
+ },
+ {
   "id": "rvz:RVZ2600105383",
   "source": "isvz",
   "title": "VO Parkoviště Nádražní ulice, Hlinsko",
@@ -24131,8 +28675,9 @@
   "awarded": "2026-06-17",
   "price_contracted": 290470.3,
   "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
+  "value": 340000.0,
+  "price_paid": 290470.3,
+  "growth_pct": 0.0,
   "dist_km": 4,
   "loc_unknown": false,
   "cpv": [
@@ -24145,6 +28690,7 @@
    {
     "nazev": "GrandBudMarko s.r.o.",
     "ico": "21705496",
+    "nid": "1eaca396-8872-49e2-aa34-a0058f843f6a",
     "cena": 291955.8,
     "poradi": 2,
     "vybran": false,
@@ -24154,6 +28700,7 @@
    {
     "nazev": "Bedřich Sigmund",
     "ico": "11066113",
+    "nid": "5bee9fc8-5728-43ef-9aee-93d3add0c7d8",
     "cena": 290470.3,
     "poradi": 1,
     "vybran": true,
@@ -24162,23 +28709,22 @@
    {
     "nazev": "EVOSTA s.r.o.",
     "ico": "",
+    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e",
     "cena": 787030.0,
     "poradi": 4,
     "vybran": false,
-    "vyloucen": false,
-    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e"
+    "vyloucen": false
    },
    {
     "nazev": "PICTOR, s.r.o.",
     "ico": "",
+    "nid": "a3c7ae05-e987-439b-8b05-19cae51d004c",
     "cena": 304565.6,
     "poradi": 3,
     "vybran": false,
-    "vyloucen": false,
-    "nid": "a3c7ae05-e987-439b-8b05-19cae51d004c"
+    "vyloucen": false
    }
   ],
-  "value": 340000.0,
   "registr_url": "https://smlouvy.gov.cz/smlouva/38459506"
  },
  {
@@ -24353,6 +28899,59 @@
   "slouceno": [
    "rvz:RVZ2600292299"
   ]
+ },
+ {
+  "id": "rvz:RVZ2600087191",
+  "source": "isvz",
+  "title": "SPS 0401 Oprava vnitřních prostor",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Stavební a zemní práce Liberec s.r.o.",
+  "winner_ico": "05404410",
+  "awarded": "2026-06-17",
+  "price_contracted": 1671334.06,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00014612",
+  "bidders": [
+   {
+    "nazev": "JMK elektro, s.r.o.",
+    "ico": "",
+    "nid": "1defad0a-5e58-4045-b6b8-a72c0955d1fc",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavební a zemní práce Liberec s.r.o.",
+    "ico": "",
+    "nid": "ee8c3839-d8b7-4a74-9027-a576e35016d7",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VV TOP s.r.o.",
+    "ico": "",
+    "nid": "cfc14349-a3bd-4527-8a39-adec63c3a609",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38462802"
  },
  {
   "id": "rvz:RVZ2600107541",
@@ -24742,6 +29341,7 @@
   "awarded": "2026-06-16",
   "price_contracted": 1149192.51,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 30,
@@ -25192,6 +29792,59 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38363461"
+ },
+ {
+  "id": "rvz:RVZ2600080763",
+  "source": "isvz",
+  "title": "SPS 0529 – Odstranění závad z revizí El+H",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "ELEKTRO ŠUDOMA, s.r.o.",
+  "winner_ico": "27497046",
+  "awarded": "2026-06-12",
+  "price_contracted": 447810.6,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45310000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010988",
+  "bidders": [
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Michal Janků",
+    "ico": "",
+    "nid": "12f29697-5495-4f90-a9bd-cb7087bb6c1c",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELEKTRO ŠUDOMA, s.r.o.",
+    "ico": "",
+    "nid": "c30f7909-0b27-48cd-a1cf-6eeb47fa7187",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38391534"
  },
  {
   "id": "rvz:RVZ2600075693",
@@ -25837,6 +30490,41 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600300801",
+  "source": "isvz",
+  "title": "VP č. 1 z RD č. 26105002019 Revize a opravy KTN na PHM",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "KOBIT, spol. s r.o.",
+  "winner_ico": "44792247",
+  "awarded": "2026-06-10",
+  "price_contracted": 73845.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50500000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017512",
+  "bidders": [
+   {
+    "nazev": "KOBIT, spol. s r.o.",
+    "ico": "",
+    "nid": "91c6c470-a099-4822-836f-43b749558935",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38346994"
+ },
+ {
   "id": "rvz:RVZ2600101414",
   "source": "profil:skutec",
   "title": "Vybudování veřejného osvětlení včetně přípravy pro optickou síť u koupaliště ve Skutči",
@@ -26119,6 +30807,113 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600083547",
+  "source": "isvz",
+  "title": "SPS 0518 – Oprava vnitřního osvětlení",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Petr Bořek",
+  "winner_ico": "03294943",
+  "awarded": "2026-06-08",
+  "price_contracted": 857063.2,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50532400"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00012153",
+  "bidders": [
+   {
+    "nazev": "Petr Bořek",
+    "ico": "",
+    "nid": "e66366a3-6053-4ae2-a905-434d5e9d88a6",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "F1 facility CZ  s. r. o.",
+    "ico": "",
+    "nid": "191eb4e5-f051-4014-8910-b5fdbcaef11d",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KABEL spol. s r.o.",
+    "ico": "",
+    "nid": "c3b46d45-064b-4467-8d11-61fea5109d6e",
+    "cena": null,
+    "poradi": 8,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Korelis, s.r.o.",
+    "ico": "",
+    "nid": "5dca0618-1a3e-4a00-af1b-9e73df261f0f",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELEKTRO - BAU OLOMOUC, s.r.o.",
+    "ico": "",
+    "nid": "2d32e674-55ee-45c2-bb4c-6f58b92ff769",
+    "cena": null,
+    "poradi": 9,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AMBI-Elektro s.r.o.",
+    "ico": "",
+    "nid": "44888ad9-9e47-417e-9b0c-fbc0502399b8",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ADAS spol. s r.o.",
+    "ico": "",
+    "nid": "3c8695fe-74f3-447b-9cc5-3715d12a0652",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Miroslav Chaloupka",
+    "ico": "",
+    "nid": "fe4c491e-5c2d-4d30-81b0-882934a988d7",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DTomsaci s.r.o.",
+    "ico": "",
+    "nid": "2174d5e2-5208-4beb-bd02-9f997f4d2cbd",
+    "cena": null,
+    "poradi": 7,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38308753"
+ },
+ {
   "id": "rvz:RVZ2600108220",
   "source": "isvz",
   "title": "Výstavba VO, rozhlasu a el. pilířů v zástavbové zóně na Lukách",
@@ -26329,6 +31124,76 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600084388",
+  "source": "isvz",
+  "title": "SPS 0630 – Stavební oprava obj.č.501 a obj.č.506 Směrová stanice Křemešník",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "TROJSTAV s.r.o.",
+  "winner_ico": "27752062",
+  "awarded": "2026-06-05",
+  "price_contracted": 329238.68,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013050",
+  "bidders": [
+   {
+    "nazev": "FHstav s.r.o.",
+    "ico": "",
+    "nid": "cf1e2dc3-efaa-4ee9-9c32-93ca8da8517e",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "3 Tech., s.r.o.",
+    "ico": "",
+    "nid": "0d8217c4-df92-4e11-a9ed-a629129dd4c3",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VHS Žďár nad Sázavou, spol. s.r.o.",
+    "ico": "",
+    "nid": "b0f4e774-6195-4605-8097-a873864140b5",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TROJSTAV s.r.o.",
+    "ico": "27752062",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STANER CZ s.r.o.",
+    "ico": "",
+    "nid": "3bf33efb-71ea-462b-b6ab-f00a9723f440",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38309299"
+ },
+ {
   "id": "rvz:RVZ2600108238",
   "source": "isvz",
   "title": "Obnova vnějšího pláště kostela Sv. Bartoloměje v Pardubicích – etapa II. - obnova omítaných částí severních fasád",
@@ -26404,10 +31269,11 @@
   "authority": "České dráhy",
   "authority_ico": "70994226",
   "winner": "KVIS Pardubice a.s.",
-  "winner_ico": "46506934",
+  "winner_ico": "",
   "awarded": "2026-06-05",
   "price_contracted": 8901675.94,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 45,
@@ -26420,6 +31286,7 @@
    {
     "nazev": "KVIS Pardubice a.s.",
     "ico": "46506934",
+    "nid": "6ca18599-da03-47c4-915b-a8d5657c2954",
     "cena": null,
     "poradi": null,
     "vybran": true,
@@ -26798,6 +31665,95 @@
    "profil:sken-00085031:VZ-1481"
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40391797"
+ },
+ {
+  "id": "rvz:RVZ2600080772",
+  "source": "isvz",
+  "title": "SPS 0530 – Oprava fasády, střechy, oprava podlah, maleb a elektroinstalace",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Ludva s.r.o.",
+  "winner_ico": "09743197",
+  "awarded": "2026-06-03",
+  "price_contracted": 2416324.08,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011043",
+  "bidders": [
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Renostav.S.A. s.r.o.",
+    "ico": "",
+    "nid": "385e0bd5-c715-4364-880c-863a7849d78a",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ludva s.r.o.",
+    "ico": "",
+    "nid": "a7688dde-64cb-435f-836b-a5b65a69f646",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Malik Stavba s.r.o.",
+    "ico": "",
+    "nid": "803a22c9-ce6e-4bdb-a106-c5df712f5e25",
+    "cena": null,
+    "poradi": 7,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hozijiv s.r.o.",
+    "ico": "",
+    "nid": "e253f706-e643-4eaa-b7a1-0cafd79ca8f9",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38275723"
  },
  {
   "id": "rvz:RVZ2600082257",
@@ -28668,15 +33624,15 @@
     "nazev": "MADOS MT s.r.o.",
     "ico": "25297899",
     "cena": 19393003.13,
-    "vyloucen": false,
     "poradi": 1,
-    "vybran": true
+    "vybran": true,
+    "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38132213",
   "slouceno": [
    "profil:kr-kralovehradecky:VZ-12435"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38132213"
  },
  {
   "id": "rvz:RVZ2600081312",
@@ -28754,6 +33710,68 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38159669"
+ },
+ {
+  "id": "rvz:RVZ2600078185",
+  "source": "isvz",
+  "title": "SPS 0518 - Nákup materiálu pro opravy elektroinstalace",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "ELSTORE CZ s.r.o.",
+  "winner_ico": "28782046",
+  "awarded": "2026-05-26",
+  "price_contracted": 104330.82,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "31500000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00008829",
+  "bidders": [
+   {
+    "nazev": "Baláš Elektro s.r.o.",
+    "ico": "",
+    "nid": "4bb4bfa9-054e-4ce1-929b-4a0444e775d3",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELSTORE CZ s.r.o.",
+    "ico": "",
+    "nid": "19f7ce19-6eb0-4486-a1c8-aceb3503a7e4",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "NBB Bohemia s. r. o.",
+    "ico": "",
+    "nid": "9d1f87ec-4478-415a-a46c-8131be99d1ff",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELKOV elektro a.s.",
+    "ico": "",
+    "nid": "b685eb91-71df-4d78-ab7c-70181825b2af",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38161149"
  },
  {
   "id": "rvz:RVZ2600080287",
@@ -29369,6 +34387,76 @@
   "value": 21000000.0
  },
  {
+  "id": "rvz:RVZ2600088530",
+  "source": "isvz",
+  "title": "VP č. 2 z RD č. 25105002564 Opravy a servisní údržby elektrocentrál Perkins",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "FORTE a.s.",
+  "winner_ico": "25322303",
+  "awarded": "2026-05-25",
+  "price_contracted": 72042.3,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "31121000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015397",
+  "bidders": [
+   {
+    "nazev": "FORTE a.s.",
+    "ico": "",
+    "nid": "ad8f2910-c549-41c8-99fe-2a198a578a44",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38129881"
+ },
+ {
+  "id": "rvz:RVZ2600088524",
+  "source": "isvz",
+  "title": "VP č. 2 z RD č. 25105002020 Oprava a údržba stanových topidel DANTHERM FH-20 s přísl.",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Radek Tykva",
+  "winner_ico": "63942224",
+  "awarded": "2026-05-25",
+  "price_contracted": 276127.6,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50800000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015389",
+  "bidders": [
+   {
+    "nazev": "Radek Tykva",
+    "ico": "",
+    "nid": "7592897c-6cde-4fc2-bb3b-95d3946cca8c",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38130121"
+ },
+ {
   "id": "rvz:RVZ2600064343",
   "source": "isvz",
   "title": "MEPHARED 2 – dodávka nelaboratorního nábytku a souvisejícího vybavení do kanceláří, učeben, zasedacích místností a jídelny",
@@ -29457,6 +34545,59 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600080717",
+  "source": "isvz",
+  "title": "SPS 0401 - Oprava vstupních dveří do objektu",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "TELAMON s.r.o.",
+  "winner_ico": "25670808",
+  "awarded": "2026-05-22",
+  "price_contracted": 278554.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00010992",
+  "bidders": [
+   {
+    "nazev": "Doskočil & Suchan s.r.o.",
+    "ico": "",
+    "nid": "3d6a640d-e640-4944-82a9-a52bbf51b4d0",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ATELIÉRY BÁRTA s.r.o.",
+    "ico": "",
+    "nid": "19f127a6-5601-45e1-86c9-eabbf60f1eda",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TELAMON s.r.o.",
+    "ico": "",
+    "nid": "a8d94546-7a7e-4985-ae53-e1d1139b9908",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38115697"
+ },
+ {
   "id": "rvz:RVZ2600098876",
   "source": "isvz",
   "title": "Rekonstrukce budovy v Kostelní ulici v Jilemnici",
@@ -29467,6 +34608,7 @@
   "awarded": "2026-05-22",
   "price_contracted": 26683415.07,
   "estimated": false,
+  "value": 27495903.09,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 50,
@@ -29479,7 +34621,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://sluzby.e-zakazky.cz/profil-zadavatele/166a9288-1063-4f71-9ef6-84882e8b8ae2",
+  "url": "",
   "bidders": [
    {
     "nazev": "Baustadt s.r.o.",
@@ -29490,7 +34632,6 @@
     "vyloucen": false
    }
   ],
-  "value": 27495903.09,
   "registr_url": "https://smlouvy.gov.cz/smlouva/38098325"
  },
  {
@@ -30265,6 +35406,7 @@
   "awarded": "2026-05-18",
   "price_contracted": 8148341.27,
   "estimated": false,
+  "value": 9878946.95,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 24,
@@ -30278,7 +35420,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://sluzby.e-zakazky.cz/profil-zadavatele/360f3e5c-b188-4c7e-8342-1581e06e571f",
+  "url": "https://nen.nipez.cz/profil/chlumecnadcidlinou",
   "bidders": [
    {
     "nazev": "KVIS Pardubice a.s.",
@@ -30288,8 +35430,7 @@
     "vybran": true,
     "vyloucen": false
    }
-  ],
-  "value": 9878946.95
+  ]
  },
  {
   "id": "rvz:RVZ2600088364",
@@ -30448,8 +35589,8 @@
   "price_contracted": 5958146.65,
   "estimated": false,
   "value": null,
-  "price_paid": 1436220.35,
-  "growth_pct": -75.9,
+  "price_paid": 1764069.87,
+  "growth_pct": -70.4,
   "dist_km": 28,
   "loc_unknown": false,
   "cpv": [
@@ -30591,6 +35732,59 @@
   "slouceno": [
    "profil:trutnov:VZ-1771"
   ]
+ },
+ {
+  "id": "rvz:RVZ2600078406",
+  "source": "isvz",
+  "title": "SPS 0530 – Oprava rampy, podlah a elektroinstalace",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Ludva s.r.o.",
+  "winner_ico": "09743197",
+  "awarded": "2026-05-14",
+  "price_contracted": 588673.51,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00008815",
+  "bidders": [
+   {
+    "nazev": "Renostav.S.A. s.r.o.",
+    "ico": "",
+    "nid": "385e0bd5-c715-4364-880c-863a7849d78a",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ludva s.r.o.",
+    "ico": "",
+    "nid": "a7688dde-64cb-435f-836b-a5b65a69f646",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37974361"
  },
  {
   "id": "rvz:RVZ2600078959",
@@ -31552,6 +36746,121 @@
   "slouceno": [
    "rvz:RVZ2500151100"
   ]
+ },
+ {
+  "id": "rvz:RVZ2600074710",
+  "source": "isvz",
+  "title": "SPS 0401 Oprava vnitřních prostor",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "ExtremFitness s.r.o.",
+  "winner_ico": "09547312",
+  "awarded": "2026-05-07",
+  "price_contracted": 1780065.39,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00008306",
+  "bidders": [
+   {
+    "nazev": "ANEGG s.r.o.",
+    "ico": "",
+    "nid": "26fcbdf6-74a6-49cf-867f-4384aefcfe47",
+    "cena": null,
+    "poradi": 6,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Domkomfort.zk s.r.o.",
+    "ico": "",
+    "nid": "aec2ed83-8f83-4710-b18b-0f3c7d7ec698",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Apex Bohemia s.r.o.",
+    "ico": "",
+    "nid": "fb515418-1c89-488d-a393-ef2868248064",
+    "cena": null,
+    "poradi": 10,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M&D Building Group s.r.o.",
+    "ico": "",
+    "nid": "b673cd77-0a9d-4c5e-98ff-c09a51f20e2d",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Votoček team s.r.o.",
+    "ico": "",
+    "nid": "bf278a43-2517-439a-81f9-4a148d49d016",
+    "cena": null,
+    "poradi": 8,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ExtremFitness s.r.o.",
+    "ico": "09547312",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Arthur Design s.r.o.",
+    "ico": "",
+    "nid": "b7434657-7661-489c-9db9-d002ba901b5b",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ABRATHERM s.r.o.",
+    "ico": "",
+    "nid": "e91d132c-5e44-4184-87df-c76f5c29ef05",
+    "cena": null,
+    "poradi": 7,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavební a zemní práce Liberec s.r.o.",
+    "ico": "",
+    "nid": "ee8c3839-d8b7-4a74-9027-a576e35016d7",
+    "cena": null,
+    "poradi": 9,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DTomsaci s.r.o.",
+    "ico": "",
+    "nid": "2174d5e2-5208-4beb-bd02-9f997f4d2cbd",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37888037"
  },
  {
   "id": "rvz:RVZ2600068463",
@@ -34047,6 +39356,7 @@
   "awarded": "2026-04-28",
   "price_contracted": 20331074.15,
   "estimated": false,
+  "value": 22842764.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 4,
@@ -34059,18 +39369,18 @@
   "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "bidders": [
    {
+    "nazev": "MDS solution s.r.o.",
+    "ico": "07674856",
+    "cena": 20331074.15,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
     "nazev": "Chládek a Tintěra, Pardubice a.s.",
     "ico": "25253361",
     "cena": 24435567.62,
     "vyloucen": false
-   },
-   {
-    "nazev": "MDS solution s. r. o.",
-    "ico": "07674856",
-    "cena": 20331074.15,
-    "vyloucen": false,
-    "poradi": 1,
-    "vybran": true
    },
    {
     "nazev": "M - STAV CZ s.r.o.",
@@ -34104,11 +39414,10 @@
     "vyloucen": false
    }
   ],
-  "value": 22842764.0,
-  "registr_url": "https://smlouvy.gov.cz/smlouva/37757593",
   "slouceno": [
    "profil:kr-kralovehradecky:VZ-12364"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37757593"
  },
  {
   "id": "rvz:RVZ2600084832",
@@ -35327,6 +40636,77 @@
   "slouceno": [
    "profil:sken-67439918:VZ-12456"
   ]
+ },
+ {
+  "id": "rvz:RVZ2600071969",
+  "source": "isvz",
+  "title": "SPS 0530 – oprava střechy a klempířských prvků",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "CRYSTAL MAGIC METAL s.r.o.",
+  "winner_ico": "17441480",
+  "awarded": "2026-04-22",
+  "price_contracted": 155903.38,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00007101",
+  "bidders": [
+   {
+    "nazev": "CRYSTAL MAGIC METAL s.r.o.",
+    "ico": "",
+    "nid": "9015941f-0e04-4cc2-aeb2-ffc7273dec5c",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VJBrick s.r.o.",
+    "ico": "",
+    "nid": "ffee3ce0-729a-4d63-8a40-cb15975645bf",
+    "cena": null,
+    "poradi": 5,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Aklera Corp s.r.o.",
+    "ico": "",
+    "nid": "e0d4a3a8-09e5-4820-8b60-919f8bb493aa",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Marek Adamec",
+    "ico": "",
+    "nid": "d46658e3-5bd2-4c1a-9e4d-61834da21ae6",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37689093"
  },
  {
   "id": "rvz:RVZ2600071864",
@@ -37348,7 +42728,7 @@
  {
   "id": "rvz:RVZ2600078336",
   "source": "isvz",
-  "title": "I/14 Hertvíkovice, zajištění havarijního stavu tělesa silnice",
+  "title": "I/14 Hertvíkovice, zajištění havarijního stavu tělesa silnice, Změna 2.3.",
   "authority": "Ředitelství silnic a dálnic s. p.",
   "authority_ico": "65993390",
   "winner": "SWIETELSKY stavební s.r.o.",
@@ -37356,6 +42736,7 @@
   "awarded": "2026-04-10",
   "price_contracted": 11888000.0,
   "estimated": false,
+  "value": 12890000.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": null,
@@ -37365,7 +42746,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://www.tenderarena.cz/profily/RSD",
+  "url": "https://tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "SWIETELSKY stavební s.r.o.",
@@ -37375,8 +42756,7 @@
     "vybran": true,
     "vyloucen": false
    }
-  ],
-  "value": 12890000.0
+  ]
  },
  {
   "id": "rvz:RVZ2600070648",
@@ -37458,6 +42838,41 @@
    }
   ],
   "value": 12244936.21
+ },
+ {
+  "id": "rvz:RVZ2600072066",
+  "source": "isvz",
+  "title": "Oprava polního transfúzního pracoviště",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "MEDTEC - VOP, spol. s r.o.",
+  "winner_ico": "64791319",
+  "awarded": "2026-04-09",
+  "price_contracted": 1269100.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "34221000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00007223",
+  "bidders": [
+   {
+    "nazev": "MEDTEC - VOP, spol. s r.o.",
+    "ico": "",
+    "nid": "49c98161-24dd-45b0-b161-bec1d9bc4aa2",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37503073"
  },
  {
   "id": "rvz:RVZ2600051638",
@@ -38382,8 +43797,9 @@
   "awarded": "2026-04-02",
   "price_contracted": 1234199.0,
   "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
+  "value": null,
+  "price_paid": 1493380.8,
+  "growth_pct": 21.0,
   "dist_km": 41,
   "loc_unknown": false,
   "cpv": [
@@ -39435,6 +44851,70 @@
   "value": 426025.29
  },
  {
+  "id": "rvz:RVZ2600066049",
+  "source": "isvz",
+  "title": "SPS 0503 - Oprava vrat, omítky stropu a podlah",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Stanislav Kadluba",
+  "winner_ico": "65872452",
+  "awarded": "2026-03-30",
+  "price_contracted": 519158.75,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45300000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00004511",
+  "bidders": [
+   {
+    "nazev": "Stanislav Kadluba",
+    "ico": "",
+    "nid": "fa0fdeee-9b70-4ab8-8657-d7a9356e5627",
+    "cena": null,
+    "poradi": 2,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Kantora s.r.o.",
+    "ico": "",
+    "nid": "cd3dcd52-fe7d-4b25-b230-2e50e94fc612",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Vybraný dodavatel odstoupil od podané cenové nabídky."
+   },
+   {
+    "nazev": "MM Hallinto s.r.o.",
+    "ico": "",
+    "nid": "f34097bf-0e96-4d11-a67a-58e7c6e7c154",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37433077"
+ },
+ {
   "id": "rvz:RVZ2600050042",
   "source": "isvz",
   "title": "Rekonstrukce kuchyně 2. NP ZŠ a MŠ Nuselská",
@@ -39833,6 +45313,7 @@
   "awarded": "2026-03-26",
   "price_contracted": 91449930.26,
   "estimated": false,
+  "value": 105704000.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": null,
@@ -39852,8 +45333,7 @@
     "vybran": true,
     "vyloucen": false
    }
-  ],
-  "value": 105704000.0
+  ]
  },
  {
   "id": "rvz:RVZ2500202665",
@@ -40688,6 +46168,7 @@
   "awarded": "2026-03-20",
   "price_contracted": 16953991.02,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 37,
@@ -40722,10 +46203,10 @@
     "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/37266741",
   "slouceno": [
    "profil:kr-kralovehradecky:VZ-12379"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37266741"
  },
  {
   "id": "rvz:RVZ2500227482",
@@ -41682,8 +47163,8 @@
   "price_contracted": 1323333.6,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 1471217.36,
+  "growth_pct": 11.2,
   "dist_km": 44,
   "loc_unknown": false,
   "cpv": [],
@@ -41700,6 +47181,41 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600065206",
+  "source": "isvz",
+  "title": "Oprava vodního hospodářství dvou odborných KTN",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Nexilon s.r.o.",
+  "winner_ico": "25337017",
+  "awarded": "2026-03-16",
+  "price_contracted": 1098177.6,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "34221000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00003597",
+  "bidders": [
+   {
+    "nazev": "Nexilon s.r.o.",
+    "ico": "",
+    "nid": "fba5ad54-2190-4bcf-8951-2620b31eb34e",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37186129"
  },
  {
   "id": "rvz:RVZ2600000442",
@@ -42398,6 +47914,41 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600070714",
+  "source": "isvz",
+  "title": "VP č. 1 z RD č. 25105002564 Opravy a servisní údržby elektrocentrál Perkins",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "FORTE a.s.",
+  "winner_ico": "25322303",
+  "awarded": "2026-03-12",
+  "price_contracted": 348590.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "31121000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00005471",
+  "bidders": [
+   {
+    "nazev": "FORTE a.s.",
+    "ico": "",
+    "nid": "ad8f2910-c549-41c8-99fe-2a198a578a44",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37133325"
+ },
+ {
   "id": "rvz:RVZ2500227844",
   "source": "isvz",
   "title": "Modernizace pavilonu M – ostatní vybavení – lůžka vč. příslušenství",
@@ -42451,6 +48002,37 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/36627477",
   "slouceno": [
    "rvz:RVZ2500227385"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600097192",
+  "source": "isvz",
+  "title": "Víceúčelové hřiště v Dolanech - rekonstrukce povrchu - 1.etapa",
+  "authority": "Obec Dolany",
+  "authority_ico": "00298808",
+  "winner": "Umělky s.r.o.",
+  "winner_ico": "04776763",
+  "awarded": "2026-03-11",
+  "price_contracted": null,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 11,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/891117",
+  "bidders": [
+   {
+    "nazev": "Umělky s.r.o.",
+    "ico": "04776763",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
   ]
  },
  {
@@ -42566,6 +48148,7 @@
   "awarded": "2026-03-10",
   "price_contracted": 33871951.12,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 4,
@@ -42580,6 +48163,7 @@
    {
     "nazev": "REDOMO a.s.",
     "ico": "25937499",
+    "nid": "e71ffd68-d278-4ab9-ba4f-472a8ebdda3a",
     "cena": null,
     "poradi": 1,
     "vybran": true,
@@ -42588,6 +48172,7 @@
    {
     "nazev": "STATING s.r.o.",
     "ico": "25963864",
+    "nid": "0f0ecc55-d77e-4a1a-b2f1-8930be8d3bef",
     "cena": null,
     "poradi": null,
     "vybran": false,
@@ -42596,12 +48181,14 @@
    {
     "nazev": "ELEKTRO MOSEV spol. s r.o.",
     "ico": "42228573",
+    "nid": "7bcd0c7f-4ec9-405b-b548-58c88de85c57",
     "cena": null,
     "poradi": null,
     "vybran": false,
     "vyloucen": false
    }
   ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37107425",
   "slouceno": [
    "rvz:RVZ2500132102"
   ]
@@ -42973,6 +48560,7 @@
   "awarded": "2026-03-09",
   "price_contracted": 8879641.11,
   "estimated": false,
+  "value": 10448627.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": null,
@@ -42982,7 +48570,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://zakazky.kr-stredocesky.cz/contract_display_17819.html",
+  "url": "",
   "bidders": [
    {
     "nazev": "DŘEVOTVAR - ŘEMESLA a STAVBY, s.r.o.",
@@ -42992,8 +48580,7 @@
     "vybran": true,
     "vyloucen": false
    }
-  ],
-  "value": 10448627.0
+  ]
  },
  {
   "id": "rvz:RVZ2600073315",
@@ -44748,6 +50335,40 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600064704",
+  "source": "isvz",
+  "title": "Údržba a oprava dílenských zařízení (34)",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "AUTOTECH - VT, s.r.o.",
+  "winner_ico": "25946480",
+  "awarded": "2026-02-24",
+  "price_contracted": 8471.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "50000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00003961",
+  "bidders": [
+   {
+    "nazev": "AUTOTECH - VT, s.r.o.",
+    "ico": "",
+    "nid": "5a64c027-655f-4854-b153-3b686c2c5367",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2500097670",
   "source": "isvz",
   "title": "DĚKANSKÁ ZAHRADA",
@@ -45539,6 +51160,68 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/36815157"
+ },
+ {
+  "id": "rvz:RVZ2600002977",
+  "source": "isvz",
+  "title": "SPS 0518 - Oprava závad z BOZP, obj. č. 72, 119, 175, 176",
+  "authority": "Ministerstvo obrany",
+  "authority_ico": "60162694",
+  "winner": "Milan Novák",
+  "winner_ico": "01745689",
+  "awarded": "2026-02-16",
+  "price_contracted": 393900.23,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 36,
+  "loc_unknown": false,
+  "cpv": [
+   "45200000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00001038",
+  "bidders": [
+   {
+    "nazev": "ŠTĚPÁNEK, spol. s r.o.",
+    "ico": "",
+    "nid": "7aa8b6df-3ab9-421e-b23b-34b4b492978e",
+    "cena": null,
+    "poradi": 4,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Milan Novák",
+    "ico": "",
+    "nid": "ff0e7559-c2c2-4779-83ae-08228ad1c08d",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bricky s.r.o.",
+    "ico": "",
+    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79",
+    "cena": null,
+    "poradi": 2,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "V.P.N., spol. s r. o.",
+    "ico": "",
+    "nid": "851e7cbc-216f-445b-8657-c4c61a3d49eb",
+    "cena": null,
+    "poradi": 3,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36832397"
  },
  {
   "id": "rvz:RVZ2500122887",
@@ -47030,6 +52713,63 @@
   ]
  },
  {
+  "id": "rvz:RVZ2500099818",
+  "source": "isvz",
+  "title": "Servis a opravy služebních vozidel 2025 - 2028",
+  "authority": "Správa železnic, státní organizace",
+  "authority_ico": "70994234",
+  "winner": "AUTO ŠEVČÍK c.z., spol. s r.o.; ČECHÁK holding s.r.o.; BestCarServis s.r.o.; AUTO PAPOUŠEK s.r.o.",
+  "winner_ico": "48207322; 25851136; 04967968; 48028321",
+  "awarded": "2026-01-30",
+  "price_contracted": 15983249.3,
+  "estimated": false,
+  "value": 38490000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": null,
+  "loc_unknown": true,
+  "cpv": [
+   "50100000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://zakazky.spravazeleznic.cz",
+  "bidders": [
+   {
+    "nazev": "AUTO ŠEVČÍK c.z., spol. s r.o.",
+    "ico": "48207322",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ČECHÁK holding s.r.o.",
+    "ico": "25851136",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "BestCarServis s.r.o.",
+    "ico": "04967968",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AUTO PAPOUŠEK s.r.o.",
+    "ico": "48028321",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2500221531",
   "source": "isvz",
   "title": "Pumptrack u sportovní haly, ul. Jiráskova, Heřmanův Městec",
@@ -47125,7 +52865,7 @@
   "awarded": "2026-01-29",
   "price_contracted": 228107870.12,
   "estimated": false,
-  "value": 220693708.31,
+  "value": 235607947.76,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 33,
@@ -47250,6 +52990,39 @@
   ]
  },
  {
+  "id": "rvz:RVZ2500127870",
+  "source": "isvz",
+  "title": "Přístavba a stavební úpravy hasičské zbrojnice v obci Dříteč",
+  "authority": "Obec Dříteč",
+  "authority_ico": "00273546",
+  "winner": "MARHOLD a.s.",
+  "winner_ico": "15050050",
+  "awarded": "2026-01-27",
+  "price_contracted": 16679579.92,
+  "estimated": false,
+  "value": 15814414.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 11,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "",
+  "bidders": [
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600032983",
   "source": "isvz",
   "title": "SPS 0529 - výkon technického dozoru stavebníka při opravě APRON W, TWY W a TWY D na Letišti Pardubice",
@@ -47260,6 +53033,7 @@
   "awarded": "2026-01-26",
   "price_contracted": 1080000.0,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 19,
@@ -47274,22 +53048,6 @@
    {
     "nazev": "NOSTA-HERTZ spol. s r.o.",
     "ico": "15270041",
-    "cena": 1196500.0,
-    "poradi": 2,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "BUNG CZ s.r.o.",
-    "ico": "27454576",
-    "cena": 1080000.0,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "NOSTA-HERTZ spol. s r.o.",
-    "ico": "",
     "nid": "6e74475a-d514-4292-8249-fcd5df698542",
     "cena": 1196500.0,
     "poradi": 2,
@@ -47298,7 +53056,7 @@
    },
    {
     "nazev": "BUNG CZ s.r.o.",
-    "ico": "",
+    "ico": "27454576",
     "nid": "e640a6a9-96bc-4a5a-9568-616cb20fe7bd",
     "cena": 1080000.0,
     "poradi": 1,
@@ -48273,85 +54031,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/36535877"
  },
  {
-  "id": "rvz:RVZ2500215010",
-  "source": "isvz",
-  "title": "Stavební úpravy, přístavba a nástavba stávajícího objektu prodejny, Světí",
-  "authority": "OBEC SVĚTÍ",
-  "authority_ico": "00653462",
-  "winner": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-  "winner_ico": "46504621",
-  "awarded": "2026-01-21",
-  "price_contracted": 20757959.5,
-  "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 6,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00035669",
-  "bidders": [
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STATING s.r.o.",
-    "ico": "25963864",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-    "ico": "46504621",
-    "cena": null,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "",
-    "nid": "1e8f0b1b-8ba1-4b46-8029-9e7aa142673f",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STATING s.r.o.",
-    "ico": "",
-    "nid": "0f0ecc55-d77e-4a1a-b2f1-8930be8d3bef",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-    "ico": "",
-    "nid": "bdef91e5-aea2-4aca-ba21-efe04829e70a",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ],
-  "value": 22000000.0,
-  "slouceno": [
-   "rvz:RVZ2600037613"
-  ]
- },
- {
   "id": "rvz:RVZ2500134106",
   "source": "isvz",
   "title": "SZ Náchod – Oprava střešního pláště úřednického traktu s výměnou krytiny",
@@ -48433,6 +54112,61 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/35087173",
   "slouceno": [
    "rvz:RVZ2600037569"
+  ]
+ },
+ {
+  "id": "rvz:RVZ2500215010",
+  "source": "isvz",
+  "title": "Stavební úpravy, přístavba a nástavba stávajícího objektu prodejny, Světí",
+  "authority": "OBEC SVĚTÍ",
+  "authority_ico": "00653462",
+  "winner": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
+  "winner_ico": "46504621",
+  "awarded": "2026-01-21",
+  "price_contracted": 20757959.5,
+  "estimated": false,
+  "value": 22000000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 6,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00035669",
+  "bidders": [
+   {
+    "nazev": "ASJ s.r.o.",
+    "ico": "25281861",
+    "nid": "1e8f0b1b-8ba1-4b46-8029-9e7aa142673f",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
+    "ico": "46504621",
+    "nid": "bdef91e5-aea2-4aca-ba21-efe04829e70a",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STATING s.r.o.",
+    "ico": "25963864",
+    "nid": "0f0ecc55-d77e-4a1a-b2f1-8930be8d3bef",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "slouceno": [
+   "rvz:RVZ2600037613"
   ]
  },
  {
@@ -49034,6 +54768,7 @@
   "awarded": "2026-01-16",
   "price_contracted": 1718580.0,
   "estimated": false,
+  "value": 2000000.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 19,
@@ -49048,30 +54783,7 @@
    {
     "nazev": "GARTENSTA PLUS s.r.o.",
     "ico": "26689472",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "FLORA SERVIS GROUP s.r.o.",
-    "ico": "25595377",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SAPEKOR s.r.o.",
-    "ico": "01874241",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Hřiště pod Květinou s.r.o.",
-    "ico": "28088085",
+    "nid": "df3f7699-dcf1-472c-bc3f-614c351b8880",
     "cena": null,
     "poradi": 1,
     "vybran": false,
@@ -49080,6 +54792,7 @@
    {
     "nazev": "Hřiště v CAJKU s.r.o.",
     "ico": "07628145",
+    "nid": "96246826-46ae-4811-86dd-2030c52a71da",
     "cena": null,
     "poradi": 1,
     "vybran": false,
@@ -49088,31 +54801,6 @@
    {
     "nazev": "DŘEVOARTIKL, spol. s r.o.",
     "ico": "26306921",
-    "cena": null,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "hřiště.cz, s.r.o.",
-    "ico": "28354303",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "FLORA SERVIS GROUP s.r.o.",
-    "ico": "",
-    "nid": "094435b8-f00f-405e-b833-1fd0873dc43c",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DŘEVOARTIKL, spol. s r.o.",
-    "ico": "",
     "nid": "2e5395dd-041f-45aa-9be6-cdcdc74ae7cb",
     "cena": null,
     "poradi": 1,
@@ -49120,26 +54808,8 @@
     "vyloucen": false
    },
    {
-    "nazev": "hřiště.cz, s.r.o.",
-    "ico": "",
-    "nid": "8b49031d-4ef7-4601-9e06-f28180046acf",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "GARTENSTA PLUS s.r.o.",
-    "ico": "",
-    "nid": "df3f7699-dcf1-472c-bc3f-614c351b8880",
-    "cena": null,
-    "poradi": 1,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
     "nazev": "SAPEKOR s.r.o.",
-    "ico": "",
+    "ico": "01874241",
     "nid": "4e30cc8f-7b0f-498c-b302-1e54d193a2f8",
     "cena": null,
     "poradi": 1,
@@ -49148,15 +54818,32 @@
    },
    {
     "nazev": "Hřiště pod Květinou s.r.o.",
-    "ico": "",
+    "ico": "28088085",
     "nid": "74e40407-3d82-4aa0-9b68-c6caa2ac4624",
+    "cena": null,
+    "poradi": 1,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FLORA SERVIS GROUP s.r.o.",
+    "ico": "25595377",
+    "nid": "094435b8-f00f-405e-b833-1fd0873dc43c",
+    "cena": null,
+    "poradi": 1,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "hřiště.cz, s.r.o.",
+    "ico": "28354303",
+    "nid": "8b49031d-4ef7-4601-9e06-f28180046acf",
     "cena": null,
     "poradi": 1,
     "vybran": false,
     "vyloucen": false
    }
   ],
-  "value": 2000000.0,
   "registr_url": "https://smlouvy.gov.cz/smlouva/36417017"
  },
  {
@@ -49489,8 +55176,9 @@
   "awarded": "2026-01-14",
   "price_contracted": 1240000.0,
   "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
+  "value": null,
+  "price_paid": 1240000.0,
+  "growth_pct": 0.0,
   "dist_km": 33,
   "loc_unknown": false,
   "cpv": [
@@ -49503,11 +55191,11 @@
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00000879",
   "bidders": [
    {
-    "nazev": "VIG interior s.r.o.",
-    "ico": "08217912",
+    "nazev": "Spiral spol. s.r.o.",
+    "ico": "64825663",
     "cena": null,
     "poradi": null,
-    "vybran": false,
+    "vybran": true,
     "vyloucen": false
    },
    {
@@ -49519,11 +55207,11 @@
     "vyloucen": false
    },
    {
-    "nazev": "S P I R A L spol. s r.o.",
-    "ico": "64825663",
+    "nazev": "VIG interior s.r.o.",
+    "ico": "08217912",
     "cena": null,
     "poradi": null,
-    "vybran": true,
+    "vybran": false,
     "vyloucen": false
    }
   ]
@@ -50549,6 +56237,7 @@
   "awarded": "2026-01-05",
   "price_contracted": 20486869.37,
   "estimated": false,
+  "value": 25520066.05,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 31,
@@ -50585,11 +56274,10 @@
     "vyloucen": false
    }
   ],
-  "value": 25520066.05,
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
    "rvz:RVZ2500168237"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
  },
  {
   "id": "rvz:RVZ2600001925",
@@ -51703,6 +57391,7 @@
   "awarded": "2025-12-19",
   "price_contracted": 11213416.53,
   "estimated": false,
+  "value": 14250000.0,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 26,
@@ -51727,8 +57416,7 @@
     "vybran": true,
     "vyloucen": false
    }
-  ],
-  "value": 14250000.0
+  ]
  },
  {
   "id": "profil:kr-kralovehradecky:VZ-12175",
@@ -52387,8 +58075,8 @@
   "price_contracted": 5830835.0,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 5976085.0,
+  "growth_pct": 2.5,
   "dist_km": 46,
   "loc_unknown": false,
   "cpv": [
