@@ -1954,6 +1954,13 @@
     "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669"
    },
    {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false,
+    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
+   },
+   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -1973,13 +1980,6 @@
     "cena": 650676.0,
     "vyloucen": false,
     "nid": "02673ba6-8463-4db2-998b-d41e925b05b7"
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false,
-    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
    },
    {
     "nazev": "Holding Construction s.r.o.",
@@ -25838,7 +25838,7 @@
  },
  {
   "id": "rvz:RVZ2600101414",
-  "source": "isvz",
+  "source": "profil:skutec",
   "title": "Vybudování veřejného osvětlení včetně přípravy pro optickou síť u koupaliště ve Skutči",
   "authority": "Město Skuteč",
   "authority_ico": "00270903",
@@ -25847,6 +25847,7 @@
   "awarded": "2026-06-10",
   "price_contracted": 986362.92,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 43,
@@ -25870,7 +25871,7 @@
  },
  {
   "id": "rvz:RVZ2600101329",
-  "source": "isvz",
+  "source": "profil:skutec",
   "title": "Rekonstrukce elektroinstalace v MŠ Osady Ležáků Skuteč",
   "authority": "Město Skuteč",
   "authority_ico": "00270903",
@@ -25879,6 +25880,7 @@
   "awarded": "2026-06-10",
   "price_contracted": 921487.6,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 43,
@@ -53037,38 +53039,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/36008325"
  },
  {
-  "id": "rvz:RVZ2500226310",
-  "source": "isvz",
-  "title": "Oprava ulice Smetanova ve Skutči",
-  "authority": "Město Skuteč",
-  "authority_ico": "00270903",
-  "winner": "JUANA TRADE s.r.o.",
-  "winner_ico": "29131367",
-  "awarded": "2025-12-11",
-  "price_contracted": 1823279.0,
-  "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 43,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00042054",
-  "bidders": [
-   {
-    "nazev": "JUANA TRADE s.r.o.",
-    "ico": "29131367",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2500121344",
   "source": "isvz",
   "title": "Opravy a údržba zaměřovacích přístrojů",
@@ -53130,6 +53100,39 @@
     "ico": "05191211",
     "cena": null,
     "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2500226310",
+  "source": "profil:skutec",
+  "title": "Oprava ulice Smetanova ve Skutči",
+  "authority": "Město Skuteč",
+  "authority_ico": "00270903",
+  "winner": "JUANA TRADE s.r.o.",
+  "winner_ico": "29131367",
+  "awarded": "2025-12-11",
+  "price_contracted": 1823279.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00042054",
+  "bidders": [
+   {
+    "nazev": "JUANA TRADE s.r.o.",
+    "ico": "29131367",
+    "cena": null,
+    "poradi": null,
     "vybran": true,
     "vyloucen": false
    }
@@ -53621,7 +53624,7 @@
   "awarded": "2025-12-09",
   "price_contracted": 1277031.0,
   "estimated": false,
-  "value": 440000.0,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 43,
@@ -53639,16 +53642,8 @@
     "cena": null,
     "poradi": null,
     "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PP-GROUP stavební s.r.o.",
-    "ico": "",
-    "nid": "4587cbc2-4a0c-4271-b4d7-823ac7ea0862",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "4587cbc2-4a0c-4271-b4d7-823ac7ea0862"
    }
   ]
  },

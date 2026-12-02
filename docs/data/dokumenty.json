@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-01T10:42:35+00:00",
-  "zd": 662,
+  "updated": "2026-12-02T05:22:16+00:00",
+  "zd": 664,
   "zpravy": 1510,
-  "novych": 4,
+  "novych": 1,
   "errors": []
  },
  "zd": {
@@ -2055,6 +2055,12 @@
   },
   "rvz:RVZ2600286298": {
    "nenalezeno": true
+  },
+  "profil:pvu:26912643:P26V00007021": {
+   "nenalezeno": true
+  },
+  "profil:kr-kralovehradecky:VZ-13177": {
+   "doc_url": "https://zakazky.cenakhk.cz/document_download_148509.html"
   }
  },
  "zpravy": {
