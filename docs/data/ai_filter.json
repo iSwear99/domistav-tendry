@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-02T12:34:36+00:00",
+  "updated": "2026-12-03T10:12:35+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 36,
+  "posouzeno_nyni": 0,
   "celkem": 658,
   "counts": {
    "ano": 295,
@@ -2092,10 +2092,6 @@
    "verdikt": "nejisto",
    "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
   },
-  "profil:sken-70891095:VZ-19257": {
-   "verdikt": "nejisto",
-   "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
-  },
   "profil:pvu:00271071:P26V00006541": {
    "verdikt": "ano",
    "duvod": "Zpevněné plochy a parkoviště – obor firmy"
@@ -2332,10 +2328,6 @@
    "verdikt": "ne",
    "duvod": "Mostní stavba, mimo obor pozemního stavitelství"
   },
-  "rvz:RVZ2600113957": {
-   "verdikt": "ano",
-   "duvod": "Novostavba pozemní stavby – útulek a služebna"
-  },
   "rvz:RVZ2600300939": {
    "verdikt": "nejisto",
    "duvod": "Odvodnění zpevněných ploch, může jít o inženýrské sítě"
@@ -2435,10 +2427,6 @@
   "profil:pvu:26912643:P26V00007021": {
    "verdikt": "ne",
    "duvod": "Výzkum a analýzy recyklace, nikoli stavební práce"
-  },
-  "profil:kr-kralovehradecky:VZ-13177": {
-   "verdikt": "ano",
-   "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
   },
   "rvz:RVZ2600086089": {
    "verdikt": "ano",
@@ -2588,21 +2576,33 @@
    "verdikt": "nejisto",
    "duvod": "Výstavba hal, CPV a cena značí projekt"
   },
-  "rvz:RVZ2600302346": {
-   "verdikt": "nejisto",
-   "duvod": "ZTV – inženýrské sítě a komunikace"
-  },
   "rvz:RVZ2600297088": {
    "verdikt": "nejisto",
    "duvod": "Elektroinstalace dobíjecích stanic, stavební část nejasná"
   },
-  "profil:sken-00270211:P26V00000036": {
-   "verdikt": "ano",
-   "duvod": "Demolice objektu"
-  },
   "profil:sken-70889546:P26V00000922": {
    "verdikt": "nejisto",
    "duvod": "Pravděpodobně lesní cesta, předmět nejasný"
+  },
+  "profil:sken-70891095:VZ-19257": {
+   "verdikt": "nejisto",
+   "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
+  },
+  "rvz:RVZ2600113957": {
+   "verdikt": "ano",
+   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
+  "profil:kr-kralovehradecky:VZ-13177": {
+   "verdikt": "ano",
+   "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
+  },
+  "rvz:RVZ2600302346": {
+   "verdikt": "nejisto",
+   "duvod": "ZTV – inženýrské sítě a komunikace"
+  },
+  "profil:sken-00270211:P26V00000036": {
+   "verdikt": "ano",
+   "duvod": "Demolice objektu"
   },
   "profil:sken-00268097:P26V00000011": {
    "verdikt": "ne",

@@ -7201,6 +7201,82 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600085284",
+  "source": "isvz",
+  "title": "Základní škola T.G.M. v Pardubicích",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "PKS stavby a.s.; Chládek a Tintěra, Pardubice a.s.",
+  "winner_ico": "46980059; 25253361",
+  "awarded": "2026-10-06",
+  "price_contracted": 716055380.43,
+  "estimated": false,
+  "value": 732431000.0,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45214210",
+   "45200000",
+   "45311000",
+   "45331000",
+   "45332000",
+   "45351000",
+   "45233100",
+   "09331200",
+   "45261000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.nen.nipez.cz/profil/pardubice",
+  "bidders": [
+   {
+    "nazev": "PKS stavby a.s. + Chládek a Tintěra, Pardubice a.s.",
+    "ico": "46980059",
+    "icos": [
+     "46980059",
+     "25253361"
+    ],
+    "cena": 716055380.43,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "BAK stavební společnost, a.s.",
+    "ico": "28402758",
+    "cena": 737078513.03,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "V souladu s § 48 odst. 2 písm. a) zákona v návaznosti na § 48 odst. 3 písm. a) zákona zadavatel rozhodl o vyloučení dodavatele BAK stavební společnost, a.s., se sídlem Žitenická 871/1, Prosek, 190 00 Praha 9, IČO: 28402758, z účasti v zadávacím řízení, neboť v rozporu se zadávacími podmínkami předmě"
+   },
+   {
+    "nazev": "GEOSAN GROUP a.s.",
+    "ico": "28169522",
+    "cena": 740955748.89,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Auböck s.r.o.",
+    "ico": "26089785",
+    "cena": 747003752.86,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Metrostav CZ s.r.o.",
+    "ico": "25021915",
+    "cena": 727847777.0,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39816929",
+  "slouceno": [
+   "rvz:RVZ2600085337"
+  ]
+ },
+ {
   "id": "rvz:RVZ2600173777",
   "source": "isvz",
   "title": "SPS 0529 - Oprava místností na b.č.50 – Letiště Pardubice",
@@ -7371,82 +7447,6 @@
     "vybran": true,
     "vyloucen": false
    }
-  ]
- },
- {
-  "id": "rvz:RVZ2600085284",
-  "source": "isvz",
-  "title": "Základní škola T.G.M. v Pardubicích",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "PKS stavby a.s.; Chládek a Tintěra, Pardubice a.s.",
-  "winner_ico": "46980059; 25253361",
-  "awarded": "2026-10-06",
-  "price_contracted": 716055380.43,
-  "estimated": false,
-  "value": 732431000.0,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000",
-   "45214210",
-   "45200000",
-   "45311000",
-   "45331000",
-   "45332000",
-   "45351000",
-   "45233100",
-   "09331200",
-   "45261000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.nen.nipez.cz/profil/pardubice",
-  "bidders": [
-   {
-    "nazev": "PKS stavby a.s. + Chládek a Tintěra, Pardubice a.s.",
-    "ico": "46980059",
-    "icos": [
-     "46980059",
-     "25253361"
-    ],
-    "cena": 716055380.43,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "BAK stavební společnost, a.s.",
-    "ico": "28402758",
-    "cena": 737078513.03,
-    "vyloucen": false,
-    "odstoupil": true,
-    "duvod": "V souladu s § 48 odst. 2 písm. a) zákona v návaznosti na § 48 odst. 3 písm. a) zákona zadavatel rozhodl o vyloučení dodavatele BAK stavební společnost, a.s., se sídlem Žitenická 871/1, Prosek, 190 00 Praha 9, IČO: 28402758, z účasti v zadávacím řízení, neboť v rozporu se zadávacími podmínkami předmě"
-   },
-   {
-    "nazev": "GEOSAN GROUP a.s.",
-    "ico": "28169522",
-    "cena": 740955748.89,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Auböck s.r.o.",
-    "ico": "26089785",
-    "cena": 747003752.86,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Metrostav CZ s.r.o.",
-    "ico": "25021915",
-    "cena": 727847777.0,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/39816929",
-  "slouceno": [
-   "rvz:RVZ2600085337"
   ]
  },
  {
@@ -15514,40 +15514,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39256530"
- },
- {
-  "id": "rvz:RVZ2600104930",
-  "source": "isvz",
-  "title": "Stavební opravy terasy - Aquacentrum",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "winner": "3K stavby s.r.o.",
-  "winner_ico": "",
-  "awarded": "2026-08-21",
-  "price_contracted": 2567955.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 49,
-  "loc_unknown": false,
-  "cpv": [
-   "45453000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://tenderarena.cz/dodavatel/zakazka/897740",
-  "bidders": [
-   {
-    "nazev": "3K stavby s.r.o.",
-    "ico": "03222683",
-    "nid": "578b653c-b085-4702-9fb4-de71baf4b181",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2600052154",
@@ -25324,6 +25290,72 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600108307",
+  "source": "isvz",
+  "title": "Snížení energetické náročnosti č.p. 262 ulice Dr. Tyrše",
+  "authority": "Město Lázně Bohdaneč",
+  "authority_ico": "00273350",
+  "winner": "STAFI FINALIZACE STAVEB s.r.o.",
+  "winner_ico": "25968203",
+  "awarded": "2026-07-02",
+  "price_contracted": 19859351.0,
+  "estimated": false,
+  "value": 20086161.74,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 15,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
+  "bidders": [
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "25968203",
+    "cena": 19859351.02,
+    "poradi": 3,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavby-Eda s.r.o.",
+    "ico": "08600813",
+    "cena": 20198033.62,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": 19996161.74,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
+    "ico": "28762576",
+    "cena": 20010010.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELITSTAV s.r.o.",
+    "ico": "06552226",
+    "cena": 18716000.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 18640829.29,
+    "vyloucen": false
+   }
+  ],
+  "slouceno": [
+   "rvz:RVZ2600069752"
+  ]
+ },
+ {
   "id": "rvz:RVZ2600071373",
   "source": "isvz",
   "title": "Zástavbová zóna na lukách – 2 . etapa SO 101,301 a 351 z 1. etapy",
@@ -25477,72 +25509,6 @@
   "value": 19026664.0,
   "slouceno": [
    "profil:kr-pardubicky:VZ-6042"
-  ]
- },
- {
-  "id": "rvz:RVZ2600108307",
-  "source": "isvz",
-  "title": "Snížení energetické náročnosti č.p. 262 ulice Dr. Tyrše",
-  "authority": "Město Lázně Bohdaneč",
-  "authority_ico": "00273350",
-  "winner": "STAFI FINALIZACE STAVEB s.r.o.",
-  "winner_ico": "25968203",
-  "awarded": "2026-07-02",
-  "price_contracted": 19859351.0,
-  "estimated": false,
-  "value": 20086161.74,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 15,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
-  "bidders": [
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": 19859351.02,
-    "poradi": 3,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "08600813",
-    "cena": 20198033.62,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 19996161.74,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
-    "ico": "28762576",
-    "cena": 20010010.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": 18716000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 18640829.29,
-    "vyloucen": false
-   }
-  ],
-  "slouceno": [
-   "rvz:RVZ2600069752"
   ]
  },
  {

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-02T12:33:58+00:00",
+  "updated": "2026-12-03T10:12:22+00:00",
   "zd": 691,
-  "zpravy": 1627,
-  "novych": 7,
+  "zpravy": 1629,
+  "novych": 1,
   "errors": []
  },
  "zd": {
@@ -1786,9 +1786,6 @@
   "profil:sken-00216208:VZ-12724": {
    "nenalezeno": true
   },
-  "profil:sken-70891095:VZ-19257": {
-   "nenalezeno": true
-  },
   "profil:pvu:00271071:P26V00006541": {
    "nenalezeno": true
   },
@@ -1969,10 +1966,6 @@
   "rvz:RVZ2500227805": {
    "nenalezeno": true
   },
-  "rvz:RVZ2600113957": {
-   "doc_url": "https://nen.nipez.cz/file?id=4570427901&amp;amp;typ=.zip&amp;amp;velikost=153309B",
-   "chyba": "v ZIPu není čitelné PDF/DOCX"
-  },
   "rvz:RVZ2600300939": {
    "nenalezeno": true
   },
@@ -2140,6 +2133,14 @@
   },
   "rvz:RVZ2600300907": {
    "nenalezeno": true
+  },
+  "rvz:RVZ2600297088": {
+   "nenalezeno": true
+  },
+  "profil:sken-70889546:P26V00000922": {
+   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13331.html?open=doc_zad",
+   "hodnota": 7573342.0,
+   "misto": "kralovehradecky kraj"
   }
  },
  "zpravy": {
@@ -7053,6 +7054,12 @@
    "nenalezeno": true
   },
   "rvz:RVZ2500127870": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600277839": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600075332": {
    "nenalezeno": true
   }
  }

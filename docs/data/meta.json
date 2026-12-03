@@ -1,19 +1,17 @@
 {
  "last_isvz": "2026-12-02",
- "updated": "2026-12-02T12:31:31+00:00",
+ "updated": "2026-12-03T10:12:16+00:00",
  "counts": {
-  "total": 8908,
-  "vz": 5632,
-  "vzmr": 3276,
-  "active": 118,
-  "changed": 169,
-  "competition": 1627,
-  "previous": 8778
+  "total": 9323,
+  "vz": 6035,
+  "vzmr": 3288,
+  "active": 109,
+  "changed": 173,
+  "competition": 1629,
+  "previous": 9338
  },
  "errors": [
-  "pvu: /externi-zakazka/velke-albrechtice-275-vazaci-prostredky: Stažení selhalo: https://www.vhodne-uverejneni.cz/externi-zakazka/velke-albrechtice-275-vazaci-prostredky: HTTP Error 401: Unauthorized",
-  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno 11001] getaddrinfo failed>",
-  "proklik ezak.susupk.cz: <urlopen error [Errno 11001] getaddrinfo failed>"
+  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
  ]
 }
