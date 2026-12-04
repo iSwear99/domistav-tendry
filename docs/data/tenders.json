@@ -97,6 +97,42 @@
   "loc_unknown": true
  },
  {
+  "id": "rvz:RVZ2600298598",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Výstavba objektu učeben školy - Truhlářská ul., Hradec Králové - bourací a stavební práce",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45000000",
+   "45214200",
+   "45110000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 127742000.0,
+  "published": "2026-11-10",
+  "deadline": "2027-01-12T09:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13272.html",
+  "place": "Ul. Truhlářská 462, Hradec Králové, pozemky st. p.č. 1727, p.č. 352/1, 352/9, 352/12, 361/1 v katastrálním území Pouchov",
+  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
+  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "dist_km": 4,
+  "loc_unknown": false,
+  "url_dead": 2,
+  "link_dead": true
+ },
+ {
   "id": "rvz:RVZ2600302448",
   "source": "isvz",
   "nen_id": "",
@@ -125,46 +161,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 1
- },
- {
-  "id": "rvz:RVZ2600298598",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Výstavba objektu učeben školy - Truhlářská ul., Hradec Králové - bourací a stavební práce",
-  "authority": "Královéhradecký kraj",
-  "authority_ico": "70889546",
-  "cpv": [
-   "45000000",
-   "45214200",
-   "45110000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 127742000.0,
-  "published": "2026-11-10",
-  "deadline": "2027-01-11T09:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13272.html",
-  "place": "Ul. Truhlářská 462, Hradec Králové, pozemky st. p.č. 1727, p.č. 352/1, 352/9, 352/12, 361/1 v katastrálním území Pouchov",
-  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
-  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "dist_km": 4,
-  "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600302147",
@@ -639,11 +641,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 15,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600294014",
@@ -771,11 +774,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600299350",
@@ -891,11 +895,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 37,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600289287",
@@ -982,6 +987,38 @@
   "no_value": true,
   "expired": false,
   "dist_km": 4,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600120866",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "BD Hajnice – výstavba a rekonstrukce administrativní a správní budovy",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45215213"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 89000000.0,
+  "published": "2026-09-01",
+  "deadline": "2026-12-16T10:00:00",
+  "url": "https://zakazky.cenakhk.cz/",
+  "place": "Barevné domky Hajnice, příspěvková organizace, Hajnice 46, 544 66 Hajnice.",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cenakhk.cz/",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "dist_km": 33,
   "loc_unknown": false
  },
  {
@@ -1187,11 +1224,12 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 46,
   "loc_unknown": false,
   "profile_url": "https://zakazky.kutnahora.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600299039",
@@ -1284,11 +1322,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 38,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/contract_display_13294.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600297502",
@@ -2054,11 +2093,12 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://mfcr.ezak.cz/profile_display_58.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600295139",
@@ -2088,38 +2128,6 @@
   "expired": false,
   "dist_km": null,
   "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2600120866",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "BD Hajnice – výstavba a rekonstrukce administrativní a správní budovy",
-  "authority": "Královéhradecký kraj",
-  "authority_ico": "70889546",
-  "cpv": [
-   "45215213"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 89000000.0,
-  "published": "2026-09-01",
-  "deadline": "2026-12-07T10:00:00",
-  "url": "https://zakazky.cenakhk.cz/",
-  "place": "Barevné domky Hajnice, příspěvková organizace, Hajnice 46, 544 66 Hajnice.",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cenakhk.cz/",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "dist_km": 33,
-  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600297491",
@@ -2344,7 +2352,7 @@
   "value": null,
   "published": "2026-11-11",
   "deadline": "2026-12-03T10:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13299.html",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "place": "",
   "state": "zahájen",
   "site_visit": "",
@@ -2353,10 +2361,9 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 36,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html"
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600287593",
@@ -2386,7 +2393,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -17378,12 +17385,6 @@
     "vyloucen": false
    },
    {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false
-   },
-   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -17399,6 +17400,12 @@
     "nazev": "RWX, s.r.o.",
     "ico": "14235111",
     "cena": 650676.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
     "vyloucen": false
    },
    {
