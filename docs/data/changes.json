@@ -5961,6 +5961,13 @@
    "label": "hodnota",
    "old": "38 690 169 Kč",
    "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "38 690 169 Kč",
+   "new": "21 700 000 Kč"
   }
  ],
  "rvz:RVZ2500080854": [
@@ -6348,6 +6355,34 @@
    "label": "název",
    "old": "MEPHARED 2 - druhá etapa Kampusu Univerzity Karlovy v Hradci Králové - zhotovitel stavby",
    "new": "Požárně bezpečnostní řešení objektů ozn. B, D v areálu nemocnice v Novém Bydžově – stavební úpravy"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "19 800 000 Kč"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "title",
+   "label": "název",
+   "old": "MEPHARED 2 - druhá etapa Kampusu Univerzity Karlovy v Hradci Králové - zhotovitel stavby",
+   "new": "Požárně bezpečnostní řešení objektů ozn. B, D v areálu nemocnice v Novém Bydžově – stavební úpravy"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "title",
+   "label": "název",
+   "old": "MEPHARED 2 - druhá etapa Kampusu Univerzity Karlovy v Hradci Králové - zhotovitel stavby",
+   "new": "Požárně bezpečnostní řešení objektů ozn. B, D v areálu nemocnice v Novém Bydžově – stavební úpravy"
   }
  ],
  "rvz:RVZ2600073244": [
@@ -6360,6 +6395,13 @@
   },
   {
    "date": "2026-12-04",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "13 886 848 Kč"
+  },
+  {
+   "date": "2026-12-05",
    "field": "value",
    "label": "hodnota",
    "old": "—",
@@ -6380,6 +6422,13 @@
    "label": "hodnota",
    "old": "2 600 000 Kč",
    "new": "3 021 500 Kč"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "2 600 000 Kč",
+   "new": "3 021 500 Kč"
   }
  ],
  "rvz:RVZ2500101983": [
@@ -6396,6 +6445,13 @@
    "label": "hodnota",
    "old": "7 302 174 Kč",
    "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "7 302 174 Kč",
+   "new": "21 700 000 Kč"
   }
  ],
  "rvz:RVZ2600110447": [
@@ -6408,6 +6464,13 @@
   },
   {
    "date": "2026-12-04",
+   "field": "value",
+   "label": "hodnota",
+   "old": "5 976 000 Kč",
+   "new": "2 600 000 Kč"
+  },
+  {
+   "date": "2026-12-05",
    "field": "value",
    "label": "hodnota",
    "old": "5 976 000 Kč",
