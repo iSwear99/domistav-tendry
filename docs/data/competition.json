@@ -283,10 +283,10 @@
     "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40499626",
   "slouceno": [
    "profil:kr-kralovehradecky:VZ-12963"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40499626"
  },
  {
   "id": "rvz:RVZ2600112031",
@@ -1765,10 +1765,10 @@
     "nid": "5cea7119-3680-43d5-b848-8ba1a582b29c"
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40433157",
   "slouceno": [
    "rvz:RVZ2600289564"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40433157"
  },
  {
   "id": "rvz:RVZ2600297471",
@@ -15516,6 +15516,40 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39256530"
  },
  {
+  "id": "rvz:RVZ2600104930",
+  "source": "isvz",
+  "title": "Stavební opravy terasy - Aquacentrum",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "winner": "3K stavby s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-08-21",
+  "price_contracted": 2567955.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 49,
+  "loc_unknown": false,
+  "cpv": [
+   "45453000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/897740",
+  "bidders": [
+   {
+    "nazev": "3K stavby s.r.o.",
+    "ico": "03222683",
+    "nid": "578b653c-b085-4702-9fb4-de71baf4b181",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600052154",
   "source": "isvz",
   "title": "Sil. I tř. Pardubického kraje, opravy AHV, okr. CR",
@@ -15617,38 +15651,6 @@
     "poradi": null,
     "vybran": true,
     "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "rvz:RVZ2600104930",
-  "source": "profil:sken-00024007",
-  "title": "Stavební opravy terasy - Aquacentrum",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "winner": "3K stavby s.r.o.",
-  "winner_ico": "03222683",
-  "awarded": "2026-08-21",
-  "price_contracted": 2567955.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "45453000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
-  "bidders": [
-   {
-    "nazev": "3K stavby s.r.o.",
-    "ico": "03222683",
-    "cena": null,
-    "vyloucen": false,
-    "vybran": true
    }
   ]
  },

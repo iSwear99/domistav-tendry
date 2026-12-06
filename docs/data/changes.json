@@ -1358,6 +1358,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600085140": [
@@ -1673,13 +1680,6 @@
  ],
  "rvz:RVZ2600088267": [
   {
-   "date": "2026-08-15",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "—",
-   "new": "2026-05-22 12:00"
-  },
-  {
    "date": "2026-08-16",
    "field": "deadline",
    "label": "lhůta",
@@ -1811,6 +1811,13 @@
    "label": "lhůta",
    "old": "2026-05-22 12:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-05-22 12:00"
   }
  ],
  "rvz:RVZ2600096709": [
@@ -1939,16 +1946,16 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600099168": [
-  {
-   "date": "2026-08-16",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "2026-06-09 10:00",
-   "new": "—"
-  },
   {
    "date": "2026-09-16",
    "field": "deadline",
@@ -2081,6 +2088,13 @@
    "label": "lhůta",
    "old": "2026-06-09 10:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-06-09 10:00"
   }
  ],
  "rvz:RVZ2600100099": [
@@ -2209,6 +2223,13 @@
    "label": "lhůta",
    "old": "2026-06-09 12:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-06-09 12:00"
   }
  ],
  "rvz:RVZ2600070002": [
@@ -2437,20 +2458,6 @@
  ],
  "rvz:RVZ2600098105": [
   {
-   "date": "2026-11-17",
-   "field": "value",
-   "label": "hodnota",
-   "old": "—",
-   "new": "32 306 255 Kč"
-  },
-  {
-   "date": "2026-11-17",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "0",
-   "new": "6"
-  },
-  {
    "date": "2026-11-18",
    "field": "value",
    "label": "hodnota",
@@ -2575,6 +2582,20 @@
    "label": "vysvětlení ZD",
    "old": "6",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "32 306 255 Kč"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "6"
   }
  ],
  "rvz:RVZ2500124063": [
@@ -3412,6 +3433,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2500071898": [
@@ -3876,6 +3904,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600103690": [
@@ -4417,6 +4452,13 @@
    "label": "vysvětlení ZD",
    "old": "2",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "2"
   }
  ],
  "profil:kr-pardubicky:VZ-6407": [
@@ -4619,6 +4661,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600119175": [
@@ -4737,6 +4786,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600115445": [
@@ -4862,6 +4918,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600117000": [
@@ -5030,6 +5093,13 @@
    "label": "hodnota",
    "old": "31 654 000 Kč",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "31 654 000 Kč"
   }
  ],
  "rvz:RVZ2600288257": [
@@ -5190,6 +5260,13 @@
    "label": "vysvětlení ZD",
    "old": "3",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "3"
   }
  ],
  "rvz:RVZ2600106801": [
@@ -5276,6 +5353,13 @@
    "label": "vysvětlení ZD",
    "old": "4",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "4"
   }
  ],
  "rvz:RVZ2600099790": [
@@ -5413,6 +5497,13 @@
    "label": "lhůta",
    "old": "2026-06-09 12:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-06-09 12:00"
   }
  ],
  "rvz:RVZ2600051148": [
@@ -5515,6 +5606,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2500011395": [
@@ -5601,6 +5699,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2600120866": [
@@ -5695,6 +5800,13 @@
    "label": "vysvětlení ZD",
    "old": "4",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "4"
   }
  ],
  "rvz:RVZ2600066926": [
@@ -5718,6 +5830,13 @@
    "label": "vysvětlení ZD",
    "old": "1",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "1"
   }
  ],
  "rvz:RVZ2400191417": [
@@ -5741,6 +5860,13 @@
    "label": "lhůta",
    "old": "2024-05-28 10:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2024-05-28 10:00"
   }
  ],
  "profil:kr-pardubicky:VZ-6516": [
@@ -6193,6 +6319,13 @@
    "label": "vysvětlení ZD",
    "old": "2",
    "new": "0"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "0",
+   "new": "2"
   }
  ],
  "rvz:RVZ2600116366": [
@@ -6218,6 +6351,13 @@
    "label": "lhůta",
    "old": "2026-01-28 09:00",
    "new": "—"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-01-28 09:00"
   }
  ],
  "rvz:RVZ2500092173": [
@@ -6383,6 +6523,20 @@
    "label": "název",
    "old": "MEPHARED 2 - druhá etapa Kampusu Univerzity Karlovy v Hradci Králové - zhotovitel stavby",
    "new": "Požárně bezpečnostní řešení objektů ozn. B, D v areálu nemocnice v Novém Bydžově – stavební úpravy"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "title",
+   "label": "název",
+   "old": "MEPHARED 2 - druhá etapa Kampusu Univerzity Karlovy v Hradci Králové - zhotovitel stavby",
+   "new": "Požárně bezpečnostní řešení objektů ozn. B, D v areálu nemocnice v Novém Bydžově – stavební úpravy"
   }
  ],
  "rvz:RVZ2600073244": [
@@ -6429,6 +6583,13 @@
    "label": "hodnota",
    "old": "2 600 000 Kč",
    "new": "3 021 500 Kč"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "value",
+   "label": "hodnota",
+   "old": "2 600 000 Kč",
+   "new": "3 021 500 Kč"
   }
  ],
  "rvz:RVZ2500101983": [
@@ -6448,6 +6609,13 @@
   },
   {
    "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "7 302 174 Kč",
+   "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-06",
    "field": "value",
    "label": "hodnota",
    "old": "7 302 174 Kč",

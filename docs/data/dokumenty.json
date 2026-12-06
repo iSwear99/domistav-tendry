@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-05T17:43:50+00:00",
-  "zd": 691,
+  "updated": "2026-12-06T12:11:53+00:00",
+  "zd": 692,
   "zpravy": 1629,
   "novych": 0,
   "errors": []
@@ -2141,6 +2141,9 @@
    "doc_url": "https://zakazky.cenakhk.cz/contract_display_13331.html?open=doc_zad",
    "hodnota": 7573342.0,
    "misto": "kralovehradecky kraj"
+  },
+  "rvz:RVZ2500063327": {
+   "nenalezeno": true
   }
  },
  "zpravy": {
