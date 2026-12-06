@@ -6590,6 +6590,13 @@
    "label": "hodnota",
    "old": "2 600 000 Kč",
    "new": "3 021 500 Kč"
+  },
+  {
+   "date": "2026-12-06",
+   "field": "value",
+   "label": "hodnota",
+   "old": "2 600 000 Kč",
+   "new": "3 021 500 Kč"
   }
  ],
  "rvz:RVZ2500101983": [
@@ -6609,6 +6616,13 @@
   },
   {
    "date": "2026-12-05",
+   "field": "value",
+   "label": "hodnota",
+   "old": "7 302 174 Kč",
+   "new": "21 700 000 Kč"
+  },
+  {
+   "date": "2026-12-06",
    "field": "value",
    "label": "hodnota",
    "old": "7 302 174 Kč",
@@ -6643,6 +6657,123 @@
    "label": "hodnota",
    "old": "5 976 000 Kč",
    "new": "2 600 000 Kč"
+  }
+ ],
+ "profil:sken-00268097:P26V00000010": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-12-09 10:00"
+  }
+ ],
+ "profil:pvu:00415227:P26V00006889": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-12-03"
+  }
+ ],
+ "profil:sken-00278955:P26V00000011": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-12-04 09:00"
+  }
+ ],
+ "profil:pvu:00415227:P26V00006777": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-11-23"
+  }
+ ],
+ "profil:sken-64809447:P26V00000090": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-11-11 09:00"
+  }
+ ],
+ "profil:sken-00278955:P26V00000010": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-11-13 09:00"
+  }
+ ],
+ "profil:pvu:00415227:P26V00005940": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-10-01"
+  }
+ ],
+ "profil:sken-64809447:P26V00000082": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-10-09 10:00"
+  }
+ ],
+ "profil:sken-00239640:P26V00000025": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-09-21 10:00"
+  }
+ ],
+ "profil:sken-00239640:P26V00000022": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-08-07 10:00"
+  }
+ ],
+ "profil:sken-64809447:P26V00000072": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-08-05 09:00"
+  }
+ ],
+ "profil:sken-64809447:P26V00000068": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-07-23 09:00"
+  }
+ ],
+ "profil:pvu:00415227:P26V00003886": [
+  {
+   "date": "2026-12-06",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "—",
+   "new": "2026-06-29"
   }
  ]
 }
