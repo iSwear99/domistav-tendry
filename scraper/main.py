@@ -554,6 +554,23 @@ _MERGE_FILL = ("deadline", "value", "url", "published", "place", "state",
                "site_visit", "cpv", "nuts", "authority_seat", "bidders")
 
 
+def _unikatni_id(tenders: list[dict]) -> list[dict]:
+    """Každé id nejvýš jednou (první výskyt vyhrává). Pojistka proti
+    zdvojeným řádkům — dedup_cross_source shodná id neslučuje (dva
+    expirované záznamy bez lhůty jsou pro něj „různá řízení")."""
+    seen: set = set()
+    out: list[dict] = []
+    for t in tenders:
+        if t.get("id") in seen:
+            continue
+        seen.add(t.get("id"))
+        out.append(t)
+    if len(out) != len(tenders):
+        print(f"jednoznačnost id: odstraněno {len(tenders) - len(out)} "
+              "zdvojených řádků")
+    return out
+
+
 def dedup_cross_source(tenders: list[dict],
                        today: str) -> tuple[list[dict], set[str]]:
     """Stejná zakázka přichází z více zdrojů (ISVZ ↔ profil) i pod dvěma
@@ -901,7 +918,9 @@ def run(dry_run: bool = False) -> int:
     # příznaky (expired/auto_expired). Dřívější větev, která je vracela
     # do čerstvé pipeline, omylem oživovala expirovaná torza přepočtem
     # _mark_expired (zjištěno 31. 7. 2026 na cloudovém běhu bez ISVZ).
-    prev_snapshot = _load_json(config.OUT_TENDERS, [])
+    # jednoznačnost id: textový rebase souběžných běhů (2. 12. 2026,
+    # cloud × sken) zdvojil řádky snapshotu a retence je pak nesla dál
+    prev_snapshot = _unikatni_id(_load_json(config.OUT_TENDERS, []))
     for name in ("isvz", "profily"):
         if source_counts.get(name) == 0 \
                 and not (name == "isvz" and skip_isvz):
@@ -1002,7 +1021,7 @@ def run(dry_run: bool = False) -> int:
     # bez lhůty ("" je v reverse poslední) klesají na konec, shodné lhůty
     # rozhoduje novější datum uveřejnění
     result = sorted(
-        combined,
+        _unikatni_id(combined),
         key=lambda t: (t.get("deadline") or "", t.get("published") or ""),
         reverse=True,
     )

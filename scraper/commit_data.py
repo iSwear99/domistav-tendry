@@ -13,12 +13,11 @@ nic neuložil. Skript proto:
    zaseknutý rebase/merge i s pracovním adresářem; vlastní commit pak
    na startu volá jen nedestruktivní `--quit` — `--abort` by vrátil
    pracovní adresář a tiše zahodil právě spočítaná data (ověřeno testem),
-2. zkusí rebase na origin/main (-X theirs = při konfliktu vyhrává
-   čerstvý běh),
-3. když rebase selže z jakéhokoli důvodu, NIKDY ho nenechá viset:
-   abort a záložní cesta — soubory, které TENTO běh změnil, se položí
-   na aktuální origin/main (ostatní soubory zůstávají z main, takže
-   souběžný commit jiného workflow se nepřemaže),
+2. soubory, které TENTO běh změnil, položí CELÉ na aktuální origin/main
+   (ostatní soubory zůstávají z main, takže souběžný commit jiného
+   workflow se nepřemaže). Dřív se zkoušel `rebase -X theirs`, jenže
+   textové sloučení JSON polí zdvojovalo řádky (incident 2. 12. 2026),
+3. kumulativní archivy (_SJEDNOTIT) doplní klíče souběžného běhu,
 4. push opakuje až 4× (souběžné běhy cloud/PC/smlouvy).
 """
 from __future__ import annotations
@@ -73,10 +72,44 @@ _SJEDNOTIT = {"docs/data/ai_filter.json": "verdikty",
               "docs/data/ucasti.json": "ucasti"}
 
 
-def _sjednot(changed: list[str], msg: str) -> None:
+def _nove_radky(changed: list[str], mine: str) -> bool:
+    """tenders.json: zakázky, které souběžný běh PŘIDAL (nejsou ve
+    společném základu) a tento běh je nemá, se připojí — jinak by
+    pomíjivý PVU záznam mohl zmizet dřív, než ho další běh stáhne znovu.
+    Id přítomná v základu se nepřidávají (mohl je tento běh záměrně
+    sloučit nebo vyřadit geo filtrem)."""
     import json
     from pathlib import Path
-    zmena = False
+    path = "docs/data/tenders.json"
+    if path not in changed or not Path(path).exists():
+        return False
+    base = git("merge-base", mine, "origin/main", check=False).stdout.strip()
+    try:
+        jejich = json.loads(git("show", f"origin/main:{path}").stdout)
+        zaklad = ({t.get("id") for t in json.loads(
+            git("show", f"{base}:{path}").stdout)} if base else None)
+        data = json.loads(Path(path).read_text("utf-8"))
+    except (ValueError, RuntimeError, AttributeError):
+        return False
+    if zaklad is None or not isinstance(data, list):
+        return False
+    moje = {t.get("id") for t in data}
+    nove = [t for t in jejich
+            if t.get("id") not in moje and t.get("id") not in zaklad]
+    if not nove:
+        return False
+    data.extend({t["id"]: t for t in nove}.values())
+    Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=1),
+                          "utf-8")
+    git("add", "--", path)
+    print(f"{path}: připojeno {len(nove)} nových zakázek souběžného běhu")
+    return True
+
+
+def _sjednot(changed: list[str], msg: str, mine: str = "") -> None:
+    import json
+    from pathlib import Path
+    zmena = _nove_radky(changed, mine) if mine else False
     for path, sekce in _SJEDNOTIT.items():
         if path not in changed or not Path(path).exists():
             continue
@@ -132,13 +165,13 @@ def main(msg: str, paths: list[str]) -> int:
 
     for pokus in range(1, 5):
         git("fetch", "-q", "origin", "main")
-        if git("rebase", "-X", "theirs", "origin/main",
-               check=False).returncode != 0:
-            _uklid()
-            print(f"pokus {pokus}: rebase selhal — záložní cesta "
-                  f"({len(changed)} souborů nad origin/main)")
-            _poloz_na_main(mine, changed, msg)
-        _sjednot(changed, msg)
+        # ŽÁDNÝ rebase: textové 3cestné sloučení JSON polí spojí
+        # nekonfliktní bloky obou souběžných běhů ⇒ zdvojené řádky
+        # (2. 12. 2026: cloud × sken, +554 duplicit v tenders.json).
+        # Soubory běhu se vždy položí celé na aktuální origin/main;
+        # kumulativní archivy pak doplní _sjednot.
+        _poloz_na_main(mine, changed, msg)
+        _sjednot(changed, msg, mine)
         if git("push", "origin", "HEAD:main", check=False).returncode == 0:
             print(f"Pushnuto (pokus {pokus}): {msg}")
             return 0

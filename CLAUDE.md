@@ -232,10 +232,15 @@ Poté v nastavení repa:
   incident 19. 10.–17. 11. 2026: konflikt „smazán × změněn" nechal
   v self-hosted pracovním adresáři viset rebase a 4 týdny se žádný PC
   běh neuložil). Krok `--uklid` hned po checkoutu ruší zaseknutý stav;
-  commit zkouší rebase -X theirs a při selhání položí soubory běhu
-  nad origin/main (nepřemaže souběžné commity jiných souborů). Při
-  úklidu NIKDY `rebase --abort` po výpočtu dat — vrací pracovní adresář
-  a tiše zahodí spočítaná data (proto v commitu jen `--quit`).
+  commit položí soubory běhu CELÉ nad origin/main (nepřemaže souběžné
+  commity jiných souborů). Při úklidu NIKDY `rebase --abort` po výpočtu
+  dat — vrací pracovní adresář a tiše zahodí spočítaná data (proto
+  v commitu jen `--quit`). **Od 6. 12. 2026 BEZ rebase -X theirs:**
+  textové sloučení JSON polí souběžných běhů (2. 12. cloud × sken)
+  zdvojilo ~550 řádků tenders.json. Do tenders.json se připojí jen
+  zakázky, které souběžný běh nově přidal (nejsou ve společném základu);
+  archivy ai_filter/ucasti doplní chybějící klíče. Pojistka
+  `main._unikatni_id`: každé id v tenders.json nejvýš jednou.
 - **Hlídači zdraví** (`_zdravi` v main.py) přidávají na začátek
   meta.errors (lišta webu) varování s akcí: neplatný AI klíč/došlý
   kredit, PC běh s ISVZ starší 10 dní (`meta.last_isvz`), sken profilů
