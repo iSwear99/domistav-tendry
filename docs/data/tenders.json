@@ -1892,6 +1892,34 @@
   "loc_unknown": true
  },
  {
+  "id": "profil:sken-00268097:P26V00000010",
+  "source": "profil:sken-00268097",
+  "title": "Oprava 2 rybníků ve Hřištích parc. č. 17 a 935 v k.ú. Hřiště, Přibyslav",
+  "authority": "Město Přibyslav",
+  "authority_ico": "00268097",
+  "cpv": [
+   "45240000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-19",
+  "deadline": "2026-12-09T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000010",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
+  "dist_km": 34,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06"
+ },
+ {
   "id": "profil:pvu:64811069:P26V00006878",
   "source": "profil:pvu:64811069",
   "title": "Dlouhá 98 – Klicperovo divadlo – oprava terasy",
@@ -2327,6 +2355,34 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:sken-00278955:P26V00000011",
+  "source": "profil:sken-00278955",
+  "title": "Cyklostezka Choceň – Hemže",
+  "authority": "Město Choceň",
+  "authority_ico": "00278955",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-13",
+  "deadline": "2026-12-04T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000011",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
+ },
+ {
   "id": "profil:kr-kralovehradecky:VZ-13299",
   "source": "profil:kr-kralovehradecky",
   "title": "ZD/23/403 – Bleskosvody v areálu nemocnice Rychnov nad Kněžnou",
@@ -2383,6 +2439,35 @@
   "expired": true,
   "dist_km": 4,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:00415227:P26V00006889",
+  "source": "profil:pvu:00415227",
+  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "42416130"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-18",
+  "deadline": "2026-12-03",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600120756",
@@ -3120,6 +3205,35 @@
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/brano-a-s"
  },
  {
+  "id": "profil:pvu:00415227:P26V00006777",
+  "source": "profil:pvu:00415227",
+  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-09",
+  "deadline": "2026-11-23",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-06"
+ },
+ {
   "id": "profil:kr-pardubicky:VZ-6516",
   "source": "profil:kr-pardubicky",
   "title": "Dodávka a montáž klimatizačních jednotek v objektu A Krajského úřadu Pardubického kraje",
@@ -3645,6 +3759,42 @@
   "loc_unknown": true
  },
  {
+  "id": "profil:sken-00278955:P26V00000010",
+  "source": "profil:sken-00278955",
+  "title": "Promítací zařízení pro kino Máj v Chocni“,„Modernizace kina Máj v Chocni",
+  "authority": "Město Choceň",
+  "authority_ico": "00278955",
+  "cpv": [
+   "32321200"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-23",
+  "deadline": "2026-11-13T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000010",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "AV MEDIA SYSTEMS, a.s.",
+    "ico": "48108375",
+    "cena": 4000000.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
+ },
+ {
   "id": "rvz:RVZ2600065566",
   "source": "isvz",
   "nen_id": "",
@@ -3996,6 +4146,60 @@
   "profile_url": "https://www.tenderarena.cz/profily/hradeckralove",
   "dist_km": 4,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-64809447:P26V00000090",
+  "source": "profil:sken-64809447",
+  "title": "Opravy stožárů veřejného osvětlení v roce 2027",
+  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
+  "authority_ico": "64809447",
+  "cpv": [
+   "45316100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-26",
+  "deadline": "2026-11-11T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000090",
+  "place": "",
+  "state": "ukončeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "SESTERA s.r.o.",
+    "ico": "17799384",
+    "cena": 61088.2,
+    "vyloucen": false
+   },
+   {
+    "nazev": "METRODIS s.r.o.",
+    "ico": "25269844",
+    "cena": 20457.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ElektroMont HB s.r.o.",
+    "ico": "27536441",
+    "cena": 151610.52,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DW STAVBY BRNO s.r.o.",
+    "ico": "09619801",
+    "cena": 75608.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
+  "dist_km": null,
+  "loc_unknown": true,
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600286223",
@@ -7203,6 +7407,34 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:sken-64809447:P26V00000082",
+  "source": "profil:sken-64809447",
+  "title": "Dodávka kontejnerové kropicí nástavby",
+  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
+  "authority_ico": "64809447",
+  "cpv": [
+   "34144450"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-16",
+  "deadline": "2026-10-09T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000082",
+  "place": "",
+  "state": "zrušeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
+  "dist_km": null,
+  "loc_unknown": true,
+  "lhuta_kontrola": "2026-12-06"
+ },
+ {
   "id": "rvz:RVZ2600109017",
   "source": "isvz",
   "nen_id": "N006/26/V00020798",
@@ -9275,6 +9507,35 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:00415227:P26V00005940",
+  "source": "profil:pvu:00415227",
+  "title": "Rekonstrukce výtahů bytového domu na ulici Přímá 1,3,5, Havířov-Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-16",
+  "deadline": "2026-10-01",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-prima-1-3-5-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-06"
+ },
+ {
   "id": "profil:pvu:00272132:P26V00006180",
   "source": "profil:pvu:00272132",
   "title": "Stará Paka - opravy, stavební práce",
@@ -11277,6 +11538,54 @@
   "expired": true,
   "dist_km": null,
   "loc_unknown": true
+ },
+ {
+  "id": "profil:sken-00239640:P26V00000025",
+  "source": "profil:sken-00239640",
+  "title": "Revitalizace zázemí Městské knihovny u Lázeňského parku Poděbrady",
+  "authority": "Město Poděbrady",
+  "authority_ico": "00239640",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-08-10",
+  "deadline": "2026-09-21T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272/zakazka/P26V00000025",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "MEGA a.s.",
+    "ico": "44567146",
+    "cena": 13269249.92,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Gardenline s.r.o.",
+    "ico": "27263827",
+    "cena": 13881902.12,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAVMIKA s.r.o.",
+    "ico": "27641759",
+    "cena": 9436272.56,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272"
  },
  {
   "id": "rvz:RVZ2600165627",
@@ -19553,6 +19862,48 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:sken-00239640:P26V00000022",
+  "source": "profil:sken-00239640",
+  "title": "Polopodzemní kontejnery Poděbrady – V. etapa",
+  "authority": "Město Poděbrady",
+  "authority_ico": "00239640",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-07-23",
+  "deadline": "2026-08-07T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272/zakazka/P26V00000022",
+  "place": "",
+  "state": "ukončeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "KG-SERVIS, spol. s r.o.",
+    "ico": "25682512",
+    "cena": 1056926.98,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AVE Kolín s.r.o.",
+    "ico": "25148117",
+    "cena": 1725610.5,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272"
+ },
+ {
   "id": "rvz:RVZ2600111895",
   "source": "profil:sken-68407700",
   "title": "FEL – Stavební úprava místností v objektu A3 – FOTOSTUDIO",
@@ -20175,6 +20526,42 @@
   "expired": true,
   "dist_km": 45,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-64809447:P26V00000072",
+  "source": "profil:sken-64809447",
+  "title": "Poskytování pozáručních oprav nákladních motorových vozidel Multicar",
+  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
+  "authority_ico": "64809447",
+  "cpv": [
+   "50112100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-07-21",
+  "deadline": "2026-08-05T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000072",
+  "place": "",
+  "state": "ukončeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "Auto SAS s.r.o.",
+    "ico": "49679139",
+    "cena": 0.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
+  "dist_km": null,
+  "loc_unknown": true,
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600111152",
@@ -22214,6 +22601,48 @@
   "expired": true,
   "dist_km": 49,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-64809447:P26V00000068",
+  "source": "profil:sken-64809447",
+  "title": "Oprava rampy u prodejny Billa na tř. Edvarda Beneše v Hradci Králové",
+  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
+  "authority_ico": "64809447",
+  "cpv": [
+   "45220000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-07-03",
+  "deadline": "2026-07-23T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000068",
+  "place": "",
+  "state": "zrušeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
+  "bidders": [
+   {
+    "nazev": "SMOLA HK a.s.",
+    "ico": "09137912",
+    "cena": 954118.23,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SAMMIS s.r.o.",
+    "ico": "05472806",
+    "cena": 1749214.5,
+    "vyloucen": false
+   }
+  ],
+  "dist_km": 4,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600108039",
@@ -26238,6 +26667,35 @@
   "expired": true,
   "dist_km": 39,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:00415227:P26V00003886",
+  "source": "profil:pvu:00415227",
+  "title": "Nátěr balkónových zábradlí bytového domu na ulici Točitá 2-8, Havířov-Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-06-11",
+  "deadline": "2026-06-29",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/nater-balkonovych-zabradli-bytoveho-domu-na-ulici-tocita-2-8-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "profil:sken-00216208:VZ-12269",
@@ -69404,7 +69862,7 @@
   "deadline": "2025-05-14T09:00:00",
   "url": "https://nen.nipez.cz/profil/mestojicin",
   "place": "Budova „A“, Městský úřad Jičín, 17. Listopadu 16, parcela st. 2834 v k. ú.  a obec Jičín, kraj Královéhradecký",
-  "authority_seat": "Žižkovo náměstí 18, Jičín 50601",
+  "authority_seat": "",
   "authority_profile": "",
   "state": "Dokončen/Zadán (výsledek ve VVZ)",
   "site_visit": "",
@@ -215433,34 +215891,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00268097:P26V00000010",
-  "source": "profil:sken-00268097",
-  "title": "Oprava 2 rybníků ve Hřištích parc. č. 17 a 935 v k.ú. Hřiště, Přibyslav",
-  "authority": "Město Přibyslav",
-  "authority_ico": "00268097",
-  "cpv": [
-   "45240000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-19",
-  "deadline": "2026-12-09T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000010",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
-  "dist_km": 34,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06"
- },
- {
   "id": "rvz:RVZ2600300026",
   "source": "isvz",
   "nen_id": "N006/26/V00037634",
@@ -215543,35 +215973,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:00415227:P26V00006889",
-  "source": "profil:pvu:00415227",
-  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "42416130"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-18",
-  "deadline": "2026-12-03",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "profil:pvu:24272523:P26V00006885",
@@ -215686,34 +216087,6 @@
   "expired": true,
   "dist_km": 38,
   "loc_unknown": false
- },
- {
-  "id": "profil:sken-00278955:P26V00000011",
-  "source": "profil:sken-00278955",
-  "title": "Cyklostezka Choceň – Hemže",
-  "authority": "Město Choceň",
-  "authority_ico": "00278955",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-13",
-  "deadline": "2026-12-04T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000011",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 38,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
-  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
  },
  {
   "id": "rvz:RVZ2600299080",
@@ -216052,35 +216425,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:00415227:P26V00006777",
-  "source": "profil:pvu:00415227",
-  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-09",
-  "deadline": "2026-11-23",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600301090",
@@ -216813,60 +217157,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-64809447:P26V00000090",
-  "source": "profil:sken-64809447",
-  "title": "Opravy stožárů veřejného osvětlení v roce 2027",
-  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
-  "authority_ico": "64809447",
-  "cpv": [
-   "45316100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-10-26",
-  "deadline": "2026-11-11T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000090",
-  "place": "",
-  "state": "ukončeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "SESTERA s.r.o.",
-    "ico": "17799384",
-    "cena": 61088.2,
-    "vyloucen": false
-   },
-   {
-    "nazev": "METRODIS s.r.o.",
-    "ico": "25269844",
-    "cena": 20457.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ElektroMont HB s.r.o.",
-    "ico": "27536441",
-    "cena": 151610.52,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DW STAVBY BRNO s.r.o.",
-    "ico": "09619801",
-    "cena": 75608.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
-  "dist_km": null,
-  "loc_unknown": true,
-  "lhuta_kontrola": "2026-12-06"
- },
- {
   "id": "rvz:RVZ2600294407",
   "source": "isvz",
   "nen_id": "",
@@ -216907,42 +217197,6 @@
   "expired": true,
   "dist_km": 4,
   "loc_unknown": false
- },
- {
-  "id": "profil:sken-00278955:P26V00000010",
-  "source": "profil:sken-00278955",
-  "title": "Promítací zařízení pro kino Máj v Chocni“,„Modernizace kina Máj v Chocni",
-  "authority": "Město Choceň",
-  "authority_ico": "00278955",
-  "cpv": [
-   "32321200"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-10-23",
-  "deadline": "2026-11-13T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000010",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "AV MEDIA SYSTEMS, a.s.",
-    "ico": "48108375",
-    "cena": 4000000.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 38,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
-  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
  },
  {
   "id": "rvz:RVZ2600294257",
@@ -218358,8 +218612,8 @@
   "nuts": [],
   "value": null,
   "published": "2026-09-30",
-  "deadline": "",
-  "url": "https://www.e-zakazky.cz/Profil-Zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952",
+  "deadline": "2026-10-20T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952/zakazka/P26V00000005",
   "place": "",
   "state": "zahájen",
   "site_visit": "",
@@ -218368,9 +218622,11 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 45,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952"
  },
  {
   "id": "rvz:RVZ2600287441",
@@ -219497,63 +219753,6 @@
   "expired": true,
   "dist_km": 33,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:00415227:P26V00005940",
-  "source": "profil:pvu:00415227",
-  "title": "Rekonstrukce výtahů bytového domu na ulici Přímá 1,3,5, Havířov-Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-16",
-  "deadline": "2026-10-01",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-prima-1-3-5-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
- },
- {
-  "id": "profil:sken-64809447:P26V00000082",
-  "source": "profil:sken-64809447",
-  "title": "Dodávka kontejnerové kropicí nástavby",
-  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
-  "authority_ico": "64809447",
-  "cpv": [
-   "34144450"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-16",
-  "deadline": "2026-10-09T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000082",
-  "place": "",
-  "state": "zrušeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
-  "dist_km": null,
-  "loc_unknown": true,
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600262286",
@@ -221339,54 +221538,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00239640:P26V00000025",
-  "source": "profil:sken-00239640",
-  "title": "Revitalizace zázemí Městské knihovny u Lázeňského parku Poděbrady",
-  "authority": "Město Poděbrady",
-  "authority_ico": "00239640",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-08-10",
-  "deadline": "2026-09-21T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272/zakazka/P26V00000025",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "MEGA a.s.",
-    "ico": "44567146",
-    "cena": 13269249.92,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Gardenline s.r.o.",
-    "ico": "27263827",
-    "cena": 13881902.12,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAVMIKA s.r.o.",
-    "ico": "27641759",
-    "cena": 9436272.56,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 48,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
-  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272"
- },
- {
   "id": "rvz:Z2026-046187",
   "source": "profil:sken-00278955",
   "title": "ZTV Vostelčice Choceň - etapa F - soubor A, B a C“, obec Choceň",
@@ -221905,48 +222056,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00239640:P26V00000022",
-  "source": "profil:sken-00239640",
-  "title": "Polopodzemní kontejnery Poděbrady – V. etapa",
-  "authority": "Město Poděbrady",
-  "authority_ico": "00239640",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-07-23",
-  "deadline": "2026-08-07T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272/zakazka/P26V00000022",
-  "place": "",
-  "state": "ukončeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "KG-SERVIS, spol. s r.o.",
-    "ico": "25682512",
-    "cena": 1056926.98,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AVE Kolín s.r.o.",
-    "ico": "25148117",
-    "cena": 1725610.5,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 48,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
-  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/8894abe4-440b-46f4-a05e-e4ff1a99c272"
- },
- {
   "id": "rvz:RVZ2600111519",
   "source": "isvz",
   "nen_id": "",
@@ -222073,42 +222182,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:sken-64809447:P26V00000072",
-  "source": "profil:sken-64809447",
-  "title": "Poskytování pozáručních oprav nákladních motorových vozidel Multicar",
-  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
-  "authority_ico": "64809447",
-  "cpv": [
-   "50112100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-07-21",
-  "deadline": "2026-08-05T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000072",
-  "place": "",
-  "state": "ukončeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "Auto SAS s.r.o.",
-    "ico": "49679139",
-    "cena": 0.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
-  "dist_km": null,
-  "loc_unknown": true,
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600111154",
@@ -222582,48 +222655,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:sken-64809447:P26V00000068",
-  "source": "profil:sken-64809447",
-  "title": "Oprava rampy u prodejny Billa na tř. Edvarda Beneše v Hradci Králové",
-  "authority": "TECHNICKÉ SLUŽBY HRADEC KRÁLOVÉ",
-  "authority_ico": "64809447",
-  "cpv": [
-   "45220000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-07-03",
-  "deadline": "2026-07-23T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/81224c9c-c945-4bf7-9064-05a5b36ab6ee/zakazka/P26V00000068",
-  "place": "",
-  "state": "zrušeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "http://sluzby.e-zakazky.cz/ProfilZadavatele/DetailZadavatele.aspx?IDZ=81224c9c-c945-4bf7-9064-05a5b36ab6ee",
-  "bidders": [
-   {
-    "nazev": "SMOLA HK a.s.",
-    "ico": "09137912",
-    "cena": 954118.23,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SAMMIS s.r.o.",
-    "ico": "05472806",
-    "cena": 1749214.5,
-    "vyloucen": false
-   }
-  ],
-  "dist_km": 4,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600113282",
@@ -223202,35 +223233,6 @@
   "expired": true,
   "dist_km": 33,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:00415227:P26V00003886",
-  "source": "profil:pvu:00415227",
-  "title": "Nátěr balkónových zábradlí bytového domu na ulici Točitá 2-8, Havířov-Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-06-11",
-  "deadline": "2026-06-29",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/nater-balkonovych-zabradli-bytoveho-domu-na-ulici-tocita-2-8-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "rvz:RVZ2600100770",
