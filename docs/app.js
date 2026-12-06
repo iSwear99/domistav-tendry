@@ -435,7 +435,18 @@ function rowHTML(t) {
   if (t.expired || (dn != null && dn < 0)) {
     due = `<span class="due gone">–<small>po lhůtě</small></span>`;
   } else if (dn == null) {
-    due = `<span class="due">?<small>lhůta neuvedena</small></span>`;
+    // bez lhůty aspoň datum vyhlášení — je hned vidět, zda není staré
+    // (pokyn 6. 12. 2026); nad 60 dní se štítek tlumí jako podezřelý
+    const pd = t.published ? Math.max(0, Math.floor(
+      (new Date() - new Date(t.published.slice(0, 10) + "T00:00:00")) / 86400000)) : null;
+    const old = pd != null && pd > 60;
+    const pub = t.published
+      ? `<small class="pub${old ? " old" : ""}">vyhl. ${fmtDate(t.published)}${old ? ` · ${pd} d` : ""}</small>`
+      : `<small class="pub old">vyhlášení neznámé</small>`;
+    const tip = t.published
+      ? `Lhůta pro podání nabídek není ve zdroji uvedena. Vyhlášeno ${fmtDate(t.published)} (před ${pd} dny)${old ? " — pravděpodobně už po lhůtě, ověřte u zadavatele" : ""}.`
+      : "Lhůta ani datum vyhlášení nejsou ve zdroji uvedeny — ověřte u zadavatele.";
+    due = `<span class="due${old ? " stale" : ""}" title="${esc(tip)}">?<small>lhůta neuvedena</small>${pub}</span>`;
   } else {
     const cls = dn <= 7 ? "due soon" : "due";
     due = `<span class="${cls}">${dn} d<small>do ${t.deadline.slice(0, 10)

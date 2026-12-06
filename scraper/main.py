@@ -26,6 +26,7 @@ import fetch_pvu         # noqa: E402
 import fetch_nen         # noqa: E402
 import fetch_profily     # noqa: E402
 import fetch_profily_sken  # noqa: E402
+import detail_lhuty      # noqa: E402
 import geo               # noqa: E402
 import ucasti            # noqa: E402
 
@@ -1039,6 +1040,12 @@ def run(dry_run: bool = False) -> int:
         # umí číst i záznamy, které měly jen profilový odkaz
         _resolve_detail_links(result, errors)
         _nen_enrich_details(result, errors)
+        # lhůty/datum uveřejnění/stav z HTML detailů profilů (E-ZAK, PVU)
+        # tam, kde XML profilu lhůtu nenese (pokyn 6. 12. 2026)
+        try:
+            detail_lhuty.doplnit(result, errors, _mark_expired)
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"lhůty z detailů profilů: {exc}")
         # doplněné místo plnění umí dodatečně určit polohu dosud
         # neurčených záznamů — mimo okruh se zahazují (nikdy sem nepatřily)
         result = geo.relocate_unknown(result)

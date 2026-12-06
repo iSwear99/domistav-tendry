@@ -356,6 +356,24 @@ SMLOUVY_MAX_PDF/běh; skeny nelze posoudit). Soubory se NIKDY
 neukládají — jen název a veřejný odkaz registru. Zadavatelé rozpočet
 často nezveřejňují (obchodní tajemství) — chybějící příloha není chyba.
 
+**„Lhůta neuvedena" — minimalizace (pokyn 6. 12. 2026):**
+- `scraper/detail_lhuty.py` (volá main.py po NEN obohacení): aktivním
+  záznamům bez lhůty čte VEŘEJNÝ HTML detail profilu — E-ZAK nové
+  generace (`…/profil-zadavatele/<uuid>/zakazka/<kód>`, kód z id
+  záznamu), PVU detail, klasický E-ZAK contract_display. Doplní jen
+  chybějící lhůtu/datum uveřejnění; stav jen z výslovného údaje
+  („ukončena/zrušena"); `lhuta_kontrola` = max 1× za 2 dny, strop 60.
+  NEN/VVZ/Tender arena/profilyzadavatelu se nečtou (SPA, Cloudflare).
+- fetch_isvz: datum uveřejnění bez data zahájení = nejstarší formulář
+  VVZ „Zahájení" (jinak nejstarší formulář); záznam bez stavu a budoucí
+  lhůty s formulářem „Výsledek"/„Změna závazku ze smlouvy" ⇒ stav
+  „Dokončen/Zadán (výsledek ve VVZ)" (torza oznámení o výsledku se dřív
+  tvářila jako aktivní).
+- UI: bez lhůty se pod „lhůta neuvedena" ukazuje „vyhl. DD.MM.RRRR",
+  nad 60 dní tlumeně s počtem dní (pravděpodobně po lhůtě).
+- Pozn.: NEN detaily od 12/2026 opět nevkládají data (404 + SPA) —
+  NEN záznamy bez lhůty do obnovy zůstávají.
+
 **Známé omezení lhůt:** záznamy ze zdroje VVZ nemají v ISVZ open datech
 lhůty, stav ani odkaz (ověřeno na dokumentaci 2.9.0 i datech — pole jsou
 null, historie_lhut prázdná). Lhůty se dotahují z profilů zadavatelů

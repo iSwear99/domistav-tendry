@@ -289,6 +289,10 @@ body {
   background: var(--hazard); border-radius: 0 0 4px 4px;
 }
 .due.gone { color: var(--muted); background: var(--bg); }
+/* bez lhůty: datum vyhlášení; staré (>60 d) tlumeně jako podezřelé */
+.due small.pub { text-transform: none; letter-spacing: 0; color: var(--ink); }
+.due small.pub.old { color: var(--muted); font-style: italic; }
+.due.stale { color: var(--muted); border-style: dashed; }
 
 .acts { display: flex; align-items: center; gap: 2px; }
 .star {

@@ -356,6 +356,9 @@ def _deadline_from_history(rec: dict) -> str:
     return ""
 
 
+_VYSLEDEK_FORMS = ("Výsledek", "Změna závazku ze smlouvy")
+
+
 def normalize(rec: dict) -> dict | None:
     """Převede záznam ISVZ na interní model; None = nevalidní záznam."""
     vz = rec.get("verejna_zakazka") or {}
@@ -394,6 +397,26 @@ def normalize(rec: dict) -> dict | None:
     if not url:
         url = profile
     deadline = _deadline(zps) or _deadline_from_history(rec)
+    # Formuláře Věstníku (pokyn 6. 12. 2026, „lhůta neuvedena"): VVZ
+    # záznamy často nemají datum zahájení ani stav. Datum uveřejnění pak
+    # = nejstarší formulář „Zahájení", jinak nejstarší formulář vůbec.
+    # Záznam, k němuž vyšlo oznámení o VÝSLEDKU nebo o změně smlouvy, je
+    # řízení po podání nabídek — bez stavu a bez budoucí lhůty se značí
+    # jako zadané (ověřeno na exportech 10–11/2026: 1 782 z 1 788 záznamů
+    # bez stavu i lhůty, např. Půdní vestavba / Stará Boleslav).
+    forms = [f for zp in vz.get("zadavaci_postupy") or []
+             for f in zp.get("uverejnovaci_formulare") or []]
+    if not published:
+        datumy = sorted(
+            (str(f.get("datum_a_cas_uverejneni_ve_VVZ") or "")[:10],
+             f.get("typ_formulare") != "Zahájení")
+            for f in forms if f.get("datum_a_cas_uverejneni_ve_VVZ"))
+        zahajeni = [d for d, jine in datumy if not jine]
+        published = (zahajeni or [d for d, _ in datumy] or [""])[0]
+    if not state and (not deadline
+                      or deadline[:10] < dt.date.today().isoformat()) \
+            and any(f.get("typ_formulare") in _VYSLEDEK_FORMS for f in forms):
+        state = "Dokončen/Zadán (výsledek ve VVZ)"
     return {
         # NIPEZ id sdílí i XML NEN profilů (id_nipez) ⇒ prefix rvz: dává
         # stejné stabilní ID záznamu z obou zdrojů a dedup je přesný.
