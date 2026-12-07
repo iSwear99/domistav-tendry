@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-06T17:11:43+00:00",
-  "zd": 692,
-  "zpravy": 1629,
-  "novych": 0,
+  "updated": "2026-12-07T20:32:18+00:00",
+  "zd": 693,
+  "zpravy": 1631,
+  "novych": 2,
   "errors": []
  },
  "zd": {
@@ -2143,6 +2143,9 @@
    "misto": "kralovehradecky kraj"
   },
   "rvz:RVZ2500063327": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600304744": {
    "nenalezeno": true
   }
  },
@@ -7064,6 +7067,12 @@
   },
   "rvz:RVZ2600075332": {
    "nenalezeno": true
+  },
+  "profil:kr-kralovehradecky:VZ-13149": {
+   "doc_url": "https://zakazky.cenakhk.cz/document_download_151547.html"
+  },
+  "rvz:RVZ2600101258": {
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6767081"
   }
  }
 }

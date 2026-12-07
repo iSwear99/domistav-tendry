@@ -1,5 +1,37 @@
 [
  {
+  "id": "profil:kr-kralovehradecky:VZ-13149",
+  "source": "profil:kr-kralovehradecky",
+  "title": "24/310 Stavební úpravy kuchyně - Gymnázium, Dobruška – dodávka gastro-technologie",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "winner": "Multi CZ s.r.o.",
+  "winner_ico": "27488837",
+  "awarded": "2026-12-01",
+  "price_contracted": 7764419.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "39314000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "bidders": [
+   {
+    "nazev": "Multi CZ s.r.o.",
+    "ico": "27488837",
+    "cena": 7764419.0,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40659274"
+ },
+ {
   "id": "rvz:RVZ2600302624",
   "source": "isvz",
   "title": "VP č. 2 z RD č. 26105002431 - Roční kontroly, opravy a plnění RHP",
@@ -968,6 +1000,37 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40451997"
+ },
+ {
+  "id": "rvz:RVZ2600101258",
+  "source": "profil:hradec-kralove",
+  "title": "Rekonstrukce gastroprovozu v budově magistrátu města Hradec Králové – montáž a dodávka gastrotechnologie",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "Multi CZ s.r.o.",
+  "winner_ico": "27488837",
+  "awarded": "2026-11-19",
+  "price_contracted": 12774394.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "39314000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "Multi CZ s.r.o.",
+    "ico": "27488837",
+    "cena": 12774394.0,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600301049",
@@ -4953,6 +5016,13 @@
     "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669"
    },
    {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false,
+    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
+   },
+   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -4972,13 +5042,6 @@
     "cena": 650676.0,
     "vyloucen": false,
     "nid": "02673ba6-8463-4db2-998b-d41e925b05b7"
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false,
-    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
    },
    {
     "nazev": "Holding Construction s.r.o.",

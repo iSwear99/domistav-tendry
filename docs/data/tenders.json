@@ -125,11 +125,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600302448",
@@ -160,11 +161,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600302147",
@@ -586,6 +588,34 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600304744",
+  "source": "profil:pardubice",
+  "title": "Rámcová smlouva o dílo - plynařské práce",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45333000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-07",
+  "deadline": "2026-12-31T09:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00039899",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "nen_detail": "2026-12-07",
+  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
+ },
+ {
   "id": "rvz:RVZ2600297155",
   "source": "profil:sken-25702556",
   "title": "Modernizace zařízení obchodního měření",
@@ -639,11 +669,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 15,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600294014",
@@ -771,11 +802,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600299350",
@@ -891,11 +923,39 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 37,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
+ },
+ {
+  "id": "profil:trutnov:VZ-1871",
+  "source": "profil:trutnov",
+  "title": "Nájem a servis zařízení pro měření úsekové rychlosti – Trutnov, část Babí",
+  "authority": "Město Trutnov",
+  "authority_ico": "00278360",
+  "cpv": [
+   "45316210"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-26",
+  "deadline": "2026-12-17T10:00:00",
+  "url": "https://zakazky.trutnov.cz/profile_display_2.html/contract_display_1871.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 43,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600289287",
@@ -1317,11 +1377,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 38,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600297502",
@@ -1428,14 +1489,14 @@
   "deadline": "2026-12-11T17:00:00",
   "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "state": "zahájen",
+  "state": "zrušen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -1619,33 +1680,6 @@
   "dist_km": 19,
   "loc_unknown": false,
   "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024210"
- },
- {
-  "id": "profil:trutnov:VZ-1871",
-  "source": "profil:trutnov",
-  "title": "Nájem a servis zařízení pro měření úsekové rychlosti – Trutnov, část Babí",
-  "authority": "Město Trutnov",
-  "authority_ico": "00278360",
-  "cpv": [
-   "45316210"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-26",
-  "deadline": "2026-12-10T10:00:00",
-  "url": "https://zakazky.trutnov.cz/profile_display_2.html/contract_display_1871.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 43,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html"
  },
  {
   "id": "profil:sken-00274101:VZ-289",
@@ -2092,6 +2126,33 @@
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/koinvest-cz-s-r-o"
+ },
+ {
+  "id": "profil:pvu:00256552:P26V00007106",
+  "source": "profil:pvu:00256552",
+  "title": "Sportovní areál Dobřany – Hokejbalové minihřiště",
+  "authority": "Město Dobřany",
+  "authority_ico": "00256552",
+  "cpv": [
+   "45212221"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-07",
+  "deadline": "2026-12-07T10:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/mesto-dobrany",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 39,
+  "loc_unknown": false
  },
  {
   "id": "profil:sken-03630919:VZ-4244",
@@ -5231,7 +5292,15 @@
   "expired": true,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 30,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "bidders": [
+   {
+    "nazev": "Multi CZ s.r.o.",
+    "ico": "27488837",
+    "cena": 7764419.0,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600158831",
@@ -6147,6 +6216,34 @@
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/sprava-bytovych-objektu-praha-modrany-prispevkova-organizace"
+ },
+ {
+  "id": "profil:sken-00239712:P26V00000005",
+  "source": "profil:sken-00239712",
+  "title": "Stavební úpravy, nástavba a přístavba k objektu č.p. 93- IV.etapa",
+  "authority": "Město Rožďalovice",
+  "authority_ico": "00239712",
+  "cpv": [
+   "45454100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-30",
+  "deadline": "2026-10-20T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952/zakazka/P26V00000005",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 45,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952"
  },
  {
   "id": "rvz:RVZ2600118849",
@@ -8534,6 +8631,33 @@
   "loc_unknown": true
  },
  {
+  "id": "profil:pvu:60826835:P26V00006119",
+  "source": "profil:pvu:60826835",
+  "title": "Generální oprava - zauhlování - bezpečnostní prvky",
+  "authority": "Teplárna České Budějovice, a.s.",
+  "authority_ico": "60826835",
+  "cpv": [
+   "35113300"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-25",
+  "deadline": "2026-10-06T10:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/teplarna-ceske-budejovice-a-s",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
   "id": "rvz:RVZ2600286937",
   "source": "isvz",
   "nen_id": "N006/26/V00031300",
@@ -8574,33 +8698,6 @@
   "expired": true,
   "dist_km": 49,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:60826835:P26V00006119",
-  "source": "profil:pvu:60826835",
-  "title": "Generální oprava - zauhlování - bezpečnostní prvky",
-  "authority": "Teplárna České Budějovice, a.s.",
-  "authority_ico": "60826835",
-  "cpv": [
-   "35113300"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-25",
-  "deadline": "2026-10-06T10:00:00",
-  "url": "https://www.vhodne-uverejneni.cz/profil/teplarna-ceske-budejovice-a-s",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
  },
  {
   "id": "profil:pvu:05258031:P26V00006027",
@@ -17742,6 +17839,12 @@
     "vyloucen": false
    },
    {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false
+   },
+   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -17757,12 +17860,6 @@
     "nazev": "RWX, s.r.o.",
     "ico": "14235111",
     "cena": 650676.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
     "vyloucen": false
    },
    {
@@ -23922,7 +24019,7 @@
   "place": "",
   "authority_seat": "",
   "authority_profile": "https://www.tenderarena.cz/profily/hradeckralove",
-  "state": "",
+  "state": "dokončen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
@@ -23931,7 +24028,16 @@
   "no_value": false,
   "expired": true,
   "dist_km": 4,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "bidders": [
+   {
+    "nazev": "Multi CZ s.r.o.",
+    "ico": "27488837",
+    "cena": 12774394.0,
+    "vyloucen": false
+   }
+  ],
+  "profile_url": "https://www.tenderarena.cz/profily/hradeckralove"
  },
  {
   "id": "rvz:RVZ2600107016",
@@ -175926,6 +176032,44 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:kr-kralovehradecky:VZ-5310",
+  "source": "profil:kr-kralovehradecky",
+  "title": "Vypracování dokumentace pro vydání společného povolení (DUR + DSP) a projektové dokumentace pro provádění stavby (PDPS) stavební akce „III/29928 – Chotěvice – zkapacitnění propustku„",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2018-10-05",
+  "deadline": "2018-08-29T08:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Dopravně inženýrská kancelář, s.r.o.",
+    "ico": "27466868",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Ivan Šír, projektování dopravních staveb CZ s.r.o.",
+    "ico": "25962914",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 36,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2400029020",
   "source": "isvz",
   "nen_id": "N006/18/V00016106",
@@ -217239,34 +217383,6 @@
   "profile_url": "https://zakazky.cuni.cz/profile_display_29.html",
   "url_dead": 2,
   "link_dead": true
- },
- {
-  "id": "profil:sken-00239712:P26V00000005",
-  "source": "profil:sken-00239712",
-  "title": "Stavební úpravy, nástavba a přístavba k objektu č.p. 93- IV.etapa",
-  "authority": "Město Rožďalovice",
-  "authority_ico": "00239712",
-  "cpv": [
-   "45454100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-30",
-  "deadline": "2026-10-20T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952/zakazka/P26V00000005",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 45,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
-  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/ba93fafc-4e1e-4947-8aad-8638da8b1952"
  },
  {
   "id": "rvz:RVZ2600287441",
