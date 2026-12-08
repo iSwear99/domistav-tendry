@@ -1,12 +1,76 @@
 {
  "meta": {
-  "updated": "2026-12-07T20:31:25+00:00",
-  "count": 26,
+  "updated": "2026-12-08T19:21:46+00:00",
+  "count": 27,
   "vyhra": 13,
-  "prohra": 12,
+  "prohra": 13,
   "ceka": 1
  },
  "ucasti": {
+  "rvz:RVZ2600087646": {
+   "id": "rvz:RVZ2600087646",
+   "source": "profil:hradec-kralove",
+   "title": "Rekonstrukce gastroprovozu v budově Magistrátu města Hradec Králové",
+   "authority": "Statutární město Hradec Králové",
+   "authority_ico": "00268810",
+   "url": "https://www.tenderarena.cz/profily/hradeckralove",
+   "kind": "VZ",
+   "published": "2026-05-19",
+   "deadline": "2026-07-08T10:00:00",
+   "value": null,
+   "bidders": [
+    {
+     "nazev": "MARHOLD a.s.",
+     "ico": "15050050",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "REDOMO a.s.",
+     "ico": "25937499",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "VALC, s.r.o.",
+     "ico": "45537151",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "DOMISTAV HK s.r.o.",
+     "ico": "26007177",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "J. Pišta a spol., společnost s r.o.",
+     "ico": "00578894",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "SL HOLDING CZ s.r.o.",
+     "ico": "28823001",
+     "cena": null,
+     "vyloucen": false
+    }
+   ],
+   "winner": "REDOMO a.s.",
+   "winner_ico": "25937499",
+   "price_contracted": 23598077.74,
+   "awarded": "2026-11-19",
+   "authority_profile": "https://www.tenderarena.cz/profily/hradeckralove",
+   "vysledek": "prohra",
+   "my": {
+    "cena": null,
+    "poradi": null,
+    "vyloucen": false,
+    "odstoupil": null
+   },
+   "winner_cena": null,
+   "ceny_kontrola": "2026-12-08"
+  },
   "rvz:RVZ2600285163": {
    "id": "rvz:RVZ2600285163",
    "source": "isvz",

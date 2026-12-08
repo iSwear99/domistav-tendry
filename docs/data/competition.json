@@ -1033,6 +1033,67 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600087646",
+  "source": "profil:hradec-kralove",
+  "title": "Rekonstrukce gastroprovozu v budově Magistrátu města Hradec Králové",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "REDOMO a.s.",
+  "winner_ico": "25937499",
+  "awarded": "2026-11-19",
+  "price_contracted": 23598077.74,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "45454100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "REDOMO a.s.",
+    "ico": "25937499",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VALC, s.r.o.",
+    "ico": "45537151",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DOMISTAV HK s.r.o.",
+    "ico": "26007177",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "J. Pišta a spol., společnost s r.o.",
+    "ico": "00578894",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SL HOLDING CZ s.r.o.",
+    "ico": "28823001",
+    "cena": null,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600301049",
   "source": "isvz",
   "title": "Stavební úpravy západní části 1.NP pavilonu D pro potřeby onkologie III.",
@@ -5016,13 +5077,6 @@
     "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669"
    },
    {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false,
-    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
-   },
-   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -5042,6 +5096,13 @@
     "cena": 650676.0,
     "vyloucen": false,
     "nid": "02673ba6-8463-4db2-998b-d41e925b05b7"
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
+    "vyloucen": false,
+    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
    },
    {
     "nazev": "Holding Construction s.r.o.",
@@ -38587,39 +38648,6 @@
   ]
  },
  {
-  "id": "rvz:RVZ2600085390",
-  "source": "isvz",
-  "title": "Ul. Máchova - Realizace schodů ke hřbitovu, Česká Skalice",
-  "authority": "MĚSTO ČESKÁ SKALICE",
-  "authority_ico": "00272591",
-  "winner": "ŠPELDA s.r.o.",
-  "winner_ico": "28800125",
-  "awarded": "2026-05-04",
-  "price_contracted": 1092356.0,
-  "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 30,
-  "loc_unknown": false,
-  "cpv": [
-   "45200000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013747",
-  "bidders": [
-   {
-    "nazev": "ŠPELDA s.r.o.",
-    "ico": "",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false,
-    "nid": "299f8550-a9a5-4178-85f8-4ba4e08b28c4"
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600078243",
   "source": "isvz",
   "title": "I.tř. v KHK Opravy asfaltových vozovek s využitím ohřevu mikrovlnnou technologií",
@@ -38736,6 +38764,40 @@
     "ico": "22449868",
     "cena": null,
     "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600085390",
+  "source": "profil:ceska-skalice",
+  "title": "Ul. Máchova - Realizace schodů ke hřbitovu, Česká Skalice",
+  "authority": "Město Česká Skalice",
+  "authority_ico": "00272591",
+  "winner": "ŠPELDA s.r.o.",
+  "winner_ico": "28800125",
+  "awarded": "2026-05-04",
+  "price_contracted": 1092356.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "45200000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013747",
+  "bidders": [
+   {
+    "nazev": "ŠPELDA s.r.o.",
+    "ico": "",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false,
+    "nid": "299f8550-a9a5-4178-85f8-4ba4e08b28c4"
    }
   ]
  },

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-07T20:32:18+00:00",
+  "updated": "2026-12-08T19:21:50+00:00",
   "zd": 693,
-  "zpravy": 1631,
-  "novych": 2,
+  "zpravy": 1632,
+  "novych": 1,
   "errors": []
  },
  "zd": {
@@ -7073,6 +7073,9 @@
   },
   "rvz:RVZ2600101258": {
    "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6767081"
+  },
+  "rvz:RVZ2600087646": {
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6754478"
   }
  }
 }

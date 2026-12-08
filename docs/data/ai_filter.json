@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-07T20:32:36+00:00",
+  "updated": "2026-12-08T19:22:05+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 1,
+  "posouzeno_nyni": 0,
   "celkem": 660,
   "counts": {
    "ano": 296,

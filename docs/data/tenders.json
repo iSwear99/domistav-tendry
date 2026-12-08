@@ -129,7 +129,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 2,
+  "url_dead": 3,
   "link_dead": true
  },
  {
@@ -165,7 +165,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 2,
+  "url_dead": 3,
   "link_dead": true
  },
  {
@@ -611,9 +611,7 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2026-12-07",
-  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600297155",
@@ -2100,6 +2098,33 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:00378470:P26V00007124",
+  "source": "profil:pvu:00378470",
+  "title": "Petrovice – výstavba bytu",
+  "authority": "Obec Petrovice",
+  "authority_ico": "00378470",
+  "cpv": [
+   "45211341"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-08",
+  "deadline": "2026-12-07T16:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/obec-petrovice-2",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 17,
+  "loc_unknown": false
+ },
+ {
   "id": "profil:pvu:28343115:P26V00006867",
   "source": "profil:pvu:28343115",
   "title": "Centrum života Kožichovic – nájemní bydlení  DESIGN & BUILD",
@@ -2122,7 +2147,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/koinvest-cz-s-r-o"
@@ -2208,7 +2233,7 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -2241,7 +2266,7 @@
   "kw_match": true,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -2275,7 +2300,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -5184,10 +5209,60 @@
   "deadline": "2026-10-29T10:00:00",
   "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "state": "zahájen",
+  "state": "dokončen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "IPSUM CZ s.r.o.",
+    "ico": "25701347",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "JE Group s.r.o.",
+    "ico": "03063313",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Marcel Byrtus",
+    "ico": "17942021",
+    "cena": 178500.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "INGENIRING KRKONOŠE PRO s.r.o.",
+    "ico": "24901458",
+    "cena": 239750.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IRBOS s.r.o.",
+    "ico": "25933094",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ARAGON ELL, s.r.o.",
+    "ico": "28820525",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Tomáš Limberský",
+    "ico": "72873680",
+    "cena": 247000.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Iva Pecháčková",
+    "ico": "08876070",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
@@ -17839,12 +17914,6 @@
     "vyloucen": false
    },
    {
-    "nazev": "PS HOME STAR s.r.o.",
-    "ico": "03221466",
-    "cena": 649733.7,
-    "vyloucen": false
-   },
-   {
     "nazev": "MP Bau s.r.o.",
     "ico": "24722065",
     "cena": 681281.51,
@@ -17860,6 +17929,12 @@
     "nazev": "RWX, s.r.o.",
     "ico": "14235111",
     "cena": 650676.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "PS HOME STAR s.r.o.",
+    "ico": "03221466",
+    "cena": 649733.7,
     "vyloucen": false
    },
    {
@@ -24705,7 +24780,45 @@
   "expired": true,
   "profile_url": "https://www.tenderarena.cz/profily/hradeckralove",
   "dist_km": 4,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "bidders": [
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "REDOMO a.s.",
+    "ico": "25937499",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VALC, s.r.o.",
+    "ico": "45537151",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DOMISTAV HK s.r.o.",
+    "ico": "26007177",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "J. Pišta a spol., společnost s r.o.",
+    "ico": "00578894",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SL HOLDING CZ s.r.o.",
+    "ico": "28823001",
+    "cena": null,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600070002",
@@ -39486,37 +39599,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 4,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600085390",
-  "source": "isvz",
-  "nen_id": "N006/26/V00013747",
-  "title": "Ul. Máchova - Realizace schodů ke hřbitovu, Česká Skalice",
-  "authority": "MĚSTO ČESKÁ SKALICE",
-  "authority_ico": "00272591",
-  "cpv": [
-   "45200000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": null,
-  "published": "2026-03-31",
-  "deadline": "2026-04-13T10:00:00",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013747",
-  "place": "",
-  "authority_seat": "třída T. G. Masaryka 80, Česká Skalice 55203",
-  "authority_profile": "https://nen.nipez.cz/profil/CeskaSkalice",
-  "state": "Dokončen/Zadán",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 30,
   "loc_unknown": false
  },
  {
@@ -217111,7 +217193,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-06"
+  "lhuta_kontrola": "2026-12-08"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -218321,7 +218403,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-06"
+  "lhuta_kontrola": "2026-12-08"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -218872,32 +218954,6 @@
   "loc_unknown": false
  },
  {
-  "id": "rvz:RVZ2600159449",
-  "source": "profil:pardubice",
-  "title": "OBJ/974/26",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "cpv": [
-   "45220000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-08",
-  "deadline": "",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028899",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 19,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2600159362",
   "source": "isvz",
   "nen_id": "",
@@ -218942,6 +218998,32 @@
   "no_value": false,
   "expired": true,
   "dist_km": 33,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600159449",
+  "source": "profil:pardubice",
+  "title": "OBJ/974/26",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45220000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-08",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00028899",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 19,
   "loc_unknown": false
  },
  {
@@ -220497,7 +220579,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-06",
+  "lhuta_kontrola": "2026-12-08",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
@@ -223233,6 +223315,32 @@
   "no_value": true,
   "expired": true,
   "dist_km": 19,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600085390",
+  "source": "profil:ceska-skalice",
+  "title": "Ul. Máchova - Realizace schodů ke hřbitovu, Česká Skalice",
+  "authority": "Město Česká Skalice",
+  "authority_ico": "00272591",
+  "cpv": [
+   "45200000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-05-11",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00013747",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 30,
   "loc_unknown": false
  },
  {
