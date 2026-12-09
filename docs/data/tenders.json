@@ -129,7 +129,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 3,
+  "url_dead": 4,
   "link_dead": true
  },
  {
@@ -165,7 +165,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 3,
+  "url_dead": 4,
   "link_dead": true
  },
  {
@@ -371,6 +371,30 @@
   "expired": false,
   "dist_km": null,
   "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600305328",
+  "source": "profil:hradec-kralove",
+  "title": "Sportovní a komunitní centrum Roudnička – PD",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-09",
+  "deadline": "2027-01-05T10:00:00",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 4,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600302444",
@@ -611,7 +635,9 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "nen_detail": "2026-12-09",
+  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
   "id": "rvz:RVZ2600297155",
@@ -927,6 +953,34 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "url_dead": 2,
   "link_dead": true
+ },
+ {
+  "id": "profil:pvu:75107040:P26V00007150",
+  "source": "profil:pvu:75107040",
+  "title": "„REKONSTRUKCE TOBOGÁNU NA LETNÍM KOUPALIŠTI V ČESKÉM TĚŠÍNĚ“",
+  "authority": "Správa účelových zařízení, příspěvková organizace",
+  "authority_ico": "75107040",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-09",
+  "deadline": "2026-12-21T08:30:00",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-toboganu-na-letnim-koupalisti-v-ceskem-tesine",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/sprava-ucelovych-zarizeni-prispevkova-organizace"
  },
  {
   "id": "profil:trutnov:VZ-1871",
@@ -2007,7 +2061,7 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 43,
   "loc_unknown": false
  },
@@ -2024,14 +2078,14 @@
   "deadline": "2026-12-08T10:00:00",
   "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "state": "zahájen",
+  "state": "zrušen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -2057,7 +2111,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -2092,7 +2146,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 26,
   "loc_unknown": false
@@ -214815,6 +214869,33 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:24272523:P26V00006885",
+  "source": "profil:pvu:24272523",
+  "title": "Stavební úpravy - revitalizace",
+  "authority": "Vojenský technický ústav, s.p.",
+  "authority_ico": "24272523",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-18",
+  "deadline": "",
+  "url": "https://www.vhodne-uverejneni.cz/profil/24272523",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
   "id": "rvz:RVZ2600300026",
   "source": "isvz",
   "nen_id": "N006/26/V00037634",
@@ -214897,33 +214978,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:24272523:P26V00006885",
-  "source": "profil:pvu:24272523",
-  "title": "Stavební úpravy - revitalizace",
-  "authority": "Vojenský technický ústav, s.p.",
-  "authority_ico": "24272523",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-18",
-  "deadline": "",
-  "url": "https://www.vhodne-uverejneni.cz/profil/24272523",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2600299678",
@@ -217573,6 +217627,32 @@
   "no_value": true,
   "expired": true,
   "dist_km": 36,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:kr-kralovehradecky:VZ-13177",
+  "source": "profil:kr-kralovehradecky",
+  "title": "Léčebna zrakových vad Dvůr Králové nad Labem - Design & Build",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-25",
+  "deadline": "",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 26,
   "loc_unknown": false
  },
  {

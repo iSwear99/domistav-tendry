@@ -1,14 +1,14 @@
 {
  "last_isvz": "2026-12-06",
- "updated": "2026-12-08T19:21:46+00:00",
+ "updated": "2026-12-09T22:04:16+00:00",
  "counts": {
-  "total": 8613,
-  "vz": 5325,
-  "vzmr": 3288,
-  "active": 74,
+  "total": 8616,
+  "vz": 5326,
+  "vzmr": 3290,
+  "active": 73,
   "changed": 188,
   "competition": 1632,
-  "previous": 8612
+  "previous": 8613
  },
  "errors": [
   "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
