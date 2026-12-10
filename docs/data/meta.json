@@ -1,17 +1,17 @@
 {
- "last_isvz": "2026-12-06",
- "updated": "2026-12-09T22:04:16+00:00",
+ "last_isvz": "2026-12-10",
+ "updated": "2026-12-10T19:52:33+00:00",
  "counts": {
-  "total": 8616,
-  "vz": 5326,
-  "vzmr": 3290,
-  "active": 73,
-  "changed": 188,
-  "competition": 1632,
+  "total": 8636,
+  "vz": 5342,
+  "vzmr": 3294,
+  "active": 87,
+  "changed": 189,
+  "competition": 1640,
   "previous": 8613
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
+  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno 11001] getaddrinfo failed>"
  ]
 }

@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-09T22:04:50+00:00",
+  "updated": "2026-12-10T19:52:42+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 2,
-  "celkem": 662,
+  "posouzeno_nyni": 9,
+  "celkem": 669,
   "counts": {
-   "ano": 296,
-   "ne": 241,
-   "nejisto": 125
+   "ano": 299,
+   "ne": 243,
+   "nejisto": 127
   },
   "errors": []
  },
@@ -2592,18 +2592,6 @@
    "verdikt": "nejisto",
    "duvod": "Specializované plynařské instalace v bytových domech, okrajové pro firmu"
   },
-  "profil:kr-kralovehradecky:VZ-13177": {
-   "verdikt": "ano",
-   "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
-  },
-  "rvz:RVZ2600305328": {
-   "verdikt": "ne",
-   "duvod": "PD = projektová dokumentace, nikoli stavební práce"
-  },
-  "profil:pvu:75107040:P26V00007150": {
-   "verdikt": "nejisto",
-   "duvod": "Rekonstrukce tobogánu; možná spíš specializovaná dodávka technologie"
-  },
   "rvz:RVZ2600113957": {
    "verdikt": "ano",
    "duvod": "Novostavba pozemní stavby – útulek a služebna"
@@ -2612,6 +2600,10 @@
    "verdikt": "nejisto",
    "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
   },
+  "profil:kr-kralovehradecky:VZ-13177": {
+   "verdikt": "ano",
+   "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
+  },
   "rvz:RVZ2600302346": {
    "verdikt": "nejisto",
    "duvod": "ZTV – inženýrské sítě a komunikace"
@@ -2619,6 +2611,46 @@
   "profil:sken-00270211:P26V00000036": {
    "verdikt": "ano",
    "duvod": "Demolice objektu"
+  },
+  "profil:kr-kralovehradecky:VZ-13103": {
+   "verdikt": "ano",
+   "duvod": "Výstavba a rekonstrukce administrativní budovy"
+  },
+  "profil:sken-70889546:P26V00000859": {
+   "verdikt": "ne",
+   "duvod": "Silniční stavba III/3043"
+  },
+  "profil:sken-70889546:P26V00000943": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce školní budovy"
+  },
+  "profil:sken-00085031:VZ-1650": {
+   "verdikt": "ne",
+   "duvod": "Úprava silniční křižovatky"
+  },
+  "profil:pvu:00278378:P26V00007160": {
+   "verdikt": "ano",
+   "duvod": "Zateplení a půdní vestavba bytů"
+  },
+  "rvz:RVZ2600305328": {
+   "verdikt": "ne",
+   "duvod": "Pouze projektová dokumentace"
+  },
+  "rvz:RVZ2600303833": {
+   "verdikt": "nejisto",
+   "duvod": "Gastro vybavení, rozsah stavebních prací neznámý"
+  },
+  "rvz:RVZ2600305063": {
+   "verdikt": "nejisto",
+   "duvod": "Pravděpodobně drobná stavba, málo údajů"
+  },
+  "profil:pvu:75107040:P26V00007150": {
+   "verdikt": "nejisto",
+   "duvod": "Rekonstrukce tobogánu, spíše technologie než pozemní stavba"
+  },
+  "rvz:Z2026-052302": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce budovy v Hradci Králové"
   },
   "profil:sken-00268097:P26V00000011": {
    "verdikt": "ne",
@@ -2639,10 +2671,6 @@
   "profil:sken-70889546:P26V00000885": {
    "verdikt": "nejisto",
    "duvod": "Modernizace prádelny, možná převaha technologie"
-  },
-  "profil:kr-kralovehradecky:VZ-13103": {
-   "verdikt": "ano",
-   "duvod": "Výstavba a rekonstrukce administrativní budovy"
   },
   "profil:kr-kralovehradecky:VZ-13160": {
    "verdikt": "nejisto",

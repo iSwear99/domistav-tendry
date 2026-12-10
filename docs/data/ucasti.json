@@ -1,19 +1,143 @@
 {
  "meta": {
-  "updated": "2026-12-09T22:04:16+00:00",
-  "count": 27,
+  "updated": "2026-12-10T19:52:33+00:00",
+  "count": 28,
   "vyhra": 13,
-  "prohra": 13,
+  "prohra": 14,
   "ceka": 1
  },
  "ucasti": {
+  "profil:sken-00274101:VZ-284": {
+   "id": "profil:sken-00274101:VZ-284",
+   "source": "profil:sken-00274101",
+   "title": "Stavební úpravy spojovacích chodeb ZŠ Smetanova 1509 a ZŠ Školní 1510",
+   "authority": "Město Přelouč",
+   "authority_ico": "00274101",
+   "url": "https://zakazky.mestoprelouc.cz",
+   "kind": "VZMR",
+   "published": "2026-10-12",
+   "deadline": "2026-11-09T10:30:00",
+   "value": null,
+   "bidders": [
+    {
+     "nazev": "AKVITSTAV s.r.o.",
+     "ico": "07904967",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "DOMISTAV HK s.r.o.",
+     "ico": "26007177",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "EVOSTA s.r.o.",
+     "ico": "03054225",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Gabostav s.r.o.",
+     "ico": "08885028",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Hozijiv s.r.o.",
+     "ico": "06111092",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Inženýrské stavby Mencl s.r.o.",
+     "ico": "09361545",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
+     "ico": "28762576",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "MARHOLD a.s.",
+     "ico": "15050050",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
+     "ico": "46504621",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Solution Construction s.r.o.",
+     "ico": "17708095",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+     "ico": "25968203",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "STAVEBNÍ PODNIK PŘELOUČ, s.r.o.",
+     "ico": "47473053",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Stavitelství Ladislav Adamec s.r.o.",
+     "ico": "08479143",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "Stavrecon Pardubice s.r.o.",
+     "ico": "05925801",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "VIKTORSTAV s.r.o.",
+     "ico": "25618091",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "V.P.N., spol. s r.o.",
+     "ico": "25947281",
+     "cena": null,
+     "vyloucen": false
+    }
+   ],
+   "winner": "AKVITSTAV s.r.o.",
+   "winner_ico": "07904967",
+   "price_contracted": 6640779.4,
+   "awarded": "2026-12-02",
+   "registr_url": "https://smlouvy.gov.cz/smlouva/40658038",
+   "authority_profile": "https://zakazky.mestoprelouc.cz",
+   "vysledek": "prohra",
+   "my": {
+    "cena": null,
+    "poradi": null,
+    "vyloucen": false,
+    "odstoupil": null
+   },
+   "winner_cena": null
+  },
   "rvz:RVZ2600087646": {
    "id": "rvz:RVZ2600087646",
-   "source": "profil:hradec-kralove",
+   "source": "profil:sken-00268810",
    "title": "Rekonstrukce gastroprovozu v budově Magistrátu města Hradec Králové",
    "authority": "Statutární město Hradec Králové",
    "authority_ico": "00268810",
-   "url": "https://www.tenderarena.cz/profily/hradeckralove",
+   "url": "https://tenderarena.cz/profily/hradeckralove",
    "kind": "VZ",
    "published": "2026-05-19",
    "deadline": "2026-07-08T10:00:00",
@@ -60,7 +184,7 @@
    "winner_ico": "25937499",
    "price_contracted": 23598077.74,
    "awarded": "2026-11-19",
-   "authority_profile": "https://www.tenderarena.cz/profily/hradeckralove",
+   "authority_profile": "https://tenderarena.cz/profily/hradeckralove",
    "vysledek": "prohra",
    "my": {
     "cena": null,
