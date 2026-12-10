@@ -1,7 +1,7 @@
 [
  {
   "id": "rvz:RVZ2600110411",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Výstavba MŠ Podzámčí II v Hradci Králové",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -20,7 +20,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "VALC, s.r.o.",
@@ -71,128 +71,6 @@
     "vyloucen": false
    }
   ]
- },
- {
-  "id": "profil:sken-00274101:VZ-284",
-  "source": "profil:sken-00274101",
-  "title": "Stavební úpravy spojovacích chodeb ZŠ Smetanova 1509 a ZŠ Školní 1510",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "winner": "AKVITSTAV s.r.o.",
-  "winner_ico": "07904967",
-  "awarded": "2026-12-02",
-  "price_contracted": 6640779.4,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://zakazky.mestoprelouc.cz",
-  "bidders": [
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DOMISTAV HK s.r.o.",
-    "ico": "26007177",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "EVOSTA s.r.o.",
-    "ico": "03054225",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Gabostav s.r.o.",
-    "ico": "08885028",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Hozijiv s.r.o.",
-    "ico": "06111092",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Inženýrské stavby Mencl s.r.o.",
-    "ico": "09361545",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
-    "ico": "28762576",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-    "ico": "46504621",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solution Construction s.r.o.",
-    "ico": "17708095",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAVEBNÍ PODNIK PŘELOUČ, s.r.o.",
-    "ico": "47473053",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavitelství Ladislav Adamec s.r.o.",
-    "ico": "08479143",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VIKTORSTAV s.r.o.",
-    "ico": "25618091",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "V.P.N., spol. s r.o.",
-    "ico": "25947281",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40658038"
  },
  {
   "id": "profil:kr-kralovehradecky:VZ-13149",
@@ -291,37 +169,6 @@
     "cena": null,
     "poradi": null,
     "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "profil:sken-70890749:VZ-14468",
-  "source": "profil:sken-70890749",
-  "title": "Licenční oprávnění a systémová podpora produktů Esri pro Kraj Vysočina a jeho zřizované organizace na období 2027–2029",
-  "authority": "Kraj Vysočina",
-  "authority_ico": "70890749",
-  "winner": "ARCDATA PRAHA, s.r.o.",
-  "winner_ico": "14889749",
-  "awarded": "2026-11-29",
-  "price_contracted": 5700000.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 47,
-  "loc_unknown": false,
-  "cpv": [
-   "48326000"
-  ],
-  "kind": "VZ",
-  "kw_match": true,
-  "url": "https://ezak.kr-vysocina.cz/profile_display_111.html",
-  "bidders": [
-   {
-    "nazev": "ARCDATA PRAHA, s.r.o.",
-    "ico": "14889749",
-    "cena": null,
     "vyloucen": false
    }
   ]
@@ -548,7 +395,7 @@
  },
  {
   "id": "rvz:RVZ2600112031",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – gastrotechnologie",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -567,7 +414,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "Zich a spol., s.r.o.",
@@ -923,37 +770,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40476165"
  },
  {
-  "id": "profil:sken-x:VZ-13349",
-  "source": "profil:sken-x",
-  "title": "Oprava schodiště",
-  "authority": "Vyšší odborná škola zdravotnická a Střední zdravotnická škola, Hradec Králové, Komenského 234",
-  "authority_ico": "",
-  "winner": "Podlahy Tomek s.r.o.",
-  "winner_ico": "09299572",
-  "awarded": "2026-11-24",
-  "price_contracted": 1694179.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "44233000"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://zakazky.cenakhk.cz/profile_display_73.html",
-  "bidders": [
-   {
-    "nazev": "Podlahy Tomek s.r.o.",
-    "ico": "09299572",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600300847",
   "source": "isvz",
   "title": "DP 3/26 Havarijní oprava výdejní ohřevné vany,62823/26",
@@ -1260,7 +1076,7 @@
  },
  {
   "id": "rvz:RVZ2600101258",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Rekonstrukce gastroprovozu v budově magistrátu města Hradec Králové – montáž a dodávka gastrotechnologie",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -1279,7 +1095,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "Multi CZ s.r.o.",
@@ -1291,7 +1107,7 @@
  },
  {
   "id": "rvz:RVZ2600087646",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Rekonstrukce gastroprovozu v budově Magistrátu města Hradec Králové",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -1310,7 +1126,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "MARHOLD a.s.",
@@ -1451,82 +1267,6 @@
     "vyloucen": false
    }
   ]
- },
- {
-  "id": "profil:sken-00087815:VZ-12862",
-  "source": "profil:sken-00087815",
-  "title": "Snížení energetické náročnosti budovy tělocvičny Střední školy řemeslné Jaroměř - stavební práce II",
-  "authority": "Střední škola řemeslná, Jaroměř, Studničkova 260",
-  "authority_ico": "00087815",
-  "winner": "MARHOLD a.s.",
-  "winner_ico": "15050050",
-  "awarded": "2026-11-18",
-  "price_contracted": 15444444.46,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://zakazky.cenakhk.cz/profile_display_136.html",
-  "bidders": [
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 15444444.46,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MESSA Invest, s.r.o.",
-    "ico": "25319540",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "jiný"
-   },
-   {
-    "nazev": "REMO ELEKTRA, společnost s ručením omezeným",
-    "ico": "48169561",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SORMIG stavební společnost s.r.o.",
-    "ico": "09063463",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "08600813",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAVEBNÍ PODNIK PŘELOUČ, s.r.o.",
-    "ico": "47473053",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "jiný"
-   },
-   {
-    "nazev": "TIS - CR s.r.o.",
-    "ico": "25260103",
-    "cena": 15753545.79,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40420061"
  },
  {
   "id": "rvz:RVZ2600100917",
@@ -2510,75 +2250,6 @@
     "cena": null,
     "poradi": 1,
     "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "profil:sken-00085031:VZ-1568",
-  "source": "profil:sken-00085031",
-  "title": "Výstavba FVE SÚS, Doubravice 98",
-  "authority": "Správa a údržba silnic Pardubického kraje",
-  "authority_ico": "00085031",
-  "winner": "ENVO s.r.o.",
-  "winner_ico": "08301514",
-  "awarded": "2026-11-12",
-  "price_contracted": 672013.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 23,
-  "loc_unknown": false,
-  "cpv": [
-   "09332000"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://ezak.suspk.cz",
-  "bidders": [
-   {
-    "nazev": "AC & HS, s.r.o.",
-    "ico": "03172007",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Coleman S.I., a.s.",
-    "ico": "25350048",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ENVO s.r.o.",
-    "ico": "08301514",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "GVHS, s.r.o.",
-    "ico": "08715670",
-    "cena": null,
-    "vyloucen": false,
-    "odstoupil": true,
-    "duvod": "odstoupil nebo odmítl uzavřít smlouvu nebo neposkytl potřebnou součinnost"
-   },
-   {
-    "nazev": "RWX, s.r.o.",
-    "ico": "14235111",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solar System CZ s.r.o.",
-    "ico": "11979453",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TRIDEX, a.s.",
-    "ico": "24760285",
-    "cena": null,
     "vyloucen": false
    }
   ]
@@ -7468,38 +7139,6 @@
   ]
  },
  {
-  "id": "profil:sken-00274101:VZ-292",
-  "source": "profil:sken-00274101",
-  "title": "Rekonstrukce MK na pozemku 248/8 ve Štěpánově",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "winner": "NOVOSTAV KOMUNIKACE a.s.",
-  "winner_ico": "28812875",
-  "awarded": "2026-10-08",
-  "price_contracted": 3399553.97,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://zakazky.mestoprelouc.cz",
-  "bidders": [
-   {
-    "nazev": "NOVOSTAV KOMUNIKACE a.s.",
-    "ico": "28812875",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/39887565"
- },
- {
   "id": "rvz:RVZ2600262562",
   "source": "isvz",
   "title": "Stavební úpravy objektu č.p. 86 Bolehošť - zázemí obecního sportoviště II.",
@@ -10844,43 +10483,6 @@
     "cena": null,
     "poradi": 1,
     "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "rvz:RVZ2600118960",
-  "source": "profil:sken-00245267",
-  "title": "Stavební úpravy části objektu Byňov č.p. 110",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "winner": "Buca Group s.r.o.",
-  "winner_ico": "28117182",
-  "awarded": "2026-09-21",
-  "price_contracted": 3277215.31,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 47,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "bidders": [
-   {
-    "nazev": "Kuba - stav spol. s r.o.",
-    "ico": "28938291",
-    "cena": 0.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Buca Group s.r.o.",
-    "ico": "28117182",
-    "cena": 0.0,
     "vyloucen": false
    }
   ]
@@ -24953,7 +24555,6 @@
   "awarded": "2026-07-08",
   "price_contracted": 1501000.21,
   "estimated": false,
-  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": null,
@@ -24982,7 +24583,8 @@
     "vyloucen": false,
     "vybran": true
    }
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38680148"
  },
  {
   "id": "rvz:RVZ2600101297",
@@ -27380,59 +26982,6 @@
    }
   ],
   "value": 37263260.0
- },
- {
-  "id": "rvz:RVZ2600078879",
-  "source": "profil:sken-00245267",
-  "title": "Stavební úpravy a přístavba objektu „Skanzen železné opony“",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "winner": "VinBau s.r.o.",
-  "winner_ico": "17858330",
-  "awarded": "2026-06-26",
-  "price_contracted": 2409548.89,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 47,
-  "loc_unknown": false,
-  "cpv": [],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "bidders": [
-   {
-    "nazev": "MESSA Invest s.r.o.",
-    "ico": "25319540",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ARCHEON Stavby s.r.o.",
-    "ico": "60753013",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VinBau s.r.o.",
-    "ico": "17858330",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Profi - Stavby CB s.r.o.",
-    "ico": "02676044",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VIDOX s.r.o.",
-    "ico": "25160168",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2600037191",
@@ -52233,31 +51782,10 @@
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
-   },
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": null,
-    "vyloucen": false
    }
   ],
   "value": 19218524.7,
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36824281",
-  "slouceno": [
-   "profil:sken-62690221:VZ-12360"
-  ]
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36824281"
  },
  {
   "id": "rvz:RVZ2600070069",

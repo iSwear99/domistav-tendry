@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-10T19:52:42+00:00",
+  "updated": "2026-12-10T20:02:24+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 9,
-  "celkem": 669,
+  "posouzeno_nyni": 4,
+  "celkem": 670,
   "counts": {
    "ano": 299,
-   "ne": 243,
+   "ne": 244,
    "nejisto": 127
   },
   "errors": []
@@ -2596,13 +2596,33 @@
    "verdikt": "ano",
    "duvod": "Novostavba pozemní stavby – útulek a služebna"
   },
-  "profil:sken-70891095:VZ-19257": {
-   "verdikt": "nejisto",
-   "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
-  },
   "profil:kr-kralovehradecky:VZ-13177": {
    "verdikt": "ano",
    "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
+  },
+  "profil:kr-kralovehradecky:VZ-13103": {
+   "verdikt": "ano",
+   "duvod": "Výstavba a rekonstrukce administrativní budovy"
+  },
+  "profil:kr-kralovehradecky:VZ-13269": {
+   "verdikt": "ne",
+   "duvod": "Silniční stavba III. třídy, mimo obor"
+  },
+  "profil:pvu:00278378:P26V00007160": {
+   "verdikt": "ano",
+   "duvod": "Zateplení a půdní vestavba bytů, přesně obor"
+  },
+  "rvz:RVZ2600305328": {
+   "verdikt": "ne",
+   "duvod": "Pouze projektová dokumentace"
+  },
+  "profil:pvu:75107040:P26V00007150": {
+   "verdikt": "nejisto",
+   "duvod": "Rekonstrukce tobogánu, nejasný rozsah stavebních prací"
+  },
+  "profil:sken-70891095:VZ-19257": {
+   "verdikt": "nejisto",
+   "duvod": "EPC energetické služby, nejasný podíl stavebních prací"
   },
   "rvz:RVZ2600302346": {
    "verdikt": "nejisto",
@@ -2611,10 +2631,6 @@
   "profil:sken-00270211:P26V00000036": {
    "verdikt": "ano",
    "duvod": "Demolice objektu"
-  },
-  "profil:kr-kralovehradecky:VZ-13103": {
-   "verdikt": "ano",
-   "duvod": "Výstavba a rekonstrukce administrativní budovy"
   },
   "profil:sken-70889546:P26V00000859": {
    "verdikt": "ne",
@@ -2628,14 +2644,6 @@
    "verdikt": "ne",
    "duvod": "Úprava silniční křižovatky"
   },
-  "profil:pvu:00278378:P26V00007160": {
-   "verdikt": "ano",
-   "duvod": "Zateplení a půdní vestavba bytů"
-  },
-  "rvz:RVZ2600305328": {
-   "verdikt": "ne",
-   "duvod": "Pouze projektová dokumentace"
-  },
   "rvz:RVZ2600303833": {
    "verdikt": "nejisto",
    "duvod": "Gastro vybavení, rozsah stavebních prací neznámý"
@@ -2643,10 +2651,6 @@
   "rvz:RVZ2600305063": {
    "verdikt": "nejisto",
    "duvod": "Pravděpodobně drobná stavba, málo údajů"
-  },
-  "profil:pvu:75107040:P26V00007150": {
-   "verdikt": "nejisto",
-   "duvod": "Rekonstrukce tobogánu, spíše technologie než pozemní stavba"
   },
   "rvz:Z2026-052302": {
    "verdikt": "ano",

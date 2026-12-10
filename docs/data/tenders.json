@@ -97,8 +97,8 @@
   "loc_unknown": true
  },
  {
-  "id": "profil:sken-70889546:P26V00000859",
-  "source": "profil:sken-70889546",
+  "id": "profil:kr-kralovehradecky:VZ-13269",
+  "source": "profil:kr-kralovehradecky",
   "title": "III/3043 Litoboř – stavební úpravy",
   "authority": "Královéhradecký kraj",
   "authority_ico": "70889546",
@@ -106,23 +106,22 @@
    "45233000"
   ],
   "nuts": [],
-  "value": 17217673.0,
-  "published": "2026-12-09",
+  "value": null,
+  "published": "2026-12-10",
   "deadline": "2027-01-14T09:30:00",
-  "url": "https://zakazky.cenakhk.cz/contract_display_13269.html",
-  "place": "Náchod",
-  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13269.html",
+  "place": "",
   "state": "zahájen",
   "site_visit": "",
   "clarifications": 0,
-  "kind": "VZMR",
+  "kind": "VZ",
   "kw_match": true,
-  "no_nuts": true,
-  "no_value": false,
+  "no_nuts": false,
+  "no_value": true,
   "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "dist_km": 37,
-  "loc_unknown": false
+  "dist_km": 32,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600298598",
@@ -159,61 +158,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-70889546:P26V00000943",
-  "source": "profil:sken-70889546",
-  "title": "Základní škola a Praktická škola, Broumov – rekonstrukce budovy pro praktickou výuku – stavební práce",
-  "authority": "Královéhradecký kraj",
-  "authority_ico": "70889546",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": 8591838.0,
-  "published": "2026-12-04",
-  "deadline": "2027-01-11T14:00:00",
-  "url": "https://zakazky.cenakhk.cz/contract_display_13352.html",
-  "place": "Náchod",
-  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "dist_km": 37,
-  "loc_unknown": false
- },
- {
-  "id": "profil:sken-00085031:VZ-1650",
-  "source": "profil:sken-00085031",
-  "title": "II/310 Kameničná, prostorová úprava křižovatky",
-  "authority": "Správa a údržba silnic Pardubického kraje",
-  "authority_ico": "00085031",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-10",
-  "deadline": "2027-01-11T10:00:00",
-  "url": "https://ezak.suspk.cz/contract_display_1650.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 48,
-  "loc_unknown": false,
-  "profile_url": "https://ezak.suspk.cz"
- },
- {
   "id": "rvz:RVZ2600302448",
   "source": "isvz",
   "nen_id": "",
@@ -245,42 +189,6 @@
   "expired": false,
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600297834",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Modernizace prádelny Oblastní nemocnice Jičín, a.s. II",
-  "authority": "Oblastní nemocnice Jičín a.s.",
-  "authority_ico": "26001551",
-  "cpv": [
-   "39291000",
-   "42716000",
-   "42718000",
-   "51543400",
-   "45000000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 35000000.0,
-  "published": "2026-11-06",
-  "deadline": "2027-01-11T10:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_301.html/contract_display_13294.html",
-  "place": "Bolzanova 512, Valdické Předměstí, 50601 Jičín",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_301.html",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html",
-  "dist_km": 38,
   "loc_unknown": false
  },
  {
@@ -345,33 +253,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-70891095:VZ-19257",
-  "source": "profil:sken-70891095",
-  "title": "Realizace akce EPC V – energetické úspory  Středočeského kraje",
-  "authority": "Středočeský kraj",
-  "authority_ico": "70891095",
-  "cpv": [
-   "71314000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-29",
-  "deadline": "2027-01-07T10:00:00",
-  "url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html/contract_display_19257.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true,
-  "profile_url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html"
- },
- {
   "id": "profil:pvu:00278378:P26V00007160",
   "source": "profil:pvu:00278378",
   "title": "ZATEPLENÍ A PŮDNÍ VESTAVBA BYTŮ V OBJEKTU č.p. 49 TŘEBIHOŠŤ",
@@ -428,7 +309,7 @@
  },
  {
   "id": "rvz:RVZ2600303172",
-  "source": "profil:sken-00272876",
+  "source": "profil:nove-mesto-nm",
   "title": "Revitalizace prostranství u smuteční obřadní síně v Novém Městě nad Metují II",
   "authority": "Město Nové Město nad Metují",
   "authority_ico": "00272876",
@@ -439,17 +320,16 @@
   "value": null,
   "published": "2026-12-01",
   "deadline": "2027-01-06T10:00:00",
-  "url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001512",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "place": "",
   "state": "zahájen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
   "kw_match": false,
-  "no_nuts": true,
+  "no_nuts": false,
   "no_value": true,
   "expired": false,
-  "profile_url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "dist_km": 31,
   "loc_unknown": false
  },
@@ -673,32 +553,6 @@
   "loc_unknown": false
  },
  {
-  "id": "rvz:RVZ2600303833",
-  "source": "profil:sken-00257931",
-  "title": "Kozojedy - Modernizace gastro",
-  "authority": "Obec Kozojedy",
-  "authority_ico": "00257931",
-  "cpv": [
-   "39221000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-02",
-  "deadline": "2027-01-04T16:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilObecKozojedy",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 32,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2600301387",
   "source": "isvz",
   "nen_id": "",
@@ -758,32 +612,6 @@
   "loc_unknown": true
  },
  {
-  "id": "rvz:RVZ2600302346",
-  "source": "profil:sken-00245267",
-  "title": "ZTV v lokalitě Jižní město – pod Olejovým rybníkem pro výstavbu rodinných domů",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-26",
-  "deadline": "2027-01-04T08:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 47,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2600292614",
   "source": "isvz",
   "nen_id": "",
@@ -831,7 +659,6 @@
   "no_nuts": false,
   "no_value": true,
   "expired": false,
-  "profile_url": "https://tenderarena.cz/profily/OVOinvestsro",
   "dist_km": 43,
   "loc_unknown": false
  },
@@ -1200,32 +1027,6 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html"
  },
  {
-  "id": "rvz:RVZ2600305063",
-  "source": "profil:sken-00183024",
-  "title": "Kočárkárna",
-  "authority": "Hamzova odborná léčebna pro děti a dospělé",
-  "authority_ico": "00183024",
-  "cpv": [
-   "45215100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-08",
-  "deadline": "2026-12-21T10:00:00",
-  "url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001187",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
   "id": "profil:pvu:75107040:P26V00007150",
   "source": "profil:pvu:75107040",
   "title": "„REKONSTRUKCE TOBOGÁNU NA LETNÍM KOUPALIŠTI V ČESKÉM TĚŠÍNĚ“",
@@ -1403,7 +1204,7 @@
   "no_nuts": false,
   "no_value": false,
   "expired": false,
-  "profile_url": "https://tenderarena.cz/profily/hradeckralove",
+  "profile_url": "https://www.tenderarena.cz/profily/hradeckralove",
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -1570,10 +1371,12 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 46,
   "loc_unknown": false,
-  "profile_url": "https://zakazky.kutnahora.cz/profile_display_2.html"
+  "profile_url": "https://zakazky.kutnahora.cz/profile_display_2.html",
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600299039",
@@ -1634,6 +1437,42 @@
   "expired": false,
   "dist_km": null,
   "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600297834",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Modernizace prádelny Oblastní nemocnice Jičín, a.s. II",
+  "authority": "Oblastní nemocnice Jičín a.s.",
+  "authority_ico": "26001551",
+  "cpv": [
+   "39291000",
+   "42716000",
+   "42718000",
+   "51543400",
+   "45000000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 35000000.0,
+  "published": "2026-11-06",
+  "deadline": "2026-12-14T10:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_301.html/contract_display_13294.html",
+  "place": "Bolzanova 512, Valdické Předměstí, 50601 Jičín",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_301.html",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html"
  },
  {
   "id": "rvz:RVZ2600297502",
@@ -1729,7 +1568,7 @@
  },
  {
   "id": "rvz:RVZ2600301724",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Jungmannova 1437 - rekonstrukce bytových jednotek č. 43, č. 152, č. 153",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -1738,17 +1577,16 @@
   "value": null,
   "published": "2026-11-25",
   "deadline": "2026-12-11T17:00:00",
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
   "state": "zrušen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
   "kw_match": true,
-  "no_nuts": true,
+  "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0003027",
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -1864,31 +1702,6 @@
   "expired": false,
   "dist_km": null,
   "loc_unknown": true
- },
- {
-  "id": "profil:sken-00270211:P26V00000036",
-  "source": "profil:sken-00270211",
-  "title": "Demolice objektu č. p. 1044",
-  "authority": "Sportovní areály města Chrudim, s.r.o.",
-  "authority_ico": "27485013",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-25",
-  "deadline": "2026-12-11T09:00:00",
-  "url": "https://zakazky.chrudim-city.cz/contract_display_531.html",
-  "place": "Chrudim",
-  "authority_seat": "V Průhonech 503 53703 Chrudim",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 28,
-  "loc_unknown": false
  },
  {
   "id": "profil:pvu:00273767:P26V00006971",
@@ -2177,30 +1990,6 @@
   "loc_unknown": true
  },
  {
-  "id": "rvz:RVZ2600303986",
-  "source": "profil:sken-28196678",
-  "title": "Oznámení o zahájení poptávky - Vybudování telefonních budek",
-  "authority": "ČD Cargo, a.s.",
-  "authority_ico": "28196678",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-03",
-  "deadline": "2026-12-09T14:00:00",
-  "url": "https://www.tenderarena.cz/profily/CDCargo",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
   "id": "rvz:RVZ2600297829",
   "source": "isvz",
   "nen_id": "",
@@ -2231,6 +2020,34 @@
   "expired": true,
   "dist_km": null,
   "loc_unknown": true
+ },
+ {
+  "id": "profil:sken-00268097:P26V00000010",
+  "source": "profil:sken-00268097",
+  "title": "Oprava 2 rybníků ve Hřištích parc. č. 17 a 935 v k.ú. Hřiště, Přibyslav",
+  "authority": "Město Přibyslav",
+  "authority_ico": "00268097",
+  "cpv": [
+   "45240000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-19",
+  "deadline": "2026-12-09T10:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000010",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
+  "dist_km": 34,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "profil:pvu:64811069:P26V00006878",
@@ -2311,7 +2128,7 @@
  },
  {
   "id": "rvz:RVZ2600297027",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Denní stacionář pro osoby se zdravotním postižením – část odstranění stávajících objektů v areálu bývalých Technických služeb",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -2322,17 +2139,16 @@
   "value": null,
   "published": "2026-11-04",
   "deadline": "2026-12-08T10:00:00",
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
   "state": "zahájen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
   "kw_match": false,
-  "no_nuts": true,
+  "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0003027",
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -2466,7 +2282,7 @@
   "value": null,
   "published": "2026-11-13",
   "deadline": "2026-12-07T10:00:00",
-  "url": "https://mfcr.ezak.cz/profile_display_58.html",
+  "url": "https://mfcr.ezak.cz/profile_display_58.html/contract_display_4244.html",
   "place": "",
   "state": "zahájen",
   "site_visit": "",
@@ -2477,7 +2293,10 @@
   "no_value": true,
   "expired": true,
   "dist_km": null,
-  "loc_unknown": true
+  "loc_unknown": true,
+  "profile_url": "https://mfcr.ezak.cz/profile_display_58.html",
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600295139",
@@ -2748,6 +2567,34 @@
   "expired": true,
   "dist_km": 4,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-00278955:P26V00000011",
+  "source": "profil:sken-00278955",
+  "title": "Cyklostezka Choceň – Hemže",
+  "authority": "Město Choceň",
+  "authority_ico": "00278955",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-13",
+  "deadline": "2026-12-04T09:00:00",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000011",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-06",
+  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
  },
  {
   "id": "profil:kr-kralovehradecky:VZ-13299",
@@ -4675,108 +4522,10 @@
   "deadline": "2026-11-09T10:30:00",
   "url": "https://zakazky.mestoprelouc.cz",
   "place": "",
-  "state": "dokončen",
+  "state": "zahájen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DOMISTAV HK s.r.o.",
-    "ico": "26007177",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "EVOSTA s.r.o.",
-    "ico": "03054225",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Gabostav s.r.o.",
-    "ico": "08885028",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Hozijiv s.r.o.",
-    "ico": "06111092",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Inženýrské stavby Mencl s.r.o.",
-    "ico": "09361545",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
-    "ico": "28762576",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
-    "ico": "46504621",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solution Construction s.r.o.",
-    "ico": "17708095",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAVEBNÍ PODNIK PŘELOUČ, s.r.o.",
-    "ico": "47473053",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavitelství Ladislav Adamec s.r.o.",
-    "ico": "08479143",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VIKTORSTAV s.r.o.",
-    "ico": "25618091",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "V.P.N., spol. s r.o.",
-    "ico": "25947281",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
@@ -5706,40 +5455,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 38,
-  "loc_unknown": false
- },
- {
-  "id": "profil:sken-70890749:VZ-14468",
-  "source": "profil:sken-70890749",
-  "title": "Licenční oprávnění a systémová podpora produktů Esri pro Kraj Vysočina a jeho zřizované organizace na období 2027–2029",
-  "authority": "Kraj Vysočina",
-  "authority_ico": "70890749",
-  "cpv": [
-   "48326000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-03",
-  "deadline": "2026-10-28T23:00:00",
-  "url": "https://ezak.kr-vysocina.cz/profile_display_111.html",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "ARCDATA PRAHA, s.r.o.",
-    "ico": "14889749",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 47,
   "loc_unknown": false
  },
  {
@@ -8204,40 +7919,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00274101:VZ-292",
-  "source": "profil:sken-00274101",
-  "title": "Rekonstrukce MK na pozemku 248/8 ve Štěpánově",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-08",
-  "deadline": "2026-10-08T10:00:00",
-  "url": "https://zakazky.mestoprelouc.cz",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "NOVOSTAV KOMUNIKACE a.s.",
-    "ico": "28812875",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false
- },
- {
   "id": "profil:sken-00274101:VZ-287",
   "source": "profil:sken-00274101",
   "title": "Celková rekonstrukce drah, rozběžiště, sběhů a zásobníků koulí včetně podkladového roštu a okolních podlah v budově kuželny v Přelouči",
@@ -9132,7 +8813,7 @@
     "vyloucen": false
    }
   ],
-  "profile_url": "https://tenderarena.cz/profily/hradeckralove",
+  "profile_url": "https://www.tenderarena.cz/profily/hradeckralove",
   "dist_km": 4,
   "loc_unknown": false
  },
@@ -9906,7 +9587,7 @@
   "place": "Kdekoliv v dané zemi",
   "authority_seat": "",
   "authority_profile": "https://www.tenderarena.cz/profily/vzp",
-  "state": "zahájen",
+  "state": "",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
@@ -9915,8 +9596,7 @@
   "no_value": true,
   "expired": true,
   "dist_km": null,
-  "loc_unknown": true,
-  "profile_url": "https://www.tenderarena.cz/profily/vzp"
+  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2600285094",
@@ -14236,46 +13916,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 36,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600118960",
-  "source": "profil:sken-00245267",
-  "title": "Stavební úpravy části objektu Byňov č.p. 110",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-08-24",
-  "deadline": "2026-09-08T13:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "Kuba - stav spol. s r.o.",
-    "ico": "28938291",
-    "cena": 0.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Buca Group s.r.o.",
-    "ico": "28117182",
-    "cena": 0.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 47,
   "loc_unknown": false
  },
  {
@@ -32873,62 +32513,10 @@
   "deadline": "2026-06-05T10:00:00",
   "url": "https://zakazky.cenakhk.cz/profile_display_136.html",
   "place": "",
-  "state": "dokončen",
+  "state": "zahájen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 15444444.46,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MESSA Invest, s.r.o.",
-    "ico": "25319540",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "jiný"
-   },
-   {
-    "nazev": "REMO ELEKTRA, společnost s ručením omezeným",
-    "ico": "48169561",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SORMIG stavební společnost s.r.o.",
-    "ico": "09063463",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "08600813",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAVEBNÍ PODNIK PŘELOUČ, s.r.o.",
-    "ico": "47473053",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "jiný"
-   },
-   {
-    "nazev": "TIS - CR s.r.o.",
-    "ico": "25260103",
-    "cena": 15753545.79,
-    "vyloucen": false
-   }
-  ],
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
@@ -38272,62 +37860,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 45,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600078879",
-  "source": "profil:sken-00245267",
-  "title": "Stavební úpravy a přístavba objektu „Skanzen železné opony“",
-  "authority": "Město Nové Hrady",
-  "authority_ico": "00245267",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-04-14",
-  "deadline": "2026-05-04T14:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "MESSA Invest s.r.o.",
-    "ico": "25319540",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ARCHEON Stavby s.r.o.",
-    "ico": "60753013",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VinBau s.r.o.",
-    "ico": "17858330",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Profi - Stavby CB s.r.o.",
-    "ico": "02676044",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VIDOX s.r.o.",
-    "ico": "25160168",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 47,
   "loc_unknown": false
  },
  {
@@ -52871,58 +52403,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 18,
-  "loc_unknown": false
- },
- {
-  "id": "profil:sken-62690221:VZ-12360",
-  "source": "profil:sken-62690221",
-  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
-  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
-  "authority_ico": "62690221",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2025-12-01",
-  "deadline": "2025-12-18T14:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "08600813",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 24,
   "loc_unknown": false
  },
  {
@@ -83220,77 +82700,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00274101:VZ-244",
-  "source": "profil:sken-00274101",
-  "title": "Rekonstrukce ul. Foersterova v Přelouči",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2024-11-27",
-  "deadline": "2024-12-16T10:00:00",
-  "url": "https://zakazky.mestoprelouc.cz",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "Agrostav Pardubice, akciová společnost",
-    "ico": "46506063",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Dlažba Vysoké Mýto, s.r.o.",
-    "ico": "25953818",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "JUANA TRADE s.r.o.",
-    "ico": "29131367",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "neprokázal kvalifikaci"
-   },
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "M - SILNICE a.s.",
-    "ico": "42196868",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "M - STAV CZ s.r.o.",
-    "ico": "27557235",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SILNICE ČÁSLAV, s.r.o.",
-    "ico": "28447085",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2500074580",
   "source": "isvz",
   "nen_id": "",
@@ -83731,76 +83140,6 @@
   "no_value": false,
   "expired": true,
   "dist_km": 47,
-  "loc_unknown": false
- },
- {
-  "id": "profil:sken-00274101:VZ-243",
-  "source": "profil:sken-00274101",
-  "title": "Revitalizace ploch Základní školy Přelouč, okres Pardubice, Smetanova 1509",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2024-11-25",
-  "deadline": "2024-12-09T11:00:00",
-  "url": "https://zakazky.mestoprelouc.cz",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "JUANA TRADE s.r.o.",
-    "ico": "29131367",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
-    "ico": "28762576",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "LZ STAVBY A DEMOLICE s.r.o.",
-    "ico": "06978754",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "M - STAV CZ s.r.o.",
-    "ico": "27557235",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "NOVOSTAV KOMUNIKACE a.s.",
-    "ico": "28812875",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 24,
   "loc_unknown": false
  },
  {
@@ -216954,114 +216293,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-00268097:P26V00000010",
-  "source": "profil:sken-00268097",
-  "title": "Oprava 2 rybníků ve Hřištích parc. č. 17 a 935 v k.ú. Hřiště, Přibyslav",
-  "authority": "Město Přibyslav",
-  "authority_ico": "00268097",
-  "cpv": [
-   "45240000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-19",
-  "deadline": "2026-12-09T10:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000010",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "UNImont plus s.r.o.",
-    "ico": "06875327",
-    "cena": 2199441.84,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AQUEKO, spol. s r.o.",
-    "ico": "45476691",
-    "cena": 1699000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavby rybníků s.r.o.",
-    "ico": "02951746",
-    "cena": 2999680.52,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AQUASYS spol. s r.o.",
-    "ico": "25344447",
-    "cena": 1936600.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "KAVYL, spol. s r.o.",
-    "ico": "49975358",
-    "cena": 2477777.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Vodní zdroje Ekomonitor spol. s r.o.",
-    "ico": "15053695",
-    "cena": 2399079.62,
-    "vyloucen": false
-   },
-   {
-    "nazev": "BoBaStav s.r.o.",
-    "ico": "03330494",
-    "cena": 1954959.39,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TERRA SILVA PRO s.r.o.",
-    "ico": "29488427",
-    "cena": 2084567.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VHS Žďár nad Sázavou, spol. s.r.o.",
-    "ico": "13695355",
-    "cena": 1927000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STATING s.r.o.",
-    "ico": "25963864",
-    "cena": 2456789.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VAST TERCIA, spol. s r.o.",
-    "ico": "25857541",
-    "cena": 1840637.8,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Agromeli spol. s r.o.",
-    "ico": "46980989",
-    "cena": 2784184.87,
-    "vyloucen": false
-   },
-   {
-    "nazev": "elitbau s.r.o.",
-    "ico": "25571273",
-    "cena": 2360188.91,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
-  "dist_km": 34,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-10"
- },
- {
   "id": "rvz:RVZ2600300026",
   "source": "isvz",
   "nen_id": "N006/26/V00037634",
@@ -217258,78 +216489,6 @@
   "expired": true,
   "dist_km": 38,
   "loc_unknown": false
- },
- {
-  "id": "profil:sken-00278955:P26V00000011",
-  "source": "profil:sken-00278955",
-  "title": "Cyklostezka Choceň – Hemže",
-  "authority": "Město Choceň",
-  "authority_ico": "00278955",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-13",
-  "deadline": "2026-12-04T09:00:00",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c/zakazka/P26V00000011",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": 13558340.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "HELP, silnice - železnice s.r.o.",
-    "ico": "27497976",
-    "cena": 9949612.24,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavební firma Balcar s.r.o.",
-    "ico": "25261126",
-    "cena": 6346643.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AQUASYS spol. s r.o.",
-    "ico": "25344447",
-    "cena": 8945800.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PSN & DS a.s.",
-    "ico": "04377036",
-    "cena": 14528811.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "P S K , s.r.o. CHOCEŇ",
-    "ico": "63220369",
-    "cena": 8492730.4,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ŠTĚPÁNEK, spol. s r.o.",
-    "ico": "45535124",
-    "cena": 12268187.37,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 38,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-10",
-  "profile_url": "https://www.e-zakazky.cz/profil-zadavatele/5f55a006-1fc5-4586-aa35-39ad9687be2c"
  },
  {
   "id": "rvz:RVZ2600299080",
@@ -219680,64 +218839,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 36,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:Z2026-052302",
-  "source": "profil:sken-47114304",
-  "title": "Rekonstrukce budovy pracoviště Hradec Králové",
-  "authority": "Zdravotní pojišťovna ministerstva vnitra České republiky",
-  "authority_ico": "47114304",
-  "cpv": [
-   "45454100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-10-01",
-  "deadline": "",
-  "url": "https://www.e-zakazky.cz/Profil-Zadavatele/9efb23ac-d9c4-4349-b453-2462359b0cba",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "STATING s.r.o.",
-    "ico": "25963864",
-    "cena": 64344024.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VALC, s.r.o.",
-    "ico": "45537151",
-    "cena": 57760098.8,
-    "vyloucen": false
-   },
-   {
-    "nazev": "VISTORIA CZ a.s.",
-    "ico": "25110977",
-    "cena": 59715267.7,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 67554982.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STYLBAU, s.r.o.",
-    "ico": "25957481",
-    "cena": 73877255.8,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 4,
   "loc_unknown": false
  },
  {
@@ -226389,7 +225490,6 @@
   "no_nuts": true,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://www.profilyzadavatelu.cz/profil/obevested",
   "dist_km": 30,
   "loc_unknown": false
  },
@@ -233764,30 +232864,6 @@
   "no_value": true,
   "expired": true,
   "dist_km": 35,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600061731",
-  "source": "profil:sken-00278661",
-  "title": "Sanace průčelí kulturní památky, sýpka České Heřmanice - etapy 2-5",
-  "authority": "Městys České Heřmanice",
-  "authority_ico": "00278661",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2025-01-16",
-  "deadline": "",
-  "url": "https://www.profilyzadavatelu.cz/profil/obecesher",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 45,
   "loc_unknown": false
  },
  {
@@ -266896,218 +265972,6 @@
   "no_activity": true
  },
  {
-  "id": "rvz:RVZ2600099605",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Výstavba skladu na posypový materiál a skladu mechanizace na cestmistrovství Luže",
-  "authority": "Správa a údržba silnic Pardubického kraje",
-  "authority_ico": "00085031",
-  "cpv": [
-   "45000000",
-   "45223210"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 17090860.9,
-  "published": "",
-  "deadline": "",
-  "url": "https://ezak.suspk.cz/",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "https://ezak.suspk.cz/",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 39,
-  "loc_unknown": false,
-  "auto_expired": "2026-09-19",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2600065203",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
-  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
-  "authority_ico": "62690221",
-  "cpv": [
-   "45000000",
-   "45214200",
-   "45261420",
-   "45320000",
-   "45321000",
-   "45443000",
-   "45400000",
-   "45410000",
-   "45316000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 19218524.7,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
-  "place": "Místem plnění je budova Domova mládeže Gymnázia, SOŠ A VOŠ Nový Bydžov na adrese Josefa Jungmanna 1544, 504 01 Nový Bydžov, na pozemku pozemková parcela číslo 226, stavební parcela číslo 310/1, pozemková parcela číslo 2562/1 v katastrálním území Nový Bydžov.",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_51.html",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500227087",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Revitalizace multifunkční budovy občanského vybavení čp.38 v Dolní Brusnici",
-  "authority": "Obec Dolní Brusnice",
-  "authority_ico": "60153415",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 11882194.0,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.cep-rra.cz/profile_display_370.html",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cep-rra.cz/profile_display_370.html",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 29,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500063115",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Přístavba učeben a kabinetů – ZŠ Školní 1510, Přelouč",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000",
-   "45214200"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 24000000.0,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.mestoprelouc.cz/",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.mestoprelouc.cz/",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500061265",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Rekonstrukce ul. Sportovní, Přelouč",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000",
-   "45233000",
-   "45233160",
-   "45233222",
-   "45316100"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 26650000.0,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.mestoprelouc.cz/",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.mestoprelouc.cz/",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500078145",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Rekonstrukce ul. Foersterova v Přelouči",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 11985000.0,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.mestoprelouc.cz/",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
   "id": "rvz:RVZ2600110751",
   "source": "isvz",
   "nen_id": "",
@@ -267650,6 +266514,40 @@
   "dist_km": 30,
   "loc_unknown": false,
   "auto_expired": "2026-10-19",
+  "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2600099605",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Výstavba skladu na posypový materiál a skladu mechanizace na cestmistrovství Luže",
+  "authority": "Správa a údržba silnic Pardubického kraje",
+  "authority_ico": "00085031",
+  "cpv": [
+   "45000000",
+   "45223210"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": 17090860.9,
+  "published": "",
+  "deadline": "",
+  "url": "https://ezak.suspk.cz/",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "https://ezak.suspk.cz/",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 39,
+  "loc_unknown": false,
+  "auto_expired": "2026-09-19",
   "no_activity": true
  },
  {
@@ -268494,6 +267392,39 @@
   "no_value": false,
   "expired": true,
   "dist_km": 49,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2500227087",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Revitalizace multifunkční budovy občanského vybavení čp.38 v Dolní Brusnici",
+  "authority": "Obec Dolní Brusnice",
+  "authority_ico": "60153415",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 11882194.0,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.cep-rra.cz/profile_display_370.html",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cep-rra.cz/profile_display_370.html",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 29,
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
@@ -273007,6 +271938,40 @@
   "no_activity": true
  },
  {
+  "id": "rvz:RVZ2500063115",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Přístavba učeben a kabinetů – ZŠ Školní 1510, Přelouč",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000",
+   "45214200"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": 24000000.0,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.mestoprelouc.cz/",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.mestoprelouc.cz/",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
   "id": "rvz:RVZ2500070372",
   "source": "isvz",
   "nen_id": "",
@@ -273100,6 +272065,43 @@
   "no_value": false,
   "expired": true,
   "dist_km": 20,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2500061265",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Rekonstrukce ul. Sportovní, Přelouč",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000",
+   "45233000",
+   "45233160",
+   "45233222",
+   "45316100"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": 26650000.0,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.mestoprelouc.cz/",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.mestoprelouc.cz/",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
@@ -287495,6 +286497,39 @@
   "no_value": false,
   "expired": true,
   "dist_km": 17,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2500078145",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Rekonstrukce ul. Foersterova v Přelouči",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": 11985000.0,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.mestoprelouc.cz/",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
@@ -309860,6 +308895,47 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600065203",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
+  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
+  "authority_ico": "62690221",
+  "cpv": [
+   "45000000",
+   "45214200",
+   "45261420",
+   "45320000",
+   "45321000",
+   "45443000",
+   "45400000",
+   "45410000",
+   "45316000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 19218524.7,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
+  "place": "Místem plnění je budova Domova mládeže Gymnázia, SOŠ A VOŠ Nový Bydžov na adrese Josefa Jungmanna 1544, 504 01 Nový Bydžov, na pozemku pozemková parcela číslo 226, stavební parcela číslo 310/1, pozemková parcela číslo 2562/1 v katastrálním území Nový Bydžov.",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_51.html",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
   "id": "rvz:RVZ2600054576",
   "source": "isvz",
   "nen_id": "",
@@ -310274,6 +309350,33 @@
   "no_value": true,
   "expired": true,
   "dist_km": 42,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600061731",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Sanace průčelí kulturní památky, sýpka České Heřmanice - etapy 2-5",
+  "authority": "Městys České Heřmanice",
+  "authority_ico": "00278661",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "",
+  "deadline": "",
+  "url": "https://tenderarena.cz/dodavatel/zakazka/766535",
+  "place": "",
+  "authority_seat": "- 1, 56552 České Heřmanice",
+  "authority_profile": "https://www.profilyzadavatelu.cz/profil/obecesher/",
+  "state": "Dokončen/Zadán",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 45,
   "loc_unknown": false
  },
  {
@@ -312881,5 +311984,657 @@
   "loc_unknown": true,
   "auto_expired": "2026-07-31",
   "no_activity": true
+ },
+ {
+  "id": "profil:sken-70889546:P26V00000859",
+  "source": "profil:sken-70889546",
+  "title": "III/3043 Litoboř – stavební úpravy",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45233000"
+  ],
+  "nuts": [],
+  "value": 17217673.0,
+  "published": "2026-12-09",
+  "deadline": "2027-01-14T09:30:00",
+  "url": "https://zakazky.cenakhk.cz/contract_display_13269.html",
+  "place": "Náchod",
+  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": false,
+  "expired": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "dist_km": 37,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-70889546:P26V00000943",
+  "source": "profil:sken-70889546",
+  "title": "Základní škola a Praktická škola, Broumov – rekonstrukce budovy pro praktickou výuku – stavební práce",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": 8591838.0,
+  "published": "2026-12-04",
+  "deadline": "2027-01-11T14:00:00",
+  "url": "https://zakazky.cenakhk.cz/contract_display_13352.html",
+  "place": "Náchod",
+  "authority_seat": "Pivovarské náměstí 1245/2 50003 Hradec Králové",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": false,
+  "expired": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "dist_km": 37,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-00085031:VZ-1650",
+  "source": "profil:sken-00085031",
+  "title": "II/310 Kameničná, prostorová úprava křižovatky",
+  "authority": "Správa a údržba silnic Pardubického kraje",
+  "authority_ico": "00085031",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-10",
+  "deadline": "2027-01-11T10:00:00",
+  "url": "https://ezak.suspk.cz/contract_display_1650.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 48,
+  "loc_unknown": false,
+  "profile_url": "https://ezak.suspk.cz"
+ },
+ {
+  "id": "profil:sken-70891095:VZ-19257",
+  "source": "profil:sken-70891095",
+  "title": "Realizace akce EPC V – energetické úspory  Středočeského kraje",
+  "authority": "Středočeský kraj",
+  "authority_ico": "70891095",
+  "cpv": [
+   "71314000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-29",
+  "deadline": "2027-01-07T10:00:00",
+  "url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html/contract_display_19257.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true,
+  "profile_url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html"
+ },
+ {
+  "id": "rvz:RVZ2600303833",
+  "source": "profil:sken-00257931",
+  "title": "Kozojedy - Modernizace gastro",
+  "authority": "Obec Kozojedy",
+  "authority_ico": "00257931",
+  "cpv": [
+   "39221000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-02",
+  "deadline": "2027-01-04T16:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilObecKozojedy",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 32,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600302346",
+  "source": "profil:sken-00245267",
+  "title": "ZTV v lokalitě Jižní město – pod Olejovým rybníkem pro výstavbu rodinných domů",
+  "authority": "Město Nové Hrady",
+  "authority_ico": "00245267",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-26",
+  "deadline": "2027-01-04T08:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 47,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600305063",
+  "source": "profil:sken-00183024",
+  "title": "Kočárkárna",
+  "authority": "Hamzova odborná léčebna pro děti a dospělé",
+  "authority_ico": "00183024",
+  "cpv": [
+   "45215100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-08",
+  "deadline": "2026-12-21T10:00:00",
+  "url": "https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0001187",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "profil:sken-00270211:P26V00000036",
+  "source": "profil:sken-00270211",
+  "title": "Demolice objektu č. p. 1044",
+  "authority": "Sportovní areály města Chrudim, s.r.o.",
+  "authority_ico": "27485013",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-25",
+  "deadline": "2026-12-11T09:00:00",
+  "url": "https://zakazky.chrudim-city.cz/contract_display_531.html",
+  "place": "Chrudim",
+  "authority_seat": "V Průhonech 503 53703 Chrudim",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 28,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600303986",
+  "source": "profil:sken-28196678",
+  "title": "Oznámení o zahájení poptávky - Vybudování telefonních budek",
+  "authority": "ČD Cargo, a.s.",
+  "authority_ico": "28196678",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-03",
+  "deadline": "2026-12-09T14:00:00",
+  "url": "https://www.tenderarena.cz/profily/CDCargo",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "profil:sken-70890749:VZ-14468",
+  "source": "profil:sken-70890749",
+  "title": "Licenční oprávnění a systémová podpora produktů Esri pro Kraj Vysočina a jeho zřizované organizace na období 2027–2029",
+  "authority": "Kraj Vysočina",
+  "authority_ico": "70890749",
+  "cpv": [
+   "48326000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-03",
+  "deadline": "2026-10-28T23:00:00",
+  "url": "https://ezak.kr-vysocina.cz/profile_display_111.html",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "ARCDATA PRAHA, s.r.o.",
+    "ico": "14889749",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 47,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-00274101:VZ-292",
+  "source": "profil:sken-00274101",
+  "title": "Rekonstrukce MK na pozemku 248/8 ve Štěpánově",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-08",
+  "deadline": "2026-10-08T10:00:00",
+  "url": "https://zakazky.mestoprelouc.cz",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "NOVOSTAV KOMUNIKACE a.s.",
+    "ico": "28812875",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600118960",
+  "source": "profil:sken-00245267",
+  "title": "Stavební úpravy části objektu Byňov č.p. 110",
+  "authority": "Město Nové Hrady",
+  "authority_ico": "00245267",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-08-24",
+  "deadline": "2026-09-08T13:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Kuba - stav spol. s r.o.",
+    "ico": "28938291",
+    "cena": 0.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Buca Group s.r.o.",
+    "ico": "28117182",
+    "cena": 0.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 47,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600078879",
+  "source": "profil:sken-00245267",
+  "title": "Stavební úpravy a přístavba objektu „Skanzen železné opony“",
+  "authority": "Město Nové Hrady",
+  "authority_ico": "00245267",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-04-14",
+  "deadline": "2026-05-04T14:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilMestoNoveHrady",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "MESSA Invest s.r.o.",
+    "ico": "25319540",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ARCHEON Stavby s.r.o.",
+    "ico": "60753013",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VinBau s.r.o.",
+    "ico": "17858330",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Profi - Stavby CB s.r.o.",
+    "ico": "02676044",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VIDOX s.r.o.",
+    "ico": "25160168",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 47,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-62690221:VZ-12360",
+  "source": "profil:sken-62690221",
+  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
+  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
+  "authority_ico": "62690221",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2025-12-01",
+  "deadline": "2025-12-18T14:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "ASJ s.r.o.",
+    "ico": "25281861",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "25968203",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavby-Eda s.r.o.",
+    "ico": "08600813",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavrecon Pardubice s.r.o.",
+    "ico": "05925801",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-00274101:VZ-244",
+  "source": "profil:sken-00274101",
+  "title": "Rekonstrukce ul. Foersterova v Přelouči",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2024-11-27",
+  "deadline": "2024-12-16T10:00:00",
+  "url": "https://zakazky.mestoprelouc.cz",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "Agrostav Pardubice, akciová společnost",
+    "ico": "46506063",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Dlažba Vysoké Mýto, s.r.o.",
+    "ico": "25953818",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "JUANA TRADE s.r.o.",
+    "ico": "29131367",
+    "cena": null,
+    "vyloucen": true,
+    "duvod": "neprokázal kvalifikaci"
+   },
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M - SILNICE a.s.",
+    "ico": "42196868",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M - STAV CZ s.r.o.",
+    "ico": "27557235",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SILNICE ČÁSLAV, s.r.o.",
+    "ico": "28447085",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-00274101:VZ-243",
+  "source": "profil:sken-00274101",
+  "title": "Revitalizace ploch Základní školy Přelouč, okres Pardubice, Smetanova 1509",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2024-11-25",
+  "deadline": "2024-12-09T11:00:00",
+  "url": "https://zakazky.mestoprelouc.cz",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "ELITSTAV s.r.o.",
+    "ico": "06552226",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "JUANA TRADE s.r.o.",
+    "ico": "29131367",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
+    "ico": "28762576",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "LZ STAVBY A DEMOLICE s.r.o.",
+    "ico": "06978754",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "M - STAV CZ s.r.o.",
+    "ico": "27557235",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "NOVOSTAV KOMUNIKACE a.s.",
+    "ico": "28812875",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:Z2026-052302",
+  "source": "profil:sken-47114304",
+  "title": "Rekonstrukce budovy pracoviště Hradec Králové",
+  "authority": "Zdravotní pojišťovna ministerstva vnitra České republiky",
+  "authority_ico": "47114304",
+  "cpv": [
+   "45454100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-01",
+  "deadline": "",
+  "url": "https://www.e-zakazky.cz/Profil-Zadavatele/9efb23ac-d9c4-4349-b453-2462359b0cba",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "STATING s.r.o.",
+    "ico": "25963864",
+    "cena": 64344024.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VALC, s.r.o.",
+    "ico": "45537151",
+    "cena": 57760098.8,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VISTORIA CZ a.s.",
+    "ico": "25110977",
+    "cena": 59715267.7,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MARHOLD a.s.",
+    "ico": "15050050",
+    "cena": 67554982.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STYLBAU, s.r.o.",
+    "ico": "25957481",
+    "cena": 73877255.8,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 4,
+  "loc_unknown": false
  }
 ]
