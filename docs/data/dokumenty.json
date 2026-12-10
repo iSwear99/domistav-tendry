@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-10T20:02:09+00:00",
-  "zd": 699,
+  "updated": "2026-12-10T23:50:42+00:00",
+  "zd": 707,
   "zpravy": 1632,
-  "novych": 5,
+  "novych": 4,
   "errors": []
  },
  "zd": {
@@ -2148,9 +2148,6 @@
   "rvz:RVZ2600304744": {
    "nenalezeno": true
   },
-  "profil:kr-kralovehradecky:VZ-13269": {
-   "doc_url": "https://zakazky.cenakhk.cz/document_download_151655.html"
-  },
   "profil:pvu:00278378:P26V00007160": {
    "nenalezeno": true
   },
@@ -2165,6 +2162,40 @@
   },
   "profil:kr-kralovehradecky:VZ-13177": {
    "doc_url": "https://zakazky.cenakhk.cz/document_download_148509.html"
+  },
+  "profil:sken-70889546:P26V00000859": {
+   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13269.html?open=doc_zad",
+   "hodnota": 17217673.0,
+   "misto": "nachod"
+  },
+  "profil:sken-70889546:P26V00000943": {
+   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13352.html?open=doc_zad",
+   "hodnota": 8591838.0,
+   "misto": "kontaktni osoba pro prohlidku mista plneni ing. vaclav zmitko, tel. 727883508, email vzmitko@khk.cz."
+  },
+  "profil:sken-00085031:VZ-1650": {
+   "doc_url": "https://ezak.suspk.cz/contract_display_1650.html?open=doc_zad",
+   "hodnota": 25655845.0,
+   "misto": "pardubicky kraj"
+  },
+  "profil:sken-70891095:VZ-19257": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600303833": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600302346": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600305063": {
+   "nenalezeno": true
+  },
+  "profil:sken-00270211:P26V00000036": {
+   "doc_url": "https://zakazky.chrudim-city.cz/contract_display_531.html?open=doc_zad",
+   "misto": "chrudim"
+  },
+  "rvz:Z2026-052302": {
+   "nenalezeno": true
   }
  },
  "zpravy": {

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-10T20:02:24+00:00",
+  "updated": "2026-12-10T23:50:59+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 4,
+  "posouzeno_nyni": 0,
   "celkem": 670,
   "counts": {
    "ano": 299,
@@ -2592,10 +2592,6 @@
    "verdikt": "nejisto",
    "duvod": "Specializované plynařské instalace v bytových domech, okrajové pro firmu"
   },
-  "rvz:RVZ2600113957": {
-   "verdikt": "ano",
-   "duvod": "Novostavba pozemní stavby – útulek a služebna"
-  },
   "profil:kr-kralovehradecky:VZ-13177": {
    "verdikt": "ano",
    "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
@@ -2603,10 +2599,6 @@
   "profil:kr-kralovehradecky:VZ-13103": {
    "verdikt": "ano",
    "duvod": "Výstavba a rekonstrukce administrativní budovy"
-  },
-  "profil:kr-kralovehradecky:VZ-13269": {
-   "verdikt": "ne",
-   "duvod": "Silniční stavba III. třídy, mimo obor"
   },
   "profil:pvu:00278378:P26V00007160": {
    "verdikt": "ano",
@@ -2655,6 +2647,14 @@
   "rvz:Z2026-052302": {
    "verdikt": "ano",
    "duvod": "Rekonstrukce budovy v Hradci Králové"
+  },
+  "rvz:RVZ2600113957": {
+   "verdikt": "ano",
+   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
+  "profil:kr-kralovehradecky:VZ-13269": {
+   "verdikt": "ne",
+   "duvod": "Silniční stavba III. třídy, mimo obor"
   },
   "profil:sken-00268097:P26V00000011": {
    "verdikt": "ne",
