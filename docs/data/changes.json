@@ -1262,13 +1262,6 @@
  ],
  "rvz:RVZ2600074641": [
   {
-   "date": "2026-07-31",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "1",
-   "new": "0"
-  },
-  {
    "date": "2026-08-01",
    "field": "clarifications",
    "label": "vysvětlení ZD",
@@ -1400,6 +1393,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600085140": [
@@ -1715,13 +1715,6 @@
  ],
  "rvz:RVZ2600088267": [
   {
-   "date": "2026-09-20",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "2026-05-22 12:00",
-   "new": "—"
-  },
-  {
    "date": "2026-10-15",
    "field": "deadline",
    "label": "lhůta",
@@ -1853,17 +1846,17 @@
    "label": "lhůta",
    "old": "—",
    "new": "2026-05-22 12:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-05-22 12:00",
+   "new": "—"
   }
  ],
  "rvz:RVZ2600096709": [
   {
-   "date": "2026-08-05",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "1",
-   "new": "0"
-  },
-  {
    "date": "2026-08-06",
    "field": "clarifications",
    "label": "vysvětlení ZD",
@@ -1995,16 +1988,16 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600099168": [
-  {
-   "date": "2026-10-15",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "—",
-   "new": "2026-06-09 10:00"
-  },
   {
    "date": "2026-10-16",
    "field": "deadline",
@@ -2137,16 +2130,16 @@
    "label": "lhůta",
    "old": "—",
    "new": "2026-06-09 10:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-06-09 10:00",
+   "new": "—"
   }
  ],
  "rvz:RVZ2600100099": [
-  {
-   "date": "2026-08-05",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "2026-06-09 12:00",
-   "new": "—"
-  },
   {
    "date": "2026-08-06",
    "field": "deadline",
@@ -2279,6 +2272,13 @@
    "label": "lhůta",
    "old": "—",
    "new": "2026-06-09 12:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-06-09 12:00",
+   "new": "—"
   }
  ],
  "rvz:RVZ2600070002": [
@@ -2507,20 +2507,6 @@
  ],
  "rvz:RVZ2600098105": [
   {
-   "date": "2026-11-23",
-   "field": "value",
-   "label": "hodnota",
-   "old": "32 306 255 Kč",
-   "new": "—"
-  },
-  {
-   "date": "2026-11-23",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "6",
-   "new": "0"
-  },
-  {
    "date": "2026-11-24",
    "field": "value",
    "label": "hodnota",
@@ -2645,6 +2631,20 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "6"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "value",
+   "label": "hodnota",
+   "old": "32 306 255 Kč",
+   "new": "—"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "6",
+   "new": "0"
   }
  ],
  "rvz:RVZ2500124063": [
@@ -3351,13 +3351,6 @@
  ],
  "rvz:RVZ2500214432": [
   {
-   "date": "2026-09-20",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "1",
-   "new": "0"
-  },
-  {
    "date": "2026-10-15",
    "field": "clarifications",
    "label": "vysvětlení ZD",
@@ -3489,6 +3482,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2500071898": [
@@ -3829,13 +3829,6 @@
  ],
  "rvz:RVZ2600112922": [
   {
-   "date": "2026-09-20",
-   "field": "clarifications",
-   "label": "vysvětlení ZD",
-   "old": "1",
-   "new": "0"
-  },
-  {
    "date": "2026-10-15",
    "field": "clarifications",
    "label": "vysvětlení ZD",
@@ -3967,6 +3960,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600103690": [
@@ -4405,13 +4405,6 @@
  ],
  "rvz:RVZ2600285102": [
   {
-   "date": "2026-09-30",
-   "field": "deadline",
-   "label": "lhůta",
-   "old": "2026-10-08 10:00",
-   "new": "2026-10-16 10:00"
-  },
-  {
    "date": "2026-10-15",
    "field": "clarifications",
    "label": "vysvětlení ZD",
@@ -4543,6 +4536,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "2"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "2",
+   "new": "0"
   }
  ],
  "profil:kr-pardubicky:VZ-6407": [
@@ -4780,6 +4780,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600119175": [
@@ -4933,6 +4940,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600115445": [
@@ -5093,6 +5107,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600117000": [
@@ -5477,6 +5498,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "3"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "3",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600106801": [
@@ -5598,6 +5626,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "4"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "4",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600099790": [
@@ -5770,6 +5805,13 @@
    "label": "lhůta",
    "old": "—",
    "new": "2026-06-09 12:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-06-09 12:00",
+   "new": "—"
   }
  ],
  "rvz:RVZ2600051148": [
@@ -5907,6 +5949,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2500011395": [
@@ -6028,6 +6077,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600120866": [
@@ -6164,6 +6220,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "4"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "4",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600066926": [
@@ -6222,6 +6285,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "1"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "1",
+   "new": "0"
   }
  ],
  "rvz:RVZ2400191417": [
@@ -6280,6 +6350,13 @@
    "label": "lhůta",
    "old": "—",
    "new": "2024-05-28 10:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2024-05-28 10:00",
+   "new": "—"
   }
  ],
  "profil:kr-pardubicky:VZ-6516": [
@@ -6587,6 +6664,13 @@
    "label": "lhůta",
    "old": "2026-12-11 10:00",
    "new": "2026-12-14 10:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-12-14 10:00",
+   "new": "2026-12-18 10:00"
   }
  ],
  "profil:sken-00278360:P26V00000114": [
@@ -6767,6 +6851,13 @@
    "label": "vysvětlení ZD",
    "old": "0",
    "new": "2"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "clarifications",
+   "label": "vysvětlení ZD",
+   "old": "2",
+   "new": "0"
   }
  ],
  "rvz:RVZ2600116366": [
@@ -6827,6 +6918,13 @@
    "label": "lhůta",
    "old": "—",
    "new": "2026-01-28 09:00"
+  },
+  {
+   "date": "2026-12-12",
+   "field": "deadline",
+   "label": "lhůta",
+   "old": "2026-01-28 09:00",
+   "new": "—"
   }
  ],
  "rvz:RVZ2500092173": [
