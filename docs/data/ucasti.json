@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T07:56:45+00:00",
+  "updated": "2026-12-12T08:06:41+00:00",
   "count": 29,
   "vyhra": 13,
   "prohra": 15,
@@ -97,8 +97,7 @@
    "winner_cena": null,
    "slouceno": [
     "rvz:RVZ2600111940"
-   ],
-   "ceny_kontrola": "2026-12-12"
+   ]
   },
   "profil:sken-00274101:VZ-284": {
    "id": "profil:sken-00274101:VZ-284",
@@ -223,7 +222,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-12-12"
+   "ceny_kontrola": "2026-12-10"
   },
   "rvz:RVZ2600087646": {
    "id": "rvz:RVZ2600087646",

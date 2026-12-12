@@ -1,18 +1,19 @@
 {
  "last_isvz": "2026-12-12",
- "updated": "2026-12-12T07:56:45+00:00",
+ "updated": "2026-12-12T08:06:41+00:00",
  "counts": {
   "total": 8639,
   "vz": 5343,
   "vzmr": 3296,
-  "active": 73,
+  "active": 72,
   "changed": 189,
   "competition": 1634,
-  "previous": 8637
+  "previous": 8635
  },
  "errors": [
   "profil:lazne-bohdanec: Stažení selhalo: https://www.tenderarena.cz/profily/LazneBohdanec/XMLdataVZ?od=13092026&do=12122026: HTTP Error 429: Too Many Requests",
   "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno 11001] getaddrinfo failed>"
+  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno 11001] getaddrinfo failed>",
+  "proklik nen.nipez.cz: HTTP Error 503: Service Unavailable"
  ]
 }

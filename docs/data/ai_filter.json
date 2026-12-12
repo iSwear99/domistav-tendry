@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-12T07:57:34+00:00",
+  "updated": "2026-12-12T08:07:54+00:00",
   "model": "claude-opus-5",
   "posouzeno_nyni": 1,
   "celkem": 671,
@@ -2592,10 +2592,6 @@
    "verdikt": "nejisto",
    "duvod": "Specializované plynařské instalace v bytových domech, okrajové pro firmu"
   },
-  "rvz:RVZ2600113957": {
-   "verdikt": "ano",
-   "duvod": "Novostavba pozemní stavby – útulek a služebna"
-  },
   "profil:kr-kralovehradecky:VZ-13177": {
    "verdikt": "ano",
    "duvod": "Stavba zdravotnického objektu, pozemní stavitelství"
@@ -2652,9 +2648,13 @@
    "verdikt": "ano",
    "duvod": "Rekonstrukce budovy v Hradci Králové"
   },
+  "rvz:RVZ2600113957": {
+   "verdikt": "ano",
+   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
   "rvz:RVZ2600305846": {
    "verdikt": "nejisto",
-   "duvod": "Odvodnění ploch u sportoviště, možná spíše kanalizace"
+   "duvod": "Odvodnění ploch u sportovního areálu, hraničí s kanalizací"
   },
   "profil:kr-kralovehradecky:VZ-13269": {
    "verdikt": "ne",

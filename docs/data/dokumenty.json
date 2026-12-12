@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-12T07:56:55+00:00",
-  "zd": 707,
+  "updated": "2026-12-12T08:06:49+00:00",
+  "zd": 708,
   "zpravy": 1634,
-  "novych": 3,
+  "novych": 1,
   "errors": []
  },
  "zd": {
@@ -2178,9 +2178,6 @@
    "hodnota": 25655845.0,
    "misto": "pardubicky kraj"
   },
-  "rvz:RVZ2600305846": {
-   "nenalezeno": true
-  },
   "profil:sken-70891095:VZ-19257": {
    "nenalezeno": true
   },
@@ -2193,7 +2190,14 @@
   "rvz:RVZ2600305063": {
    "nenalezeno": true
   },
+  "profil:sken-00270211:P26V00000036": {
+   "doc_url": "https://zakazky.chrudim-city.cz/contract_display_531.html?open=doc_zad",
+   "misto": "chrudim"
+  },
   "rvz:Z2026-052302": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600305846": {
    "nenalezeno": true
   }
  },
@@ -7126,7 +7130,7 @@
    "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6784234"
   },
   "rvz:RVZ2600112028": {
-   "nenalezeno": true
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6787607"
   },
   "profil:pvu:00235491:P26V00007189": {
    "nenalezeno": true

@@ -354,11 +354,12 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://zakazky.kr-stredocesky.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "profil:pvu:00278378:P26V00007160",
@@ -267937,6 +267938,47 @@
   "no_activity": true
  },
  {
+  "id": "rvz:RVZ2600065203",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
+  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
+  "authority_ico": "62690221",
+  "cpv": [
+   "45000000",
+   "45214200",
+   "45261420",
+   "45320000",
+   "45321000",
+   "45443000",
+   "45400000",
+   "45410000",
+   "45316000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 19218524.7,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
+  "place": "Místem plnění je budova Domova mládeže Gymnázia, SOŠ A VOŠ Nový Bydžov na adrese Josefa Jungmanna 1544, 504 01 Nový Bydžov, na pozemku pozemková parcela číslo 226, stavební parcela číslo 310/1, pozemková parcela číslo 2562/1 v katastrálním území Nový Bydžov.",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_51.html",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
   "id": "rvz:RVZ2600069907",
   "source": "isvz",
   "nen_id": "",
@@ -270718,6 +270760,39 @@
   "no_value": false,
   "expired": true,
   "dist_km": 33,
+  "loc_unknown": false,
+  "auto_expired": "2026-07-31",
+  "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2500078145",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Rekonstrukce ul. Foersterova v Přelouči",
+  "authority": "Město Přelouč",
+  "authority_ico": "00274101",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [
+   "CZ053"
+  ],
+  "value": 11985000.0,
+  "published": "",
+  "deadline": "",
+  "url": "https://zakazky.mestoprelouc.cz/",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": true,
+  "dist_km": 24,
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
@@ -287271,39 +287346,6 @@
   "no_value": false,
   "expired": true,
   "dist_km": 17,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500078145",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Rekonstrukce ul. Foersterova v Přelouči",
-  "authority": "Město Přelouč",
-  "authority_ico": "00274101",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [
-   "CZ053"
-  ],
-  "value": 11985000.0,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.mestoprelouc.cz/",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
@@ -309667,47 +309709,6 @@
   "expired": true,
   "dist_km": 31,
   "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600065203",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Snížení energetické náročnosti Gymnázia, SOŠ a VOŠ, Nový Bydžov – DM J. Jungmanna – stavební práce",
-  "authority": "Gymnázium, Střední odborná škola a Vyšší odborná škola, Nový Bydžov",
-  "authority_ico": "62690221",
-  "cpv": [
-   "45000000",
-   "45214200",
-   "45261420",
-   "45320000",
-   "45321000",
-   "45443000",
-   "45400000",
-   "45410000",
-   "45316000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 19218524.7,
-  "published": "",
-  "deadline": "",
-  "url": "https://zakazky.cenakhk.cz/profile_display_51.html",
-  "place": "Místem plnění je budova Domova mládeže Gymnázia, SOŠ A VOŠ Nový Bydžov na adrese Josefa Jungmanna 1544, 504 01 Nový Bydžov, na pozemku pozemková parcela číslo 226, stavební parcela číslo 310/1, pozemková parcela číslo 2562/1 v katastrálním území Nový Bydžov.",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_51.html",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false,
-  "auto_expired": "2026-07-31",
-  "no_activity": true
  },
  {
   "id": "rvz:RVZ2600054576",
