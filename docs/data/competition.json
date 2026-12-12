@@ -25597,37 +25597,43 @@
     "cena": 19859351.02,
     "poradi": 3,
     "vybran": true,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "d47ad6d3-51d6-4954-bfc0-dda692a25d6d"
    },
    {
     "nazev": "Stavby-Eda s.r.o.",
     "ico": "08600813",
     "cena": 20198033.62,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "c63c351d-0eee-4c7f-85c9-c5b5ccddc284"
    },
    {
     "nazev": "MARHOLD a.s.",
     "ico": "15050050",
     "cena": 19996161.74,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "11f363e5-0c27-4125-a75a-db2547146331"
    },
    {
     "nazev": "Kurštejn stavební a obchodní firma s.r.o.",
     "ico": "28762576",
     "cena": 20010010.0,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "7edb00fd-5b0e-405b-bcfa-029a2efc2dd4"
    },
    {
     "nazev": "ELITSTAV s.r.o.",
     "ico": "06552226",
     "cena": 18716000.0,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "74d61f69-01e5-440c-ac4b-c76c129ae473"
    },
    {
     "nazev": "PS HOME STAR s.r.o.",
     "ico": "03221466",
     "cena": 18640829.29,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "e03e7a49-1174-4fe5-815e-3ef4dd557b4e"
    }
   ],
   "slouceno": [

@@ -1,18 +1,18 @@
 {
- "last_isvz": "2026-12-10",
- "updated": "2026-12-12T00:17:57+00:00",
+ "last_isvz": "2026-12-12",
+ "updated": "2026-12-12T07:56:45+00:00",
  "counts": {
-  "total": 8638,
-  "vz": 5337,
-  "vzmr": 3301,
-  "active": 72,
+  "total": 8639,
+  "vz": 5343,
+  "vzmr": 3296,
+  "active": 73,
   "changed": 189,
   "competition": 1634,
-  "previous": 8635
+  "previous": 8637
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
+  "profil:lazne-bohdanec: Stažení selhalo: https://www.tenderarena.cz/profily/LazneBohdanec/XMLdataVZ?od=13092026&do=12122026: HTTP Error 429: Too Many Requests",
+  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>",
+  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno 11001] getaddrinfo failed>"
  ]
 }
