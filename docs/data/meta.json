@@ -1,17 +1,18 @@
 {
  "last_isvz": "2026-12-10",
- "updated": "2026-12-10T23:50:27+00:00",
+ "updated": "2026-12-12T00:17:57+00:00",
  "counts": {
-  "total": 8635,
+  "total": 8638,
   "vz": 5337,
-  "vzmr": 3298,
-  "active": 86,
-  "changed": 188,
-  "competition": 1632,
-  "previous": 8637
+  "vzmr": 3301,
+  "active": 72,
+  "changed": 189,
+  "competition": 1634,
+  "previous": 8635
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+  "proklik spravazeleznic.cz: <urlopen error timed out>",
+  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>",
   "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
  ]
 }

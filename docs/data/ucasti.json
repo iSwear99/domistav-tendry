@@ -1,12 +1,102 @@
 {
  "meta": {
-  "updated": "2026-12-10T23:50:27+00:00",
-  "count": 28,
+  "updated": "2026-12-12T00:17:57+00:00",
+  "count": 29,
   "vyhra": 13,
-  "prohra": 14,
+  "prohra": 15,
   "ceka": 1
  },
  "ucasti": {
+  "rvz:RVZ2600112028": {
+   "id": "rvz:RVZ2600112028",
+   "source": "profil:hradec-kralove",
+   "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – stavba",
+   "authority": "Statutární město Hradec Králové",
+   "authority_ico": "00268810",
+   "url": "https://www.tenderarena.cz/profily/hradeckralove",
+   "kind": "VZ",
+   "published": "2026-07-23",
+   "deadline": "2026-09-09T10:00:00",
+   "value": null,
+   "bidders": [
+    {
+     "nazev": "KERSON spol. s r.o.",
+     "ico": "45536040",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "DOMISTAV HK s.r.o.",
+     "ico": "26007177",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "STYLBAU, s.r.o.",
+     "ico": "25957481",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "REDOMO a.s.",
+     "ico": "25937499",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+     "ico": "25968203",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "STINTER CZ s.r.o.",
+     "ico": "25959506",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "SL HOLDING CZ s.r.o.",
+     "ico": "28823001",
+     "cena": null,
+     "vyloucen": false
+    },
+    {
+     "nazev": "ELEKTRO MOSEV spol. s r.o.",
+     "ico": "42228573",
+     "cena": null,
+     "vyloucen": true,
+     "duvod": "Ostatní"
+    },
+    {
+     "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
+     "ico": "46504621",
+     "cena": null,
+     "vyloucen": true,
+     "duvod": "Nabídka účastníka obsahuje mimořádně nízkou nabídkovou cenu"
+    },
+    {
+     "nazev": "Stavrecon Pardubice s.r.o.",
+     "ico": "05925801",
+     "cena": null,
+     "vyloucen": false
+    }
+   ],
+   "winner": "STYLBAU, s.r.o.",
+   "winner_ico": "25957481",
+   "price_contracted": 25849474.38,
+   "awarded": "2026-12-08",
+   "authority_profile": "https://www.tenderarena.cz/profily/hradeckralove",
+   "vysledek": "prohra",
+   "my": {
+    "cena": null,
+    "poradi": null,
+    "vyloucen": false,
+    "odstoupil": null
+   },
+   "winner_cena": null,
+   "ceny_kontrola": "2026-12-12"
+  },
   "profil:sken-00274101:VZ-284": {
    "id": "profil:sken-00274101:VZ-284",
    "source": "profil:sken-00274101",

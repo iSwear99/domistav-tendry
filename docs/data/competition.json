@@ -1,5 +1,92 @@
 [
  {
+  "id": "rvz:RVZ2600112028",
+  "source": "profil:hradec-kralove",
+  "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – stavba",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "STYLBAU, s.r.o.",
+  "winner_ico": "25957481",
+  "awarded": "2026-12-08",
+  "price_contracted": 25849474.38,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [
+   "45214200"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "KERSON spol. s r.o.",
+    "ico": "45536040",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DOMISTAV HK s.r.o.",
+    "ico": "26007177",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STYLBAU, s.r.o.",
+    "ico": "25957481",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "REDOMO a.s.",
+    "ico": "25937499",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "25968203",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STINTER CZ s.r.o.",
+    "ico": "25959506",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SL HOLDING CZ s.r.o.",
+    "ico": "28823001",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELEKTRO MOSEV spol. s r.o.",
+    "ico": "42228573",
+    "cena": null,
+    "vyloucen": true,
+    "duvod": "Ostatní"
+   },
+   {
+    "nazev": "PRVNÍ STAVEBNÍ CHRUDIM a.s.",
+    "ico": "46504621",
+    "cena": null,
+    "vyloucen": true,
+    "duvod": "Nabídka účastníka obsahuje mimořádně nízkou nabídkovou cenu"
+   },
+   {
+    "nazev": "Stavrecon Pardubice s.r.o.",
+    "ico": "05925801",
+    "cena": null,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600110411",
   "source": "profil:hradec-kralove",
   "title": "Výstavba MŠ Podzámčí II v Hradci Králové",
@@ -68,6 +155,37 @@
     "nazev": "EMH stavební CZ s.r.o.",
     "ico": "01972197",
     "cena": null,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "profil:pvu:00235491:P26V00007189",
+  "source": "profil:pvu:00235491",
+  "title": "Rekonstrukce a odbahnění nádrže Pod hotelem obec Kozojedy",
+  "authority": "Obec Kozojedy",
+  "authority_ico": "00235491",
+  "winner": "Stavby rybníků s.r.o.",
+  "winner_ico": "02951746",
+  "awarded": "2026-12-04",
+  "price_contracted": 2497529.86,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 32,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://www.vhodne-uverejneni.cz/profil/obec-kozojedy",
+  "bidders": [
+   {
+    "nazev": "Stavby rybníků s.r.o.",
+    "ico": "02951746",
+    "cena": 2497529.86,
     "vyloucen": false
    }
   ]
