@@ -1,21 +1,18 @@
 {
  "last_isvz": "2026-12-12",
- "updated": "2026-12-13T22:44:09+00:00",
+ "updated": "2026-12-15T03:47:11+00:00",
  "counts": {
   "total": 8638,
   "vz": 5337,
   "vzmr": 3301,
-  "active": 66,
+  "active": 62,
   "changed": 189,
-  "competition": 1634,
+  "competition": 1636,
   "previous": 8638
  },
  "errors": [
   "proklik spravazeleznic.cz: <urlopen error timed out>",
   "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>",
-  "proklik e-zakazky.cz: HTTP Error 503: Service Unavailable",
-  "proklik e-zakazky.cz: HTTP Error 503: Service Unavailable",
-  "proklik e-zakazky.cz: HTTP Error 503: Service Unavailable"
+  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
  ]
 }

@@ -157,7 +157,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 2,
+  "url_dead": 3,
   "link_dead": true
  },
  {
@@ -248,7 +248,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 2,
+  "url_dead": 3,
   "link_dead": true
  },
  {
@@ -851,9 +851,7 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2026-12-13",
-  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
+  "loc_unknown": false
  },
  {
   "id": "profil:trutnov:VZ-1871",
@@ -1631,7 +1629,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -1657,7 +1655,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -1724,7 +1722,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 29,
   "loc_unknown": false,
   "profile_url": "https://zakazky.ceproas.cz"
@@ -1761,7 +1759,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 45,
   "loc_unknown": false
  },
@@ -2831,10 +2829,18 @@
   "deadline": "2026-12-04T09:00:00",
   "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "state": "zahájen",
+  "state": "dokončen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Aricoma Systems a.s.",
+    "ico": "04308697",
+    "cena": 422870.0,
+    "vyloucen": false
+   }
+  ],
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
@@ -10447,7 +10453,7 @@
   "deadline": "2026-09-29T09:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030293",
   "place": "",
-  "state": "dokončen",
+  "state": "ukončeno plnění",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
@@ -13024,7 +13030,15 @@
   "expired": true,
   "dist_km": 19,
   "loc_unknown": false,
-  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024203"
+  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024203",
+  "bidders": [
+   {
+    "nazev": "AV MEDIA SYSTEMS, a.s.",
+    "ico": "48108375",
+    "cena": 11570000.0,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600119967",
@@ -29673,6 +29687,76 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600099367",
+  "source": "profil:pardubice",
+  "title": "Budova U Josefa 118 – oprava sociálních zařízení",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45214200"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-06-04",
+  "deadline": "2026-06-16T09:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017276",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "AKVITSTAV s.r.o.",
+    "ico": "07904967",
+    "cena": 4446509.17,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RONING spol. s r.o.",
+    "ico": "62028405",
+    "cena": 3952825.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STINTER CZ s.r.o.",
+    "ico": "25959506",
+    "cena": 4764685.23,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MONTFIX s.r.o.",
+    "ico": "21515174",
+    "cena": 3580511.1,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavrecon Pardubice s.r.o.",
+    "ico": "05925801",
+    "cena": 4335615.62,
+    "vyloucen": false
+   },
+   {
+    "nazev": "OTISTAV s.r.o.",
+    "ico": "24832898",
+    "cena": 3287777.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DUX staving s.r.o.",
+    "ico": "25702408",
+    "cena": 4280560.46,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 19,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600099359",
   "source": "profil:pardubice",
   "title": "ZŠ Kyjevská – výměna plynových kotlů",
@@ -29748,76 +29832,6 @@
     "nazev": "Zdeněk Kotyza",
     "ico": "73582107",
     "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 19,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600099367",
-  "source": "profil:pardubice",
-  "title": "Budova U Josefa 118 – oprava sociálních zařízení",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "cpv": [
-   "45214200"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-06-04",
-  "deadline": "2026-06-16T09:00:00",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00017276",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": 4446509.17,
-    "vyloucen": false
-   },
-   {
-    "nazev": "RONING spol. s r.o.",
-    "ico": "62028405",
-    "cena": 3952825.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STINTER CZ s.r.o.",
-    "ico": "25959506",
-    "cena": 4764685.23,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MONTFIX s.r.o.",
-    "ico": "21515174",
-    "cena": 3580511.1,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": 4335615.62,
-    "vyloucen": false
-   },
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "24832898",
-    "cena": 3287777.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DUX staving s.r.o.",
-    "ico": "25702408",
-    "cena": 4280560.46,
     "vyloucen": false
    }
   ],
@@ -37676,28 +37690,37 @@
  },
  {
   "id": "rvz:RVZ2600080421",
-  "source": "isvz",
-  "nen_id": "N006/26/V00011313",
+  "source": "profil:pardubice",
   "title": "Aquacentrum – oprava schodiště v odpočinkové zóně",
   "authority": "Statutární město Pardubice",
   "authority_ico": "00274046",
   "cpv": [
    "44233000"
   ],
-  "nuts": [
-   "CZ053"
-  ],
+  "nuts": [],
   "value": null,
   "published": "2026-04-20",
   "deadline": "2026-05-04T09:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011313",
   "place": "",
-  "authority_seat": "Pernštýnské náměstí 1, Pardubice 53002",
-  "authority_profile": "https://nen.nipez.cz/profil/pardubice",
-  "state": "Dokončen/Zadán",
+  "state": "ukončeno plnění",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "EVOSTA s.r.o.",
+    "ico": "03054225",
+    "cena": 551251.54,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavby-Eda s.r.o.",
+    "ico": "08600813",
+    "cena": 636377.48,
+    "vyloucen": false
+   }
+  ],
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
@@ -218120,7 +218143,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-12"
+  "lhuta_kontrola": "2026-12-15"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -218878,7 +218901,7 @@
   "deadline": "",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00030701",
   "place": "",
-  "state": "dokončen",
+  "state": "ukončeno plnění",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
@@ -219414,7 +219437,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-12"
+  "lhuta_kontrola": "2026-12-15"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -221564,7 +221587,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-12",
+  "lhuta_kontrola": "2026-12-15",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
@@ -254587,37 +254610,6 @@
   "no_activity": true
  },
  {
-  "id": "rvz:RVZ2500082916",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Areál odpadového hospodářství Popovice – Libec_Rekultivace skládky – 2. etapa",
-  "authority": "Město Jičín",
-  "authority_ico": "00271632",
-  "cpv": [
-   "45112320"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": null,
-  "published": "",
-  "deadline": "",
-  "url": "https://nen.nipez.cz/profily-zadavatelu-platne/p:pzp:query=m%C4%9Bsto%20ji%C4%8D%C3%ADn/detail-profilu/mestojicin",
-  "place": "Stavba se nachází v prostoru skládky TKO v obci Popovice – Libec, a to na parcelách poz. č. 216/1, poz. č. 216/4, poz. č. 216/3, poz. č. 215/3, poz. č. 432/4, st. 217 vše v k. ú. Popovice u Jičína",
-  "authority_seat": "",
-  "authority_profile": "https://nen.nipez.cz/profily-zadavatelu-platne/p:pzp:query=m%C4%9Bsto%20ji%C4%8D%C3%ADn/detail-profilu/mestojicin",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 38,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2500093417",
   "source": "isvz",
   "nen_id": "",
@@ -258966,6 +258958,37 @@
   "loc_unknown": false,
   "auto_expired": "2026-07-31",
   "no_activity": true
+ },
+ {
+  "id": "rvz:RVZ2500082916",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Areál odpadového hospodářství Popovice – Libec_Rekultivace skládky – 2. etapa",
+  "authority": "Město Jičín",
+  "authority_ico": "00271632",
+  "cpv": [
+   "45112320"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": null,
+  "published": "",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/profily-zadavatelu-platne/p:pzp:query=m%C4%9Bsto%20ji%C4%8D%C3%ADn/detail-profilu/mestojicin",
+  "place": "Stavba se nachází v prostoru skládky TKO v obci Popovice – Libec, a to na parcelách poz. č. 216/1, poz. č. 216/4, poz. č. 216/3, poz. č. 215/3, poz. č. 432/4, st. 217 vše v k. ú. Popovice u Jičína",
+  "authority_seat": "",
+  "authority_profile": "https://nen.nipez.cz/profily-zadavatelu-platne/p:pzp:query=m%C4%9Bsto%20ji%C4%8D%C3%ADn/detail-profilu/mestojicin",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 38,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2500082055",

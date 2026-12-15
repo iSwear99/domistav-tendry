@@ -1,5 +1,34 @@
 [
  {
+  "id": "rvz:RVZ2600300170",
+  "source": "profil:hradec-kralove",
+  "title": "Upgrade Flowmon",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "Aricoma Systems a.s.",
+  "winner_ico": "04308697",
+  "awarded": "2026-12-09",
+  "price_contracted": 422870.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "Aricoma Systems a.s.",
+    "ico": "04308697",
+    "cena": 422870.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600112028",
   "source": "profil:hradec-kralove",
   "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – stavba",
@@ -407,6 +436,37 @@
     "cena": null,
     "poradi": null,
     "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
+  "id": "rvz:RVZ2600113925",
+  "source": "profil:pardubice",
+  "title": "Rekonstrukce odborných učeben ZŠ Prodloužená – IT vybavení",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "AV MEDIA SYSTEMS, a.s.",
+  "winner_ico": "48108375",
+  "awarded": "2026-11-26",
+  "price_contracted": 11570000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "30200000"
+  ],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00024203",
+  "bidders": [
+   {
+    "nazev": "AV MEDIA SYSTEMS, a.s.",
+    "ico": "48108375",
+    "cena": 11570000.0,
     "vyloucen": false
    }
   ]
@@ -21147,8 +21207,9 @@
   "winner": "OTISTAV s.r.o.",
   "winner_ico": "24832898",
   "awarded": "2026-07-24",
-  "price_contracted": null,
+  "price_contracted": 3287777.0,
   "estimated": false,
+  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 19,
@@ -21164,96 +21225,49 @@
     "nazev": "AKVITSTAV s.r.o.",
     "ico": "07904967",
     "cena": 4446509.17,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44"
    },
    {
     "nazev": "RONING spol. s r.o.",
     "ico": "62028405",
     "cena": 3952825.0,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "5d4741d8-6c2d-4a9b-8d7d-5771cd75e966"
    },
    {
     "nazev": "STINTER CZ s.r.o.",
     "ico": "25959506",
     "cena": 4764685.23,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "5e3142d2-be2b-4843-9491-b993f0039ea3"
    },
    {
     "nazev": "MONTFIX s.r.o.",
     "ico": "21515174",
     "cena": 3580511.1,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "ee0f4ea0-5c92-478a-b4ed-3fbe47e16ec6"
    },
    {
     "nazev": "Stavrecon Pardubice s.r.o.",
     "ico": "05925801",
     "cena": 4335615.62,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "4ba222b0-0c4c-46ac-84aa-7f20376ebe82"
    },
    {
     "nazev": "OTISTAV s.r.o.",
     "ico": "24832898",
     "cena": 3287777.0,
-    "vyloucen": false
+    "vyloucen": false,
+    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
+    "vybran": true
    },
    {
     "nazev": "DUX staving s.r.o.",
     "ico": "25702408",
     "cena": 4280560.46,
-    "vyloucen": false
-   },
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "",
-    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "RONING spol. s r.o.",
-    "ico": "",
-    "nid": "5d4741d8-6c2d-4a9b-8d7d-5771cd75e966",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "",
-    "nid": "4ba222b0-0c4c-46ac-84aa-7f20376ebe82",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MONTFIX s.r.o.",
-    "ico": "",
-    "nid": "ee0f4ea0-5c92-478a-b4ed-3fbe47e16ec6",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "",
-    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STINTER CZ s.r.o.",
-    "ico": "",
-    "nid": "5e3142d2-be2b-4843-9491-b993f0039ea3",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
     "vyloucen": false
    }
   ],
@@ -27566,49 +27580,6 @@
   ]
  },
  {
-  "id": "rvz:RVZ2600080421",
-  "source": "isvz",
-  "title": "Aquacentrum – oprava schodiště v odpočinkové zóně",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "Stavby-Eda s.r.o.",
-  "winner_ico": "08600813",
-  "awarded": "2026-06-24",
-  "price_contracted": 636377.48,
-  "estimated": false,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "44233000"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011313",
-  "bidders": [
-   {
-    "nazev": "Stavby-Eda s.r.o.",
-    "ico": "",
-    "cena": null,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false,
-    "nid": "c63c351d-0eee-4c7f-85c9-c5b5ccddc284"
-   },
-   {
-    "nazev": "EVOSTA s.r.o.",
-    "ico": "",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false,
-    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38509338"
- },
- {
   "id": "rvz:RVZ2600106154",
   "source": "isvz",
   "title": "Sulice - ČOV Nechánice II.",
@@ -27750,6 +27721,47 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600080421",
+  "source": "profil:pardubice",
+  "title": "Aquacentrum – oprava schodiště v odpočinkové zóně",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "Stavby-Eda s.r.o.",
+  "winner_ico": "08600813",
+  "awarded": "2026-06-24",
+  "price_contracted": null,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "44233000"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00011313",
+  "bidders": [
+   {
+    "nazev": "EVOSTA s.r.o.",
+    "ico": "03054225",
+    "cena": 551251.54,
+    "vyloucen": false,
+    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e"
+   },
+   {
+    "nazev": "Stavby-Eda s.r.o.",
+    "ico": "08600813",
+    "cena": 636377.48,
+    "vyloucen": false,
+    "nid": "c63c351d-0eee-4c7f-85c9-c5b5ccddc284",
+    "vybran": true
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38509338"
  },
  {
   "id": "rvz:RVZ2600100099",
