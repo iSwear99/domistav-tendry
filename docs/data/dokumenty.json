@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-15T03:47:57+00:00",
-  "zd": 708,
+  "updated": "2026-12-16T03:27:28+00:00",
+  "zd": 710,
   "zpravy": 1636,
-  "novych": 0,
+  "novych": 2,
   "errors": []
  },
  "zd": {
@@ -2199,6 +2199,12 @@
   },
   "rvz:RVZ2600305846": {
    "nenalezeno": true
+  },
+  "rvz:RVZ2600306488": {
+   "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6805684"
+  },
+  "rvz:RVZ2600306245": {
+   "doc_url": "https://nen.nipez.cz/file?id=4857766114"
   }
  },
  "zpravy": {

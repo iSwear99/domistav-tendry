@@ -1,18 +1,17 @@
 {
  "last_isvz": "2026-12-12",
- "updated": "2026-12-15T03:47:11+00:00",
+ "updated": "2026-12-16T03:25:49+00:00",
  "counts": {
-  "total": 8638,
+  "total": 8640,
   "vz": 5337,
-  "vzmr": 3301,
-  "active": 62,
+  "vzmr": 3303,
+  "active": 60,
   "changed": 189,
   "competition": 1636,
   "previous": 8638
  },
  "errors": [
   "proklik spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazelznic.cz: <urlopen error [Errno -2] Name or service not known>"
+  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>"
  ]
 }
