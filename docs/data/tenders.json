@@ -157,7 +157,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 4,
+  "url_dead": 5,
   "link_dead": true
  },
  {
@@ -272,7 +272,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 4,
+  "url_dead": 5,
   "link_dead": true
  },
  {
@@ -768,7 +768,9 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "nen_detail": "2026-12-16",
+  "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
   "id": "rvz:RVZ2600302719",
@@ -901,7 +903,9 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "nen_detail": "2026-12-16",
+  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
   "id": "profil:trutnov:VZ-1871",
@@ -1024,6 +1028,33 @@
   "expired": false,
   "dist_km": 39,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:kr-pardubicky:VZ-6519",
+  "source": "profil:kr-pardubicky",
+  "title": "Gymnázium Vysoké Mýto – rekonstrukce střechy",
+  "authority": "Pardubický kraj",
+  "authority_ico": "70892822",
+  "cpv": [
+   "45453000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-12",
+  "deadline": "2026-12-23T10:00:00",
+  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6519.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 39,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600301157",
@@ -1324,33 +1355,6 @@
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/sprava-ucelovych-zarizeni-prispevkova-organizace"
- },
- {
-  "id": "profil:kr-pardubicky:VZ-6519",
-  "source": "profil:kr-pardubicky",
-  "title": "Gymnázium Vysoké Mýto – rekonstrukce střechy",
-  "authority": "Pardubický kraj",
-  "authority_ico": "70892822",
-  "cpv": [
-   "45453000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-12",
-  "deadline": "2026-12-18T10:00:00",
-  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6519.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 39,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600289287",
@@ -2879,7 +2883,7 @@
   "deadline": "2026-12-04T09:00:00",
   "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "state": "dokončen",
+  "state": "ukončeno plnění",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
@@ -73355,26 +73359,35 @@
  },
  {
   "id": "rvz:RVZ2500209371",
-  "source": "isvz",
-  "nen_id": "",
+  "source": "profil:hradec-kralove",
   "title": "V Lipkách 692 a Tylovo nábřeží 690 – výměna a obnova výplní fasádních otvorů – 1. etapa",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
   "cpv": [],
-  "nuts": [
-   "CZ052"
-  ],
+  "nuts": [],
   "value": null,
   "published": "2025-02-24",
   "deadline": "2025-03-31T08:00:00",
-  "url": "https://tenderarena.cz/dodavatel/zakazka/772728",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "place": "",
-  "authority_seat": "Československé armády 408/51, 50003 Hradec Králové",
-  "authority_profile": "",
-  "state": "Dokončen/Zadán",
+  "state": "ukončeno plnění",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
+    "ico": "25968203",
+    "cena": null,
+    "vyloucen": false
+   },
+   {
+    "nazev": "OKNA LANGER s.r.o.",
+    "ico": "04555970",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
@@ -215214,6 +215227,40 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600300810",
+  "source": "profil:pardubice",
+  "title": "Aquacentrum – oprava rozvaděče – havárie",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45311200"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-16",
+  "deadline": "",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038059",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Siemens, s.r.o.",
+    "ico": "00268577",
+    "cena": 372373.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 19,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600303064",
   "source": "isvz",
   "nen_id": "",
@@ -254613,6 +254660,44 @@
   "no_activity": true
  },
  {
+  "id": "rvz:RVZ2500087403",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "V Lipkách 692 a Tylovo nábřeží 690 – výměna a obnova výplní fasádních otvorů – 1. etapa",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "cpv": [
+   "45210000",
+   "92522200",
+   "45454100",
+   "45440000",
+   "45420000",
+   "92522000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": null,
+  "published": "",
+  "deadline": "",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "place": "",
+  "authority_seat": "",
+  "authority_profile": "",
+  "state": "",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "auto_expired": "2026-09-19",
+  "no_activity": true
+ },
+ {
   "id": "rvz:RVZ2600096679",
   "source": "isvz",
   "nen_id": "",
@@ -258058,44 +258143,6 @@
   "dist_km": 22,
   "loc_unknown": false,
   "auto_expired": "2026-10-19",
-  "no_activity": true
- },
- {
-  "id": "rvz:RVZ2500087403",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "V Lipkách 692 a Tylovo nábřeží 690 – výměna a obnova výplní fasádních otvorů – 1. etapa",
-  "authority": "Statutární město Hradec Králové",
-  "authority_ico": "00268810",
-  "cpv": [
-   "45210000",
-   "92522200",
-   "45454100",
-   "45440000",
-   "45420000",
-   "92522000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": null,
-  "published": "",
-  "deadline": "",
-  "url": "https://www.tenderarena.cz/profily/hradeckralove",
-  "place": "",
-  "authority_seat": "",
-  "authority_profile": "",
-  "state": "",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 4,
-  "loc_unknown": false,
-  "auto_expired": "2026-09-19",
   "no_activity": true
  },
  {

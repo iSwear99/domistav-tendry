@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-16T03:27:28+00:00",
+  "updated": "2026-12-16T18:24:27+00:00",
   "zd": 710,
-  "zpravy": 1636,
-  "novych": 2,
+  "zpravy": 1637,
+  "novych": 0,
   "errors": []
  },
  "zd": {
@@ -7145,6 +7145,9 @@
    "nenalezeno": true
   },
   "rvz:RVZ2600113925": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600300810": {
    "nenalezeno": true
   }
  }

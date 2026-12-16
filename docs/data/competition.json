@@ -1,5 +1,37 @@
 [
  {
+  "id": "rvz:RVZ2600300810",
+  "source": "profil:pardubice",
+  "title": "Aquacentrum – oprava rozvaděče – havárie",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "Siemens, s.r.o.",
+  "winner_ico": "00268577",
+  "awarded": "2026-12-15",
+  "price_contracted": 372373.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45311200"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00038059",
+  "bidders": [
+   {
+    "nazev": "Siemens, s.r.o.",
+    "ico": "00268577",
+    "cena": 372373.0,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40802006"
+ },
+ {
   "id": "rvz:RVZ2600300170",
   "source": "profil:hradec-kralove",
   "title": "Upgrade Flowmon",
