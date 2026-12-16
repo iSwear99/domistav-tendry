@@ -22487,6 +22487,40 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38820942"
  },
  {
+  "id": "rvz:RVZ2600088267",
+  "source": "isvz",
+  "title": "VČD Pardubice - oprava výtahu",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "Výtahy Pardubice a.s.",
+  "winner_ico": "13582101",
+  "awarded": "2026-07-20",
+  "price_contracted": 305600.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "42416100"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015268",
+  "bidders": [
+   {
+    "nazev": "Výtahy Pardubice a.s.",
+    "ico": "13582101",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38835218"
+ },
+ {
   "id": "rvz:RVZ2600077624",
   "source": "isvz",
   "title": "SENIORSKÉ DOMY S PARKOVIŠTĚM",
@@ -22713,39 +22747,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38871170"
- },
- {
-  "id": "rvz:RVZ2600088267",
-  "source": "profil:pardubice",
-  "title": "VČD Pardubice - oprava výtahu",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "Výtahy Pardubice a.s.",
-  "winner_ico": "13582101",
-  "awarded": "2026-07-20",
-  "price_contracted": null,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "42416100"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015268",
-  "bidders": [
-   {
-    "nazev": "Výtahy Pardubice a.s.",
-    "ico": "13582101",
-    "cena": null,
-    "vyloucen": false,
-    "vybran": true
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38835218"
  },
  {
   "id": "rvz:RVZ2600077971",
@@ -25615,6 +25616,113 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600096708",
+  "source": "isvz",
+  "title": "Seniorcentrum, Pospíšilovo nám. 1693 – oprava zázemí",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "ELITSTAV s.r.o.",
+  "winner_ico": "06552226",
+  "awarded": "2026-07-02",
+  "price_contracted": 679000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015837",
+  "bidders": [
+   {
+    "nazev": "OTISTAV s.r.o.",
+    "ico": "24832898",
+    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
+    "cena": 787777.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Brickwork s.r.o.",
+    "ico": "04049217",
+    "nid": "b6dce1f5-72cb-4f91-b7da-16397277e2f2",
+    "cena": 950000.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bentsa - stavební spol. s.r.o.",
+    "ico": "07462255",
+    "nid": "642e819a-ad27-44d4-b4c0-b423dfa77c44",
+    "cena": 681167.66,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "D-R 91 spol. s r.o.",
+    "ico": "05939011",
+    "nid": "b77434ef-0ec2-45a1-8999-17bf40988d63",
+    "cena": 735798.84,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELITSTAV s.r.o.",
+    "ico": "06552226",
+    "nid": "74d61f69-01e5-440c-ac4b-c76c129ae473",
+    "cena": 679000.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "V.P.N., spol. s r. o.",
+    "ico": "25947281",
+    "nid": "851e7cbc-216f-445b-8657-c4c61a3d49eb",
+    "cena": 794426.36,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "27301176",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": 720620.25,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "VPS trade s.r.o.",
+    "ico": "04577671",
+    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9",
+    "cena": 724898.67,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Concrete Pardubice s.r.o.",
+    "ico": "27461068",
+    "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669",
+    "cena": 918805.93,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38641808"
+ },
+ {
   "id": "rvz:RVZ2600108307",
   "source": "isvz",
   "title": "Snížení energetické náročnosti č.p. 262 ulice Dr. Tyrše",
@@ -25910,96 +26018,6 @@
    }
   ],
   "value": 6000000.0
- },
- {
-  "id": "rvz:RVZ2600096708",
-  "source": "profil:pardubice",
-  "title": "Seniorcentrum, Pospíšilovo nám. 1693 – oprava zázemí",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "ELITSTAV s.r.o.",
-  "winner_ico": "06552226",
-  "awarded": "2026-07-02",
-  "price_contracted": null,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00015837",
-  "bidders": [
-   {
-    "nazev": "D-R 91 spol. s r.o.",
-    "ico": "05939011",
-    "cena": 735798.84,
-    "vyloucen": false,
-    "nid": "b77434ef-0ec2-45a1-8999-17bf40988d63"
-   },
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": 679000.0,
-    "vyloucen": false,
-    "nid": "74d61f69-01e5-440c-ac4b-c76c129ae473",
-    "vybran": true
-   },
-   {
-    "nazev": "IngPro Litoměřice, s.r.o.",
-    "ico": "27301176",
-    "cena": 720620.25,
-    "vyloucen": false,
-    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae"
-   },
-   {
-    "nazev": "VPS trade s.r.o.",
-    "ico": "04577671",
-    "cena": 724898.67,
-    "vyloucen": false,
-    "nid": "c79d4313-cc63-423f-9ae2-6bef277b36a9"
-   },
-   {
-    "nazev": "Concrete Pardubice s.r.o.",
-    "ico": "27461068",
-    "cena": 918805.93,
-    "vyloucen": false,
-    "nid": "068f26ab-0b9e-4b14-8c86-d6af0d492669"
-   },
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "24832898",
-    "cena": 787777.0,
-    "vyloucen": false,
-    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27"
-   },
-   {
-    "nazev": "Bentsa - stavební spol. s.r.o.",
-    "ico": "07462255",
-    "cena": 681167.66,
-    "vyloucen": false,
-    "nid": "642e819a-ad27-44d4-b4c0-b423dfa77c44"
-   },
-   {
-    "nazev": "V.P.N., spol. s r. o.",
-    "ico": "25947281",
-    "cena": 794426.36,
-    "vyloucen": false,
-    "nid": "851e7cbc-216f-445b-8657-c4c61a3d49eb"
-   },
-   {
-    "nazev": "Brickwork s.r.o.",
-    "ico": "04049217",
-    "cena": 950000.0,
-    "vyloucen": false,
-    "nid": "b6dce1f5-72cb-4f91-b7da-16397277e2f2"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38641808"
  },
  {
   "id": "profil:pvu:00272809:P26V00004901",
@@ -29036,6 +29054,59 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38420566"
  },
  {
+  "id": "rvz:RVZ2600086568",
+  "source": "isvz",
+  "title": "ZŠ Bratranců Veverkových – oprava oplocení",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "MIGBAU s.r.o.",
+  "winner_ico": "08742715",
+  "awarded": "2026-06-17",
+  "price_contracted": 273845.24,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45342000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00014413",
+  "bidders": [
+   {
+    "nazev": "EKOLIK, s.r.o.",
+    "ico": "63217511",
+    "nid": "028017e9-5327-4503-9ac5-820c726ea133",
+    "cena": 409766.41,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MIGBAU s.r.o.",
+    "ico": "08742715",
+    "nid": "ecd23f80-5afb-46c8-b3ac-002eae723d9d",
+    "cena": 273845.24,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bentsa - stavební spol. s.r.o.",
+    "ico": "07462255",
+    "nid": "642e819a-ad27-44d4-b4c0-b423dfa77c44",
+    "cena": 289862.26,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38418954"
+ },
+ {
   "id": "rvz:RVZ2600053283",
   "source": "isvz",
   "title": "Čermná nad Orlicí - budova č. 26 - přestavba skladu na KTS",
@@ -29276,54 +29347,6 @@
    }
   ],
   "value": 13898534.0
- },
- {
-  "id": "rvz:RVZ2600086568",
-  "source": "profil:pardubice",
-  "title": "ZŠ Bratranců Veverkových – oprava oplocení",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "MIGBAU s.r.o.",
-  "winner_ico": "08742715",
-  "awarded": "2026-06-17",
-  "price_contracted": null,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45342000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00014413",
-  "bidders": [
-   {
-    "nazev": "MIGBAU s.r.o.",
-    "ico": "08742715",
-    "cena": 273845.24,
-    "vyloucen": false,
-    "nid": "ecd23f80-5afb-46c8-b3ac-002eae723d9d",
-    "vybran": true
-   },
-   {
-    "nazev": "EKOLIK, s.r.o.",
-    "ico": "63217511",
-    "cena": 409766.41,
-    "vyloucen": false,
-    "nid": "028017e9-5327-4503-9ac5-820c726ea133"
-   },
-   {
-    "nazev": "Bentsa - stavební spol. s.r.o.",
-    "ico": "07462255",
-    "cena": 289862.26,
-    "vyloucen": false,
-    "nid": "642e819a-ad27-44d4-b4c0-b423dfa77c44"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38418954"
  },
  {
   "id": "rvz:RVZ2600104872",
@@ -33510,6 +33533,132 @@
   "value": 18687000.0
  },
  {
+  "id": "rvz:RVZ2600076359",
+  "source": "isvz",
+  "title": "ZŠ Ohrazenice – oprava sociálního zařízení chlapci",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "D-R 91 spol. s r.o.",
+  "winner_ico": "05939011",
+  "awarded": "2026-05-27",
+  "price_contracted": 279647.12,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45211310"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009380",
+  "bidders": [
+   {
+    "nazev": "IVEXI s.r.o.",
+    "ico": "25298968",
+    "nid": "2bc72786-fdd0-4f4d-b177-3ba697c66ae5",
+    "cena": 295073.08,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hanč CONSTRUCTION s.r.o.",
+    "ico": "23209593",
+    "nid": "f533275a-5818-4d7d-8daf-dcc507722e70",
+    "cena": 881111.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "duvod": "Dodavatel ve své nabídce předložil výkaz výměr vztahující se k jiné zakázce, než která je předmětem této veřejné zakázky. Nabídka tak neobsahuje ocenění požadovaného předmětu plnění, zejména chybí položky týkající se kanalizace, vodovodu, otopných těles, zařizovacích předmětů, obkladů, nátěrů a d…",
+    "odstoupil": true
+   },
+   {
+    "nazev": "BaZ MACH business s.r.o.",
+    "ico": "11698161",
+    "nid": "2a6c097c-6e2c-4c99-b3d7-78bcebd5e01e",
+    "cena": 551483.7,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AKVITSTAV s.r.o.",
+    "ico": "07904967",
+    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
+    "cena": 451848.55,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "D-R 91 spol. s r.o.",
+    "ico": "05939011",
+    "nid": "b77434ef-0ec2-45a1-8999-17bf40988d63",
+    "cena": 279647.12,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IngPro Litoměřice, s.r.o.",
+    "ico": "27301176",
+    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae",
+    "cena": 381706.67,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38146897"
+ },
+ {
+  "id": "rvz:RVZ2600076341",
+  "source": "isvz",
+  "title": "MŠ Gorkého – rozšíření prostoru tříd do ložnic",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "OTISTAV s.r.o.",
+  "winner_ico": "24832898",
+  "awarded": "2026-05-27",
+  "price_contracted": 744444.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009373",
+  "bidders": [
+   {
+    "nazev": "OTISTAV s.r.o.",
+    "ico": "24832898",
+    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
+    "cena": 744444.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Hanč CONSTRUCTION s.r.o.",
+    "ico": "23209593",
+    "nid": "f533275a-5818-4d7d-8daf-dcc507722e70",
+    "cena": 878888.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38144105"
+ },
+ {
   "id": "rvz:RVZ2600289489",
   "source": "isvz",
   "title": "Převzetí a odstranění odpadů a VŽP oprávněnou osobou – 11.DP",
@@ -33686,77 +33835,6 @@
   "value": 3107270.66
  },
  {
-  "id": "rvz:RVZ2600076359",
-  "source": "profil:pardubice",
-  "title": "ZŠ Ohrazenice – oprava sociálního zařízení chlapci",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "D-R 91 spol. s r.o.",
-  "winner_ico": "05939011",
-  "awarded": "2026-05-27",
-  "price_contracted": 279647.12,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45211310"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009380",
-  "bidders": [
-   {
-    "nazev": "BaZ MACH business s.r.o.",
-    "ico": "11698161",
-    "cena": 551483.7,
-    "vyloucen": false,
-    "nid": "2a6c097c-6e2c-4c99-b3d7-78bcebd5e01e"
-   },
-   {
-    "nazev": "Hanč CONSTRUCTION s.r.o.",
-    "ico": "23209593",
-    "cena": 881111.0,
-    "vyloucen": false,
-    "odstoupil": true,
-    "duvod": "Dodavatel ve své nabídce předložil výkaz výměr vztahující se k jiné zakázce, než která je předmětem této veřejné zakázky. Nabídka tak neobsahuje ocenění požadovaného předmětu plnění, zejména chybí položky týkající se kanalizace, vodovodu, otopných těles, zařizovacích předmětů, obkladů, nátěrů a dalš",
-    "nid": "f533275a-5818-4d7d-8daf-dcc507722e70"
-   },
-   {
-    "nazev": "IVEXI s.r.o.",
-    "ico": "25298968",
-    "cena": 295073.08,
-    "vyloucen": false,
-    "nid": "2bc72786-fdd0-4f4d-b177-3ba697c66ae5"
-   },
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": 451848.55,
-    "vyloucen": false,
-    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44"
-   },
-   {
-    "nazev": "IngPro Litoměřice, s.r.o.",
-    "ico": "27301176",
-    "cena": 381706.67,
-    "vyloucen": false,
-    "nid": "59de140c-27d9-4fcb-bc2a-ffdffe378dae"
-   },
-   {
-    "nazev": "D-R 91 spol. s r.o.",
-    "ico": "05939011",
-    "cena": 279647.12,
-    "vyloucen": false,
-    "nid": "b77434ef-0ec2-45a1-8999-17bf40988d63",
-    "vybran": true
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38146897"
- },
- {
   "id": "rvz:RVZ2600076344",
   "source": "profil:pardubice",
   "title": "ZŠ Benešovo nám. – oprava tělocvičny",
@@ -33809,47 +33887,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38147765"
- },
- {
-  "id": "rvz:RVZ2600076341",
-  "source": "profil:pardubice",
-  "title": "MŠ Gorkého – rozšíření prostoru tříd do ložnic",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "OTISTAV s.r.o.",
-  "winner_ico": "24832898",
-  "awarded": "2026-05-27",
-  "price_contracted": 744444.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009373",
-  "bidders": [
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "24832898",
-    "cena": 744444.0,
-    "vyloucen": false,
-    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
-    "vybran": true
-   },
-   {
-    "nazev": "Hanč CONSTRUCTION s.r.o.",
-    "ico": "23209593",
-    "cena": 878888.0,
-    "vyloucen": false,
-    "nid": "f533275a-5818-4d7d-8daf-dcc507722e70"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38144105"
  },
  {
   "id": "rvz:RVZ2600051887",
@@ -49870,6 +49907,77 @@
   ]
  },
  {
+  "id": "rvz:RVZ2500221753",
+  "source": "isvz",
+  "title": "Oprava 6 volných bytových jednotek - II",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "ELITSTAV s.r.o.",
+  "winner_ico": "06552226",
+  "awarded": "2026-03-03",
+  "price_contracted": 2589800.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": 2589800.0,
+  "growth_pct": 0.0,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45211000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00040837",
+  "bidders": [
+   {
+    "nazev": "OTISTAV s.r.o.",
+    "ico": "24832898",
+    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27",
+    "cena": 2998888.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AKVITSTAV s.r.o.",
+    "ico": "07904967",
+    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
+    "cena": 6262259.23,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Kantora s.r.o.",
+    "ico": "21972320",
+    "nid": "cd3dcd52-fe7d-4b25-b230-2e50e94fc612",
+    "cena": 4976893.97,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ELITSTAV s.r.o.",
+    "ico": "06552226",
+    "nid": "74d61f69-01e5-440c-ac4b-c76c129ae473",
+    "cena": 2589800.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bricky s.r.o.",
+    "ico": "09707352",
+    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79",
+    "cena": 9573398.8,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/37027745"
+ },
+ {
   "id": "rvz:RVZ2600065529",
   "source": "isvz",
   "title": "Hutní materiál – Stavební úpravy ČDV Kutná Hora",
@@ -49980,68 +50088,6 @@
   ],
   "value": 5583887.0,
   "registr_url": "https://smlouvy.gov.cz/smlouva/37032393"
- },
- {
-  "id": "rvz:RVZ2500221753",
-  "source": "profil:pardubice",
-  "title": "Oprava 6 volných bytových jednotek - II",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "ELITSTAV s.r.o.",
-  "winner_ico": "06552226",
-  "awarded": "2026-03-03",
-  "price_contracted": 2589800.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45211000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-25-V00040837",
-  "bidders": [
-   {
-    "nazev": "OTISTAV s.r.o.",
-    "ico": "24832898",
-    "cena": 2998888.0,
-    "vyloucen": false,
-    "nid": "a49c02ac-3bc5-48eb-b8fb-e578104c1b27"
-   },
-   {
-    "nazev": "Bricky s.r.o.",
-    "ico": "09707352",
-    "cena": 9573398.8,
-    "vyloucen": false,
-    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79"
-   },
-   {
-    "nazev": "ELITSTAV s.r.o.",
-    "ico": "06552226",
-    "cena": 2589800.0,
-    "vyloucen": false,
-    "nid": "74d61f69-01e5-440c-ac4b-c76c129ae473",
-    "vybran": true
-   },
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": 6262259.23,
-    "vyloucen": false,
-    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44"
-   },
-   {
-    "nazev": "Kantora s.r.o.",
-    "ico": "21972320",
-    "cena": 4976893.97,
-    "vyloucen": false,
-    "nid": "cd3dcd52-fe7d-4b25-b230-2e50e94fc612"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/37027745"
  },
  {
   "id": "rvz:RVZ2500226988",
@@ -50495,6 +50541,41 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/36947669"
  },
  {
+  "id": "rvz:RVZ2600000418",
+  "source": "isvz",
+  "title": "Aquacentrum - oprava filtrace předúpravy vody",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "VODASERVIS s.r.o.",
+  "winner_ico": "26277841",
+  "awarded": "2026-02-24",
+  "price_contracted": 1300000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": 1421848.0,
+  "growth_pct": 9.4,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45453100"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00000161",
+  "bidders": [
+   {
+    "nazev": "VODASERVIS s.r.o.",
+    "ico": "26277841",
+    "nid": "76edbbc0-6870-481b-9cd4-4f0fa5bf4851",
+    "cena": 1300000.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36913225"
+ },
+ {
   "id": "rvz:RVZ2500209839",
   "source": "isvz",
   "title": "Harmonie I - stavební úpravy bytového domu, E. Beneše 1747, Hradec Králové",
@@ -50663,40 +50744,6 @@
    }
   ],
   "value": 53542407.1
- },
- {
-  "id": "rvz:RVZ2600000418",
-  "source": "profil:pardubice",
-  "title": "Aquacentrum - oprava filtrace předúpravy vody",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "VODASERVIS s.r.o.",
-  "winner_ico": "26277841",
-  "awarded": "2026-02-24",
-  "price_contracted": 1300000.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45453100"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00000161",
-  "bidders": [
-   {
-    "nazev": "VODASERVIS s.r.o.",
-    "ico": "26277841",
-    "cena": 1300000.0,
-    "vyloucen": false,
-    "nid": "76edbbc0-6870-481b-9cd4-4f0fa5bf4851",
-    "vybran": true
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36913225"
  },
  {
   "id": "rvz:RVZ2500139950",
@@ -51663,8 +51710,7 @@
   ],
   "slouceno": [
    "profil:kr-kralovehradecky:VZ-12108"
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36819765"
+  ]
  },
  {
   "id": "rvz:RVZ2600064246",
@@ -52130,7 +52176,7 @@
  },
  {
   "id": "rvz:RVZ2600000330",
-  "source": "profil:pardubice",
+  "source": "isvz",
   "title": "Rekonstrukce zastávky MHD – Svítkov park – realizace",
   "authority": "Statutární město Pardubice",
   "authority_ico": "00274046",
@@ -52140,8 +52186,8 @@
   "price_contracted": 731010.51,
   "estimated": false,
   "value": null,
-  "price_paid": null,
-  "growth_pct": null,
+  "price_paid": 731010.51,
+  "growth_pct": 0.0,
   "dist_km": 19,
   "loc_unknown": false,
   "cpv": [
@@ -52152,33 +52198,40 @@
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00000141",
   "bidders": [
    {
-    "nazev": "Bricky s.r.o.",
-    "ico": "09707352",
-    "cena": 1549109.09,
-    "vyloucen": false,
-    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79"
+    "nazev": "BAUSET CZ, a.s.",
+    "ico": "63217139",
+    "nid": "52c1ec7c-344f-4285-b471-b6f768ea23cf",
+    "cena": 878625.83,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
    },
    {
     "nazev": "M - STAV CZ s.r.o.",
     "ico": "27557235",
+    "nid": "ff9ef64c-c68e-4610-af8e-e16e9daad0b9",
     "cena": 1037118.72,
-    "vyloucen": false,
-    "nid": "ff9ef64c-c68e-4610-af8e-e16e9daad0b9"
-   },
-   {
-    "nazev": "BAUSET CZ, a.s.",
-    "ico": "63217139",
-    "cena": 878625.83,
-    "vyloucen": false,
-    "nid": "52c1ec7c-344f-4285-b471-b6f768ea23cf"
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
    },
    {
     "nazev": "MIROS Pardubice a.s.",
     "ico": "27523934",
-    "cena": 731010.51,
-    "vyloucen": false,
     "nid": "0eb470ed-8d7f-4de6-97a2-8ab3f8c813e7",
-    "vybran": true
+    "cena": 731010.51,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bricky s.r.o.",
+    "ico": "09707352",
+    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79",
+    "cena": 1549109.09,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/36735837"
@@ -56484,9 +56537,9 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500132037",
+  "id": "rvz:RVZ2500168237",
   "source": "isvz",
-  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
+  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují - etapa I. - opakované zadávací řízení",
   "authority": "Město Nové Město nad Metují",
   "authority_ico": "00272876",
   "winner": "ŠPELDA s.r.o.",
@@ -56499,23 +56552,19 @@
   "growth_pct": null,
   "dist_km": 31,
   "loc_unknown": false,
-  "cpv": [
-   "45000000",
-   "45233160",
-   "45233100",
-   "77310000",
-   "45112710",
-   "45316100",
-   "45231300",
-   "37535280",
-   "39221260",
-   "45110000",
-   "45311100"
-  ],
+  "cpv": [],
   "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/830876",
   "bidders": [
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
    {
     "nazev": "ŠPELDA s.r.o.",
     "ico": "28800125",
@@ -56523,18 +56572,12 @@
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
-   },
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "vyloucen": false
    }
   ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
-   "rvz:RVZ2500168237"
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
+   "rvz:RVZ2500132037"
+  ]
  },
  {
   "id": "rvz:RVZ2600001925",

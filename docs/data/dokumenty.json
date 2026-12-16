@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-16T18:24:27+00:00",
+  "updated": "2026-12-16T19:47:45+00:00",
   "zd": 710,
   "zpravy": 1637,
-  "novych": 0,
+  "novych": 2,
   "errors": []
  },
  "zd": {
@@ -1712,9 +1712,6 @@
    "hodnota": 8200000.0,
    "misto": "pardubicky kraj"
   },
-  "profil:sken-00269760:P26V00006446": {
-   "nenalezeno": true
-  },
   "profil:sken-27520536:VZ-6494": {
    "nenalezeno": true
   },
@@ -2205,6 +2202,9 @@
   },
   "rvz:RVZ2600306245": {
    "doc_url": "https://nen.nipez.cz/file?id=4857766114"
+  },
+  "profil:pvu:00274933:P26V00007234": {
+   "nenalezeno": true
   }
  },
  "zpravy": {
@@ -3603,9 +3603,6 @@
    "nenalezeno": true
   },
   "rvz:RVZ2600065049": {
-   "nenalezeno": true
-  },
-  "rvz:RVZ2500132037": {
    "nenalezeno": true
   },
   "rvz:RVZ2600001925": {
@@ -7141,13 +7138,16 @@
   "profil:pvu:00235491:P26V00007189": {
    "nenalezeno": true
   },
+  "rvz:RVZ2600300810": {
+   "nenalezeno": true
+  },
   "rvz:RVZ2600300170": {
    "nenalezeno": true
   },
   "rvz:RVZ2600113925": {
    "nenalezeno": true
   },
-  "rvz:RVZ2600300810": {
+  "rvz:RVZ2500168237": {
    "nenalezeno": true
   }
  }

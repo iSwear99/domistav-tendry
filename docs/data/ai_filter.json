@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-16T18:24:39+00:00",
+  "updated": "2026-12-16T19:47:59+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 0,
-  "celkem": 673,
+  "posouzeno_nyni": 3,
+  "celkem": 674,
   "counts": {
-   "ano": 300,
+   "ano": 301,
    "ne": 245,
    "nejisto": 128
   },
@@ -1996,10 +1996,6 @@
    "verdikt": "ano",
    "duvod": "Stavební úpravy školních budov"
   },
-  "profil:sken-00269760:P26V00006446": {
-   "verdikt": "ano",
-   "duvod": "Přístavba hasičské zbrojnice, pozemní stavba"
-  },
   "profil:sken-27520536:VZ-6494": {
    "verdikt": "nejisto",
    "duvod": "Chlazení v nemocnici se stavebními úpravami"
@@ -2652,17 +2648,25 @@
    "verdikt": "nejisto",
    "duvod": "Odvodnění ploch u sportovního areálu, hraničí s kanalizací"
   },
+  "rvz:RVZ2600113957": {
+   "verdikt": "ano",
+   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
   "rvz:RVZ2600306488": {
    "verdikt": "ne",
    "duvod": "Územní studie, nikoli stavební práce"
   },
   "rvz:RVZ2600306245": {
    "verdikt": "ano",
-   "duvod": "Rekonstrukce budov stájí, pozemní stavitelství"
+   "duvod": "Stavební úpravy budovy stájí, pozemní stavitelství"
   },
-  "rvz:RVZ2600113957": {
+  "profil:pvu:00274933:P26V00007234": {
    "verdikt": "ano",
-   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+   "duvod": "Rekonstrukce bytu v budově"
+  },
+  "profil:sken-00269760:P26V00006446": {
+   "verdikt": "ano",
+   "duvod": "Přístavba hasičské zbrojnice, pozemní stavba"
   },
   "profil:kr-kralovehradecky:VZ-13269": {
    "verdikt": "ne",
