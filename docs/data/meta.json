@@ -1,17 +1,17 @@
 {
  "last_isvz": "2026-12-16",
- "updated": "2026-12-16T19:46:56+00:00",
+ "updated": "2026-12-17T14:37:36+00:00",
  "counts": {
-  "total": 8645,
-  "vz": 5344,
-  "vzmr": 3301,
-  "active": 66,
+  "total": 8646,
+  "vz": 5340,
+  "vzmr": 3306,
+  "active": 65,
   "changed": 189,
   "competition": 1637,
-  "previous": 8638
+  "previous": 8645
  },
  "errors": [
-  "profil:nove-mesto-nm: Stažení selhalo: https://www.egordion.cz/nabidkaGORDION/profilNmnm/XMLdataVZ?od=17092026&do=16122026: HTTP Error 429: Too Many Requests",
-  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  "proklik spravazeleznic.cz: <urlopen error timed out>",
+  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>"
  ]
 }

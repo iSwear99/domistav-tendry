@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-16T19:46:56+00:00",
+  "updated": "2026-12-17T14:37:36+00:00",
   "count": 29,
   "vyhra": 13,
   "prohra": 15,
@@ -95,10 +95,10 @@
     "odstoupil": null
    },
    "winner_cena": null,
+   "ceny_kontrola": "2026-12-12",
    "slouceno": [
     "rvz:RVZ2600111940"
-   ],
-   "ceny_kontrola": "2026-12-12"
+   ]
   },
   "profil:sken-00274101:VZ-284": {
    "id": "profil:sken-00274101:VZ-284",
@@ -402,7 +402,7 @@
    "slouceno": [
     "rvz:RVZ2500225520"
    ],
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2600051808": {
    "id": "rvz:RVZ2600051808",
@@ -690,7 +690,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "profil:sken-15062848:VZ-12246": {
    "id": "profil:sken-15062848:VZ-12246",
@@ -916,7 +916,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2500046097": {
    "id": "rvz:RVZ2500046097",
@@ -1056,7 +1056,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2500077446": {
    "id": "rvz:RVZ2500077446",
@@ -1189,7 +1189,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2400148430": {
    "id": "rvz:RVZ2400148430",
@@ -1689,7 +1689,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2600236175": {
    "id": "rvz:RVZ2600236175",
@@ -1773,7 +1773,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2600206545": {
    "id": "rvz:RVZ2600206545",
@@ -2010,7 +2010,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   },
   "rvz:RVZ2600184036": {
    "id": "rvz:RVZ2600184036",
@@ -2102,7 +2102,7 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-11-17"
+   "ceny_kontrola": "2026-12-17"
   }
  }
 }
