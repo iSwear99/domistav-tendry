@@ -1,13 +1,13 @@
 {
  "last_isvz": "2026-12-17",
- "updated": "2026-12-17T16:44:53+00:00",
+ "updated": "2026-12-17T16:54:04+00:00",
  "counts": {
-  "total": 8660,
-  "vz": 5352,
-  "vzmr": 3308,
-  "active": 75,
-  "changed": 191,
-  "competition": 1647,
+  "total": 8646,
+  "vz": 5346,
+  "vzmr": 3300,
+  "active": 65,
+  "changed": 189,
+  "competition": 1637,
   "previous": 8640
  },
  "errors": [
