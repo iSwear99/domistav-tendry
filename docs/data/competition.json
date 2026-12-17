@@ -56537,59 +56537,6 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500132037",
-  "source": "isvz",
-  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
-  "authority": "Město Nové Město nad Metují",
-  "authority_ico": "00272876",
-  "winner": "ŠPELDA s.r.o.",
-  "winner_ico": "28800125",
-  "awarded": "2026-01-05",
-  "price_contracted": 20486869.37,
-  "estimated": false,
-  "value": 25520066.05,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 31,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000",
-   "45233160",
-   "45233100",
-   "77310000",
-   "45112710",
-   "45316100",
-   "45231300",
-   "37535280",
-   "39221260",
-   "45110000",
-   "45311100"
-  ],
-  "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
-  "bidders": [
-   {
-    "nazev": "ŠPELDA s.r.o.",
-    "ico": "28800125",
-    "cena": null,
-    "poradi": 1,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "vyloucen": false
-   }
-  ],
-  "slouceno": [
-   "rvz:RVZ2500168237"
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
- },
- {
   "id": "rvz:RVZ2600001925",
   "source": "isvz",
   "title": "KP02/PP82 - Přivedení surové vody pro potřeby výstavby NJZ EDU - dodatek č. 1",
@@ -56655,6 +56602,59 @@
    }
   ],
   "value": 11000000.0
+ },
+ {
+  "id": "rvz:RVZ2500132037",
+  "source": "isvz",
+  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
+  "authority": "Město Nové Město nad Metují",
+  "authority_ico": "00272876",
+  "winner": "ŠPELDA s.r.o.",
+  "winner_ico": "28800125",
+  "awarded": "2026-01-05",
+  "price_contracted": 20486869.37,
+  "estimated": false,
+  "value": 25520066.05,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 31,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000",
+   "45233160",
+   "45233100",
+   "77310000",
+   "45112710",
+   "45316100",
+   "45231300",
+   "37535280",
+   "39221260",
+   "45110000",
+   "45311100"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
+  "bidders": [
+   {
+    "nazev": "ŠPELDA s.r.o.",
+    "ico": "28800125",
+    "cena": null,
+    "poradi": 1,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
+  "slouceno": [
+   "rvz:RVZ2500168237"
+  ]
  },
  {
   "id": "profil:rychnov-nk:VZ-255",

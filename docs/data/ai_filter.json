@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-17T16:55:18+00:00",
+  "updated": "2026-12-17T18:31:48+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 4,
+  "posouzeno_nyni": 3,
   "celkem": 685,
   "counts": {
    "ano": 303,
@@ -2648,33 +2648,33 @@
    "verdikt": "nejisto",
    "duvod": "Odvodnění ploch u sportovního areálu, hraničí s kanalizací"
   },
+  "rvz:RVZ2600113957": {
+   "verdikt": "ano",
+   "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
   "rvz:RVZ2600306488": {
    "verdikt": "ne",
    "duvod": "Územní studie, nikoli stavební práce"
   },
   "rvz:RVZ2600306245": {
    "verdikt": "ano",
-   "duvod": "Rekonstrukce budov stájí, pozemní stavitelství"
-  },
-  "rvz:RVZ2600113957": {
-   "verdikt": "ano",
-   "duvod": "Novostavba pozemní stavby – útulek a služebna"
-  },
-  "rvz:RVZ2600307009": {
-   "verdikt": "ne",
-   "duvod": "Rekonstrukce ulice – dopravní komunikace, nikoli pozemní stavba"
-  },
-  "rvz:RVZ2600307042": {
-   "verdikt": "ne",
-   "duvod": "Rekonstrukce ulice – dopravní komunikace, nikoli pozemní stavba"
-  },
-  "profil:pvu:26276437:P26V00007249": {
-   "verdikt": "ne",
-   "duvod": "Dobíjecí stanice – technologie a energetické zařízení"
+   "duvod": "Stavební úpravy budovy stájí, pozemní stavitelství"
   },
   "profil:pvu:00274933:P26V00007234": {
    "verdikt": "ano",
-   "duvod": "Rekonstrukce bytu – pozemní stavitelství, rekonstrukce budovy"
+   "duvod": "Rekonstrukce bytu v budově"
+  },
+  "rvz:RVZ2600307009": {
+   "verdikt": "ne",
+   "duvod": "Rekonstrukce ulice – dopravní infrastruktura, ne pozemní stavby"
+  },
+  "rvz:RVZ2600307042": {
+   "verdikt": "ne",
+   "duvod": "Rekonstrukce ulice – komunikace, mimo obor firmy"
+  },
+  "profil:pvu:26276437:P26V00007249": {
+   "verdikt": "ne",
+   "duvod": "Dobíjecí stanice – technologické a energetické zařízení"
   },
   "rvz:RVZ2600306764": {
    "verdikt": "nejisto",

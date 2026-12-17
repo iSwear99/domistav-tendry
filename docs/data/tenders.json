@@ -5677,8 +5677,7 @@
   "no_value": true,
   "expired": true,
   "dist_km": 7,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-vsestary"
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600293543",
@@ -7856,6 +7855,41 @@
   "loc_unknown": true
  },
  {
+  "id": "profil:pvu:60418885:P26V00006402",
+  "source": "profil:pvu:60418885",
+  "title": "Oprava trafostanic - VDJ Mikulovice, ČS Myslibořice a VDJ JnR - Žabík",
+  "authority": "VODOVODY A KANALIZACE",
+  "authority_ico": "60418885",
+  "cpv": [
+   "31100000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-13",
+  "deadline": "2026-10-13T09:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/60418885",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "ZMES, s. r. o.",
+    "ico": "43371833",
+    "cena": 1611801.0,
+    "vyloucen": false
+   }
+  ],
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600288327",
   "source": "isvz",
   "nen_id": "N006/26/V00031992",
@@ -10027,6 +10061,33 @@
   "expired": true,
   "dist_km": 4,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:60418885:P26V00005953",
+  "source": "profil:pvu:60418885",
+  "title": "Rekonstrukce povrchů, kanalizace a vodovodu na ul. Boženy Němcové v Náměšti nad Oslavou – Úsek nad železniční tratí",
+  "authority": "VODOVODY A KANALIZACE",
+  "authority_ico": "60418885",
+  "cpv": [
+   "45200000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-17",
+  "deadline": "2026-10-02T11:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/60418885",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2600245621",
@@ -216644,7 +216705,7 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2026-12-17"
+  "lhuta_kontrola": "2026-12-16"
  },
  {
   "id": "rvz:RVZ2600303064",
@@ -219658,7 +219719,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-17"
+  "lhuta_kontrola": "2026-12-16"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -220984,7 +221045,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-17"
+  "lhuta_kontrola": "2026-12-16"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -223134,7 +223195,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-17",
+  "lhuta_kontrola": "2026-12-16",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
@@ -313439,67 +313500,5 @@
   "dist_km": 34,
   "loc_unknown": false,
   "lhuta_kontrola": "2026-12-17"
- },
- {
-  "id": "profil:pvu:60418885:P26V00006402",
-  "source": "profil:pvu:60418885",
-  "title": "Oprava trafostanic - VDJ Mikulovice, ČS Myslibořice a VDJ JnR - Žabík",
-  "authority": "VODOVODY A KANALIZACE",
-  "authority_ico": "60418885",
-  "cpv": [
-   "31100000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-10-13",
-  "deadline": "2026-10-13T09:00:00",
-  "url": "https://www.vhodne-uverejneni.cz/profil/60418885",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "ZMES, s. r. o.",
-    "ico": "43371833",
-    "cena": 1611801.0,
-    "vyloucen": false
-   }
-  ],
-  "authority_seat": "",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 24,
-  "loc_unknown": false
- },
- {
-  "id": "profil:pvu:60418885:P26V00005953",
-  "source": "profil:pvu:60418885",
-  "title": "Rekonstrukce povrchů, kanalizace a vodovodu na ul. Boženy Němcové v Náměšti nad Oslavou – Úsek nad železniční tratí",
-  "authority": "VODOVODY A KANALIZACE",
-  "authority_ico": "60418885",
-  "cpv": [
-   "45200000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-17",
-  "deadline": "2026-10-02T11:00:00",
-  "url": "https://www.vhodne-uverejneni.cz/profil/60418885",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
  }
 ]
