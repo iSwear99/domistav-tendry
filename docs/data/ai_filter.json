@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated": "2026-12-17T14:41:33+00:00",
+  "updated": "2026-12-17T16:45:04+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 2,
-  "celkem": 676,
+  "posouzeno_nyni": 12,
+  "celkem": 685,
   "counts": {
-   "ano": 301,
+   "ano": 303,
    "ne": 247,
-   "nejisto": 128
+   "nejisto": 135
   },
   "errors": []
  },
@@ -2654,23 +2654,59 @@
   },
   "rvz:RVZ2600306245": {
    "verdikt": "ano",
-   "duvod": "Stavební úpravy budovy stájí, pozemní stavitelství"
-  },
-  "profil:pvu:00274933:P26V00007234": {
-   "verdikt": "ano",
-   "duvod": "Rekonstrukce bytu v budově"
-  },
-  "rvz:RVZ2600307009": {
-   "verdikt": "ne",
-   "duvod": "Rekonstrukce ulice – komunikace, nikoli pozemní stavba"
-  },
-  "rvz:RVZ2600307042": {
-   "verdikt": "ne",
-   "duvod": "Rekonstrukce ulice – dopravní infrastruktura, mimo obor"
+   "duvod": "Rekonstrukce budov stájí, pozemní stavitelství"
   },
   "rvz:RVZ2600113957": {
    "verdikt": "ano",
    "duvod": "Novostavba pozemní stavby – útulek a služebna"
+  },
+  "rvz:RVZ2600307009": {
+   "verdikt": "nejisto",
+   "duvod": "Rekonstrukce ulice, pravděpodobně komunikace; nelze jednoznačně určit"
+  },
+  "rvz:RVZ2600307042": {
+   "verdikt": "nejisto",
+   "duvod": "Rekonstrukce ulice, pravděpodobně komunikace; nejasný rozsah"
+  },
+  "profil:pvu:26276437:P26V00007249": {
+   "verdikt": "ne",
+   "duvod": "Dobíjecí stanice, energetická technologie, nikoliv pozemní stavba"
+  },
+  "rvz:RVZ2600306764": {
+   "verdikt": "nejisto",
+   "duvod": "Rekonstrukce haly, ale drážní areál; chybí údaje"
+  },
+  "rvz:RVZ2600306718": {
+   "verdikt": "nejisto",
+   "duvod": "Převážně dodávka technologie se stavebními úpravami"
+  },
+  "rvz:RVZ2600306733": {
+   "verdikt": "nejisto",
+   "duvod": "Dodávka saunové kabiny, převážně technologie"
+  },
+  "profil:sken-70889546:P26V00000865": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce sociálního zařízení na domově mládeže"
+  },
+  "profil:sken-26001551:VZ-13294": {
+   "verdikt": "nejisto",
+   "duvod": "Modernizace prádelny, CPV značí dodávku vybavení"
+  },
+  "profil:sken-00295451:P26V00007214": {
+   "verdikt": "nejisto",
+   "duvod": "Obytný soubor, možná jen infrastruktura pozemků"
+  },
+  "rvz:RVZ2600306873": {
+   "verdikt": "ano",
+   "duvod": "Stavební úpravy podhledů a osvětlení v nemocnici"
+  },
+  "rvz:RVZ2600305827": {
+   "verdikt": "ne",
+   "duvod": "Stavební příprava dobíjecích stanic, elektroinstalace"
+  },
+  "profil:pvu:00274933:P26V00007234": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce bytu, pozemní stavitelství"
   },
   "profil:sken-00269760:P26V00006446": {
    "verdikt": "ano",
