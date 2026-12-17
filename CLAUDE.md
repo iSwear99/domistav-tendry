@@ -80,7 +80,9 @@ neobsahuje žádná firemní data, proto smí běžet v public GitHub repozitá�
    (XML bez komprese, ~110–150 MB, namespace ISRS/1.2; dump běžícího
    měsíce existuje a denně roste). Vazba dodatku: `navazanyZaznam` =
    idSmlouvy mateřské smlouvy. Modul `fetch_smlouvy.py`, workflow
-   `update-smlouvy.yml` (měsíční cron + týdenní pojistka, self-hosted).
+   `update-smlouvy.yml` (denní cron + hlídka „max 1× za ≥6 dní"; hlídky
+   vyžadují checkout `ref: main`, jinak po čekání ve frontě čtou starý
+   stav; self-hosted).
    **Životní cyklus je PLNĚ AUTOMATICKÝ — žádný ruční krok:** prázdná
    Konkurence ⇒ klidný exit 0; naplněná Konkurence + prázdné
    smlouvy.json ⇒ běh sám provede backfill 13 měsíců; jinak přírůstkově

@@ -31,7 +31,12 @@ jobs:
         # update-data.yml; jen pro tyto kroky, systém se nemění.
         shell: powershell -ExecutionPolicy Bypass -Command ". '{0}'"
     steps:
+      # ref: main — běh čeká ve frontě až 24 h a výchozí checkout bere
+      # commit z doby NAPLÁNOVÁNÍ; hlídka by pak četla starý stav a pustila
+      # běh znovu (17. 12. 2026: druhý sken 10 min po prvním)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       # zaseknutý rebase z dřívějška by blokoval commit — viz update-data.yml
       - name: Úklid gitu

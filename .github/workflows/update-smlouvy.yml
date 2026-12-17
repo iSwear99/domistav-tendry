@@ -2,9 +2,10 @@ name: Update registr smluv
 
 on:
   schedule:
-    - cron: "40 5 7 * *"   # měsíčně 7. den (po publikaci ISVZ i dumpů)
-    - cron: "40 5 * * 1"   # týdenní pojistka: zajistí auto-backfill
-                           # do 7 dnů od naplnění Konkurence + čerstvé dodatky
+    # DENNÍ pokus, hlídka níže pustí běh max. 1× za 6 dní. Týdenní cron
+    # nestačil: fronta drží běh jen 24 h, při vypnutém PC propadl celý
+    # týden (7. a 14. 12. 2026). Čas až po denním běhu dat (6:00/7:00 UTC).
+    - cron: "40 7 * * *"
   workflow_dispatch:        # nouzovka — provoz je plně automatický
 
 permissions:
@@ -26,13 +27,30 @@ jobs:
         # update-data.yml; jen pro tyto kroky, systém se nemění.
         shell: powershell -ExecutionPolicy Bypass -Command ". '{0}'"
     steps:
+      # ref: main — běh čeká ve frontě až 24 h a výchozí checkout bere
+      # commit z doby NAPLÁNOVÁNÍ; hlídka by pak četla starý stav a pustila
+      # běh znovu (17. 12. 2026: druhý sken 10 min po prvním)
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       # zaseknutý rebase z dřívějška by blokoval commit — viz update-data.yml
       - name: Úklid gitu
         run: python scraper/commit_data.py --uklid
 
+      # Přeskočí se jen po čerstvém a BEZCHYBNÉM běhu; chybějící/prázdné
+      # smlouvy.json (auto-backfill) ani ruční spuštění hlídka nebrzdí.
+      - name: Hlídka – max 1× za 6 dní
+        if: github.event_name == 'schedule'
+        run: |
+          $skip = python -X utf8 -c "import json,datetime,os; p='docs/data/smlouvy.json'; m=(json.load(open(p,encoding='utf-8')).get('meta') or {}) if os.path.exists(p) else {}; d=datetime.date.fromisoformat(m.get('updated','2000-01-01')[:10]); print(1 if (datetime.date.today()-d).days<6 and not m.get('errors') else 0)"
+          if ("$skip".Trim() -eq "1") {
+            Write-Host "Registr smluv je cerstvy - koncim."
+            "SKIP=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          }
+
       - name: Run fetch_smlouvy
+        if: env.SKIP != '1'
         env:
           # týž fine-grained PAT (scope gist) jako v UI ⇅ — čtení
           # watchlistu pro párování oblíbených; bez něj se přeskočí
@@ -40,6 +58,7 @@ jobs:
         run: python -X utf8 scraper/fetch_smlouvy.py
 
       - name: Commit smlouvy.json
+        if: env.SKIP != '1'
         run: |
           $d = [DateTime]::UtcNow.ToString("yyyy-MM-dd")
           python -X utf8 scraper/commit_data.py "data: registr smluv $d" docs/data/smlouvy.json
