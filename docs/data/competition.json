@@ -11607,61 +11607,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39567393"
  },
  {
-  "id": "rvz:RVZ2600106793",
-  "source": "isvz",
-  "title": "Terminál A, nám. Jana Pernera – úprava bezbariérovosti – realizace",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "AKVITSTAV s.r.o.",
-  "winner_ico": "07904967",
-  "awarded": "2026-09-14",
-  "price_contracted": 3811432.29,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45233160"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020507",
-  "bidders": [
-   {
-    "nazev": "GRANO Skuteč spol. s r.o.",
-    "ico": "60913088",
-    "nid": "db3400bb-4f0e-402d-b5db-0689bf2036fc",
-    "cena": 4461201.13,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
-    "cena": 3811432.29,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ROJAR s.r.o.",
-    "ico": "02851873",
-    "nid": "f0a189a0-1fb7-4bca-8924-56f0900ad6ed",
-    "cena": 2909947.89,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false,
-    "duvod": "Nabídka neobsahovala úplný oceněný položkový rozpočet v rozsahu výkazu výměr; chyběl zejména oddíl VRN (vedlejší rozpočtové náklady). Dodavatel neprokázal, že tyto náklady byly zahrnuty v původní nabídkové ceně, a nedoložil jejich ocenění bez změny nabídky.",
-    "odstoupil": true
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/39547213"
- },
- {
   "id": "rvz:RVZ2600119045",
   "source": "isvz",
   "title": "PS 0110 – VÚ Brdy Stará kasárna – Oprava elektrorozvodů v objektu MCHC",
@@ -11948,6 +11893,56 @@
     "vyloucen": false
    }
   ]
+ },
+ {
+  "id": "rvz:RVZ2600106793",
+  "source": "profil:pardubice",
+  "title": "Terminál A, nám. Jana Pernera – úprava bezbariérovosti – realizace",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "AKVITSTAV s.r.o.",
+  "winner_ico": "07904967",
+  "awarded": "2026-09-14",
+  "price_contracted": null,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45233160"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020507",
+  "bidders": [
+   {
+    "nazev": "AKVITSTAV s.r.o.",
+    "ico": "07904967",
+    "cena": 3811432.29,
+    "vyloucen": false,
+    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
+    "vybran": true
+   },
+   {
+    "nazev": "GRANO Skuteč spol. s r.o.",
+    "ico": "60913088",
+    "cena": 4461201.13,
+    "vyloucen": false,
+    "nid": "db3400bb-4f0e-402d-b5db-0689bf2036fc"
+   },
+   {
+    "nazev": "ROJAR s.r.o.",
+    "ico": "02851873",
+    "cena": 2909947.89,
+    "vyloucen": false,
+    "odstoupil": true,
+    "duvod": "Nabídka neobsahovala úplný oceněný položkový rozpočet v rozsahu výkazu výměr; chyběl zejména oddíl VRN (vedlejší rozpočtové náklady). Dodavatel neprokázal, že tyto náklady byly zahrnuty v původní nabídkové ceně, a nedoložil jejich ocenění bez změny nabídky.",
+    "nid": "f0a189a0-1fb7-4bca-8924-56f0900ad6ed"
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39547213"
  },
  {
   "id": "profil:sken-00236195:VZ-607",
@@ -33726,67 +33721,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38146897"
  },
  {
-  "id": "rvz:RVZ2600076344",
-  "source": "isvz",
-  "title": "ZŠ Benešovo nám. – oprava tělocvičny",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "MAN podlahy s.r.o.",
-  "winner_ico": "28826302",
-  "awarded": "2026-05-27",
-  "price_contracted": 403252.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009375",
-  "bidders": [
-   {
-    "nazev": "MAN podlahy s.r.o.",
-    "ico": "28826302",
-    "cena": 403252.0,
-    "poradi": null,
-    "vybran": true,
-    "vyloucen": false
-   },
-   {
-    "nazev": "EKOLIK, s.r.o.",
-    "ico": "63217511",
-    "nid": "028017e9-5327-4503-9ac5-820c726ea133",
-    "cena": 447390.0,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "LUKO-STAVBY s.r.o.",
-    "ico": "14394120",
-    "nid": "291bd4c8-e0a8-49a6-92bd-6a469f7e0c27",
-    "cena": 780439.99,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Bricky s.r.o.",
-    "ico": "09707352",
-    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79",
-    "cena": 875400.0,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38147765"
- },
- {
   "id": "rvz:RVZ2600076341",
   "source": "isvz",
   "title": "MŠ Gorkého – rozšíření prostoru tříd do ložnic",
@@ -34005,6 +33939,60 @@
    }
   ],
   "value": 3107270.66
+ },
+ {
+  "id": "rvz:RVZ2600076344",
+  "source": "profil:pardubice",
+  "title": "ZŠ Benešovo nám. – oprava tělocvičny",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "MAN podlahy s.r.o.",
+  "winner_ico": "28826302",
+  "awarded": "2026-05-27",
+  "price_contracted": 403252.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009375",
+  "bidders": [
+   {
+    "nazev": "MAN podlahy s.r.o.",
+    "ico": "28826302",
+    "cena": 403252.0,
+    "vyloucen": false,
+    "vybran": true
+   },
+   {
+    "nazev": "LUKO-STAVBY s.r.o.",
+    "ico": "14394120",
+    "cena": 780439.99,
+    "vyloucen": false,
+    "nid": "291bd4c8-e0a8-49a6-92bd-6a469f7e0c27"
+   },
+   {
+    "nazev": "EKOLIK, s.r.o.",
+    "ico": "63217511",
+    "cena": 447390.0,
+    "vyloucen": false,
+    "nid": "028017e9-5327-4503-9ac5-820c726ea133"
+   },
+   {
+    "nazev": "Bricky s.r.o.",
+    "ico": "09707352",
+    "cena": 875400.0,
+    "vyloucen": false,
+    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79"
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38147765"
  },
  {
   "id": "rvz:RVZ2600051887",
@@ -56655,9 +56643,9 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500168237",
+  "id": "rvz:RVZ2500132037",
   "source": "isvz",
-  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují - etapa I. - opakované zadávací řízení",
+  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
   "authority": "Město Nové Město nad Metují",
   "authority_ico": "00272876",
   "winner": "ŠPELDA s.r.o.",
@@ -56670,19 +56658,23 @@
   "growth_pct": null,
   "dist_km": 31,
   "loc_unknown": false,
-  "cpv": [],
+  "cpv": [
+   "45000000",
+   "45233160",
+   "45233100",
+   "77310000",
+   "45112710",
+   "45316100",
+   "45231300",
+   "37535280",
+   "39221260",
+   "45110000",
+   "45311100"
+  ],
   "kind": "VZ",
-  "kw_match": true,
-  "url": "https://tenderarena.cz/dodavatel/zakazka/830876",
+  "kw_match": false,
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "bidders": [
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
    {
     "nazev": "ŠPELDA s.r.o.",
     "ico": "28800125",
@@ -56690,11 +56682,17 @@
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
+   },
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "vyloucen": false
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
-   "rvz:RVZ2500132037"
+   "rvz:RVZ2500168237"
   ]
  },
  {

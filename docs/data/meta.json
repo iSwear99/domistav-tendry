@@ -1,16 +1,17 @@
 {
- "last_isvz": "2026-12-18",
- "updated": "2026-12-18T13:34:44+00:00",
+ "last_isvz": "2026-12-17",
+ "updated": "2026-12-18T13:38:14+00:00",
  "counts": {
-  "total": 8662,
-  "vz": 5355,
-  "vzmr": 3307,
+  "total": 8661,
+  "vz": 5349,
+  "vzmr": 3312,
   "active": 71,
   "changed": 189,
   "competition": 1639,
   "previous": 8662
  },
  "errors": [
-  "profil:nove-mesto-nm: Stažení selhalo: https://www.egordion.cz/nabidkaGORDION/profilNmnm/XMLdataVZ?od=19092026&do=18122026: HTTP Error 429: Too Many Requests"
+  "proklik spravazeleznic.cz: <urlopen error timed out>",
+  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>"
  ]
 }
