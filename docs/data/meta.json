@@ -1,16 +1,16 @@
 {
- "last_isvz": "2026-12-17",
- "updated": "2026-12-17T18:31:11+00:00",
+ "last_isvz": "2026-12-18",
+ "updated": "2026-12-18T13:34:44+00:00",
  "counts": {
-  "total": 8648,
-  "vz": 5347,
-  "vzmr": 3301,
-  "active": 65,
+  "total": 8662,
+  "vz": 5355,
+  "vzmr": 3307,
+  "active": 71,
   "changed": 189,
-  "competition": 1637,
-  "previous": 8645
+  "competition": 1639,
+  "previous": 8662
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+  "profil:nove-mesto-nm: Stažení selhalo: https://www.egordion.cz/nabidkaGORDION/profilNmnm/XMLdataVZ?od=19092026&do=18122026: HTTP Error 429: Too Many Requests"
  ]
 }

@@ -80,6 +80,30 @@
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/26276437"
  },
  {
+  "id": "rvz:RVZ2600306764",
+  "source": "profil:sken-28196678",
+  "title": "SOKV CBE-Rekonstrukce haly MTZ",
+  "authority": "ČD Cargo, a.s.",
+  "authority_ico": "28196678",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-16",
+  "deadline": "2027-01-19T10:00:00",
+  "url": "https://www.tenderarena.cz/profily/CDCargo",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
   "id": "rvz:RVZ2600302688",
   "source": "isvz",
   "nen_id": "",
@@ -202,6 +226,86 @@
   "expired": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 37,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600306718",
+  "source": "profil:sken-00024007",
+  "title": "Dodávka a montáž kabiny parní sauny, včetně technologie a stavebních úprav",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "cpv": [
+   "45211370"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-16",
+  "deadline": "2027-01-13T12:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600306733",
+  "source": "profil:sken-00024007",
+  "title": "Dodávka a montáž saunové kabiny",
+  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
+  "authority_ico": "00024007",
+  "cpv": [
+   "45211370"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-16",
+  "deadline": "2027-01-13T12:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "profil:sken-70889546:P26V00000865",
+  "source": "profil:sken-70889546",
+  "title": "Rekonstrukce sociálního zařízení na DM SŠŘ Jaroměř II",
+  "authority": "Střední škola řemeslná, Jaroměř, Studničkova 260",
+  "authority_ico": "00087815",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": 14254915.0,
+  "published": "2026-12-17",
+  "deadline": "2027-01-13T10:00:00",
+  "url": "https://zakazky.cenakhk.cz/contract_display_13275.html",
+  "place": "Královéhradecký kraj",
+  "authority_seat": "Studničkova 260 55101 Jaroměř",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": false,
+  "expired": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_136.html",
+  "dist_km": 19,
   "loc_unknown": false
  },
  {
@@ -350,6 +454,61 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:sken-26001551:VZ-13294",
+  "source": "profil:sken-26001551",
+  "title": "Modernizace prádelny Oblastní nemocnice Jičín, a.s. II",
+  "authority": "Oblastní nemocnice Jičín a.s.",
+  "authority_ico": "26001551",
+  "cpv": [
+   "39291000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-09",
+  "deadline": "2027-01-11T10:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_301.html/contract_display_13294.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 38,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html",
+  "url_dead": 1
+ },
+ {
+  "id": "profil:sken-00295451:P26V00007214",
+  "source": "profil:sken-00295451",
+  "title": "Obytný soubor Sněžné pod zemědělským družstvem",
+  "authority": "Městys Sněžné",
+  "authority_ico": "00295451",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-14",
+  "deadline": "2027-01-08T11:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/obytny-soubor-snezne-pod-zemedelskym-druzstvem",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 39,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/00295451"
  },
  {
   "id": "rvz:RVZ2600302147",
@@ -519,6 +678,32 @@
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://ezak.cnb.cz"
+ },
+ {
+  "id": "rvz:RVZ2600306873",
+  "source": "profil:sken-00179906",
+  "title": "FN HRADEC KRÁLOVÉ – B. Č. 17 – PODHLEDY + SVĚTLA – REALIZACE",
+  "authority": "Fakultní nemocnice Hradec Králové",
+  "authority_ico": "00179906",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-17",
+  "deadline": "2027-01-06T10:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilFNHK",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 4,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600303172",
@@ -845,7 +1030,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-17",
+  "nen_detail": "2026-12-18",
   "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
@@ -980,7 +1165,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-17",
+  "nen_detail": "2026-12-18",
   "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
@@ -1030,6 +1215,32 @@
   "clarifications": 0,
   "kind": "VZ",
   "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
+  "id": "rvz:RVZ2600305827",
+  "source": "profil:sken-19517751",
+  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 5 - opakování 2",
+  "authority": "CPI eMobility, a.s.",
+  "authority_ico": "19517751",
+  "cpv": [
+   "45310000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-11",
+  "deadline": "2026-12-28T12:00:00",
+  "url": "https://tenderarena.cz/profily/CPIeMobility",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
   "no_nuts": true,
   "no_value": true,
   "expired": false,
@@ -1453,7 +1664,7 @@
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 45,
   "loc_unknown": false
  },
@@ -1484,7 +1695,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 43,
   "loc_unknown": false
  },
@@ -3079,6 +3290,61 @@
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
   "lhuta_kontrola": "2026-12-06"
+ },
+ {
+  "id": "profil:sken-49534955:VZ-19397",
+  "source": "profil:sken-49534955",
+  "title": "Výmalba objektu Klášter Domova Rožďalovice, poskytovatel sociálních služeb II.",
+  "authority": "Domov Rožďalovice, poskytovatel sociálních služeb",
+  "authority_ico": "49534955",
+  "cpv": [
+   "45442100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-14",
+  "deadline": "2026-12-02T09:00:00",
+  "url": "https://zakazky.kr-stredocesky.cz/profile_display_193.html",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Astena interiér, s.r.o.",
+    "ico": "28849761",
+    "cena": 1450667.19,
+    "vyloucen": false
+   },
+   {
+    "nazev": "David Klement",
+    "ico": "72836733",
+    "cena": 0.0,
+    "vyloucen": true,
+    "duvod": "nepodal nabídku"
+   },
+   {
+    "nazev": "Jiří Chovanec",
+    "ico": "07382847",
+    "cena": 0.0,
+    "vyloucen": true,
+    "duvod": "nepodal nabídku"
+   },
+   {
+    "nazev": "SorTex.tsf, s.r.o.",
+    "ico": "23655089",
+    "cena": 1831669.96,
+    "vyloucen": true,
+    "duvod": "podal neúplnou nebo nepřijatelnou nabídku"
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 45,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600120756",
@@ -6477,10 +6743,18 @@
   "deadline": "2026-10-23T09:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00033305",
   "place": "",
-  "state": "zahájen",
+  "state": "dokončen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "Stafi Pardubice s.r.o.",
+    "ico": "21787662",
+    "cena": 1441572.19,
+    "vyloucen": false
+   }
+  ],
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
@@ -22657,6 +22931,30 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600109410",
+  "source": "profil:sken-00534111",
+  "title": "Rekonštrukcia fasády na objekte NKP Kernov dom",
+  "authority": "AGEL a.s.",
+  "authority_ico": "00534111",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-07-10",
+  "deadline": "2026-07-30T12:00:00",
+  "url": "https://www.tenderarena.cz/profily/AGEL",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
+ },
+ {
   "id": "profil:pvu:00245194:P26V00005051",
   "source": "profil:pvu:00245194",
   "title": "Stavební dozor a BOZP_Přístavba kabin TJ Mokré",
@@ -25642,7 +25940,6 @@
   "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020507",
   "dist_km": 19,
   "loc_unknown": false
  },
@@ -26702,6 +26999,30 @@
   "profile_url": "https://tenderarena.cz/profily/RSD",
   "dist_km": 35,
   "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600101460",
+  "source": "profil:sken-00534111",
+  "title": "Rekonštrukcia evakuačných výťahov - hlavný pavilón pre Fakultná nemocnica AGEL Skalica a.s.",
+  "authority": "AGEL a.s.",
+  "authority_ico": "00534111",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-06-12",
+  "deadline": "2026-07-03T12:00:00",
+  "url": "https://www.tenderarena.cz/profily/AGEL",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
  },
  {
   "id": "profil:sken-70890749:VZ-14243",
@@ -41433,7 +41754,6 @@
   "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009375",
   "dist_km": 19,
   "loc_unknown": false
  },
@@ -44976,6 +45296,62 @@
   "expired": true,
   "dist_km": 42,
   "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2600067814",
+  "source": "profil:sken-00027383",
+  "title": "Rekonstrukce patrových rozvaděčů TP1 - TP4",
+  "authority": "ČESKÁ TELEVIZE",
+  "authority_ico": "00027383",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2026-02-27",
+  "deadline": "2026-03-17T10:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilCt",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "TEMES, spol. s r. o.",
+    "ico": "47239191",
+    "cena": 3411212.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Elektroprof Energo s.r.o.",
+    "ico": "17863155",
+    "cena": 2999152.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Šetři světlem s.r.o.",
+    "ico": "29208041",
+    "cena": 3748731.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Vlček-elektroinstalace s.r.o.",
+    "ico": "08672865",
+    "cena": 5236710.28,
+    "vyloucen": false
+   },
+   {
+    "nazev": "BREMA, spol. s r.o.",
+    "ico": "44264321",
+    "cena": 3776385.45,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2600054099",
@@ -70554,7 +70930,6 @@
   "no_nuts": false,
   "no_value": false,
   "expired": true,
-  "profile_url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "dist_km": 31,
   "loc_unknown": false
  },
@@ -109544,6 +109919,50 @@
   "expired": true,
   "dist_km": 24,
   "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2500162939",
+  "source": "profil:sken-00027383",
+  "title": "Projektový management rekonstrukce a přístavby objektu zpravodajství",
+  "authority": "ČESKÁ TELEVIZE",
+  "authority_ico": "00027383",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2023-09-14",
+  "deadline": "2023-10-17T10:00:00",
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilCt",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "SAFETY PRO s.r.o.",
+    "ico": "28571690",
+    "cena": 16363300.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FETTERS management, s.r.o.",
+    "ico": "01405471",
+    "cena": 19910500.0,
+    "vyloucen": false
+   },
+   {
+    "nazev": "DELTA Group CZ s.r.o.",
+    "ico": "25543717",
+    "cena": 16320400.0,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
  },
  {
   "id": "rvz:RVZ2400131013",
@@ -216705,7 +217124,62 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2026-12-16"
+  "lhuta_kontrola": "2026-12-18"
+ },
+ {
+  "id": "profil:sken-00268097:P26V00000014",
+  "source": "profil:sken-00268097",
+  "title": "Výměna podlahové krytiny v budově MÚ č. p. 1, Přibyslav",
+  "authority": "Město Přibyslav",
+  "authority_ico": "00268097",
+  "cpv": [
+   "45432130"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-16",
+  "deadline": "",
+  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000014",
+  "place": "",
+  "state": "ukončeno (detail profilu)",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "bidders": [
+   {
+    "nazev": "Aleš Ostrejš, Luční 1322, 592 31 Nové Město na Moravě",
+    "ico": "45652392",
+    "cena": 1072425.27,
+    "vyloucen": false,
+    "odstoupil": true
+   },
+   {
+    "nazev": "TRITON HB spol.s.r.o., Bělohradská 37, 580 01 Havlíčkův Brod",
+    "ico": "25277685",
+    "cena": 1151196.91,
+    "vyloucen": false
+   },
+   {
+    "nazev": "TSM Design s.r.o., Srnská 46, 539 01 Hlinsko",
+    "ico": "06544754",
+    "cena": 1377710.33,
+    "vyloucen": false
+   },
+   {
+    "nazev": "STINTER CZ s.r.o., Kameničky 36, 539 41 Kameničky",
+    "ico": "25959506",
+    "cena": 1956770.39,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
+  "dist_km": 34,
+  "loc_unknown": false,
+  "lhuta_kontrola": "2026-12-17"
  },
  {
   "id": "rvz:RVZ2600303064",
@@ -219719,7 +220193,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-16"
+  "lhuta_kontrola": "2026-12-18"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -221045,7 +221519,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-16"
+  "lhuta_kontrola": "2026-12-18"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -223195,7 +223669,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-16",
+  "lhuta_kontrola": "2026-12-18",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
@@ -313032,473 +313506,5 @@
   "loc_unknown": true,
   "auto_expired": "2026-07-31",
   "no_activity": true
- },
- {
-  "id": "rvz:RVZ2600306764",
-  "source": "profil:sken-28196678",
-  "title": "SOKV CBE-Rekonstrukce haly MTZ",
-  "authority": "ČD Cargo, a.s.",
-  "authority_ico": "28196678",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-16",
-  "deadline": "2027-01-19T10:00:00",
-  "url": "https://www.tenderarena.cz/profily/CDCargo",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2600306718",
-  "source": "profil:sken-00024007",
-  "title": "Dodávka a montáž kabiny parní sauny, včetně technologie a stavebních úprav",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "cpv": [
-   "45211370"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-16",
-  "deadline": "2027-01-13T12:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2600306733",
-  "source": "profil:sken-00024007",
-  "title": "Dodávka a montáž saunové kabiny",
-  "authority": "Státní léčebné lázně Janské Lázně, státní podnik",
-  "authority_ico": "00024007",
-  "cpv": [
-   "45211370"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-16",
-  "deadline": "2027-01-13T12:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilSLLJanskeLazne",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "profil:sken-70889546:P26V00000865",
-  "source": "profil:sken-70889546",
-  "title": "Rekonstrukce sociálního zařízení na DM SŠŘ Jaroměř II",
-  "authority": "Střední škola řemeslná, Jaroměř, Studničkova 260",
-  "authority_ico": "00087815",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": 14254915.0,
-  "published": "2026-12-17",
-  "deadline": "2027-01-13T10:00:00",
-  "url": "https://zakazky.cenakhk.cz/contract_display_13275.html",
-  "place": "Královéhradecký kraj",
-  "authority_seat": "Studničkova 260 55101 Jaroměř",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_136.html",
-  "dist_km": 19,
-  "loc_unknown": false
- },
- {
-  "id": "profil:sken-26001551:VZ-13294",
-  "source": "profil:sken-26001551",
-  "title": "Modernizace prádelny Oblastní nemocnice Jičín, a.s. II",
-  "authority": "Oblastní nemocnice Jičín a.s.",
-  "authority_ico": "26001551",
-  "cpv": [
-   "39291000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-09",
-  "deadline": "2027-01-11T10:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_301.html/contract_display_13294.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 38,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html"
- },
- {
-  "id": "profil:sken-00295451:P26V00007214",
-  "source": "profil:sken-00295451",
-  "title": "Obytný soubor Sněžné pod zemědělským družstvem",
-  "authority": "Městys Sněžné",
-  "authority_ico": "00295451",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-14",
-  "deadline": "2027-01-08T11:00:00",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/obytny-soubor-snezne-pod-zemedelskym-druzstvem",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 39,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/00295451"
- },
- {
-  "id": "rvz:RVZ2600306873",
-  "source": "profil:sken-00179906",
-  "title": "FN HRADEC KRÁLOVÉ – B. Č. 17 – PODHLEDY + SVĚTLA – REALIZACE",
-  "authority": "Fakultní nemocnice Hradec Králové",
-  "authority_ico": "00179906",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-17",
-  "deadline": "2027-01-06T10:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilFNHK",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 4,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600305827",
-  "source": "profil:sken-19517751",
-  "title": "Stavební příprava pro dobíjecí stanice AC a DC - zakázka DNS 5 - opakování 2",
-  "authority": "CPI eMobility, a.s.",
-  "authority_ico": "19517751",
-  "cpv": [
-   "45310000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-11",
-  "deadline": "2026-12-28T12:00:00",
-  "url": "https://tenderarena.cz/profily/CPIeMobility",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": false,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "profil:sken-49534955:VZ-19397",
-  "source": "profil:sken-49534955",
-  "title": "Výmalba objektu Klášter Domova Rožďalovice, poskytovatel sociálních služeb II.",
-  "authority": "Domov Rožďalovice, poskytovatel sociálních služeb",
-  "authority_ico": "49534955",
-  "cpv": [
-   "45442100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-14",
-  "deadline": "2026-12-02T09:00:00",
-  "url": "https://zakazky.kr-stredocesky.cz/profile_display_193.html",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "Astena interiér, s.r.o.",
-    "ico": "28849761",
-    "cena": 1450667.19,
-    "vyloucen": false
-   },
-   {
-    "nazev": "David Klement",
-    "ico": "72836733",
-    "cena": 0.0,
-    "vyloucen": true,
-    "duvod": "nepodal nabídku"
-   },
-   {
-    "nazev": "Jiří Chovanec",
-    "ico": "07382847",
-    "cena": 0.0,
-    "vyloucen": true,
-    "duvod": "nepodal nabídku"
-   },
-   {
-    "nazev": "SorTex.tsf, s.r.o.",
-    "ico": "23655089",
-    "cena": 1831669.96,
-    "vyloucen": true,
-    "duvod": "podal neúplnou nebo nepřijatelnou nabídku"
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 45,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600109410",
-  "source": "profil:sken-00534111",
-  "title": "Rekonštrukcia fasády na objekte NKP Kernov dom",
-  "authority": "AGEL a.s.",
-  "authority_ico": "00534111",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-07-10",
-  "deadline": "2026-07-30T12:00:00",
-  "url": "https://www.tenderarena.cz/profily/AGEL",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2600101460",
-  "source": "profil:sken-00534111",
-  "title": "Rekonštrukcia evakuačných výťahov - hlavný pavilón pre Fakultná nemocnica AGEL Skalica a.s.",
-  "authority": "AGEL a.s.",
-  "authority_ico": "00534111",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-06-12",
-  "deadline": "2026-07-03T12:00:00",
-  "url": "https://www.tenderarena.cz/profily/AGEL",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2600067814",
-  "source": "profil:sken-00027383",
-  "title": "Rekonstrukce patrových rozvaděčů TP1 - TP4",
-  "authority": "ČESKÁ TELEVIZE",
-  "authority_ico": "00027383",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2026-02-27",
-  "deadline": "2026-03-17T10:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilCt",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "TEMES, spol. s r. o.",
-    "ico": "47239191",
-    "cena": 3411212.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Elektroprof Energo s.r.o.",
-    "ico": "17863155",
-    "cena": 2999152.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Šetři světlem s.r.o.",
-    "ico": "29208041",
-    "cena": 3748731.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Vlček-elektroinstalace s.r.o.",
-    "ico": "08672865",
-    "cena": 5236710.28,
-    "vyloucen": false
-   },
-   {
-    "nazev": "BREMA, spol. s r.o.",
-    "ico": "44264321",
-    "cena": 3776385.45,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "rvz:RVZ2500162939",
-  "source": "profil:sken-00027383",
-  "title": "Projektový management rekonstrukce a přístavby objektu zpravodajství",
-  "authority": "ČESKÁ TELEVIZE",
-  "authority_ico": "00027383",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2023-09-14",
-  "deadline": "2023-10-17T10:00:00",
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilCt",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "SAFETY PRO s.r.o.",
-    "ico": "28571690",
-    "cena": 16363300.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "FETTERS management, s.r.o.",
-    "ico": "01405471",
-    "cena": 19910500.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "DELTA Group CZ s.r.o.",
-    "ico": "25543717",
-    "cena": 16320400.0,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": null,
-  "loc_unknown": true
- },
- {
-  "id": "profil:sken-00268097:P26V00000014",
-  "source": "profil:sken-00268097",
-  "title": "Výměna podlahové krytiny v budově MÚ č. p. 1, Přibyslav",
-  "authority": "Město Přibyslav",
-  "authority_ico": "00268097",
-  "cpv": [
-   "45432130"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-12-16",
-  "deadline": "",
-  "url": "https://www.e-zakazky.cz/profil-zadavatele/59ec320c-c525-4155-9262-a65c6e323951/zakazka/P26V00000014",
-  "place": "",
-  "state": "ukončeno (detail profilu)",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "bidders": [
-   {
-    "nazev": "Aleš Ostrejš, Luční 1322, 592 31 Nové Město na Moravě",
-    "ico": "45652392",
-    "cena": 1072425.27,
-    "vyloucen": false,
-    "odstoupil": true
-   },
-   {
-    "nazev": "TRITON HB spol.s.r.o., Bělohradská 37, 580 01 Havlíčkův Brod",
-    "ico": "25277685",
-    "cena": 1151196.91,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TSM Design s.r.o., Srnská 46, 539 01 Hlinsko",
-    "ico": "06544754",
-    "cena": 1377710.33,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STINTER CZ s.r.o., Kameničky 36, 539 41 Kameničky",
-    "ico": "25959506",
-    "cena": 1956770.39,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/59ec320c-c525-4155-9262-a65c6e323951",
-  "dist_km": 34,
-  "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-17"
  }
 ]

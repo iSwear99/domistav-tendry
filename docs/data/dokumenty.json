@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-17T18:31:17+00:00",
-  "zd": 713,
-  "zpravy": 1637,
-  "novych": 2,
+  "updated": "2026-12-18T13:35:36+00:00",
+  "zd": 721,
+  "zpravy": 1639,
+  "novych": 1,
   "errors": []
  },
  "zd": {
@@ -2213,6 +2213,32 @@
    "doc_url": "https://api.tenderarena.cz/ta/profil/stahovani-dokumentu/dokument/6817081"
   },
   "profil:pvu:26276437:P26V00007249": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600306764": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600306718": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600306733": {
+   "nenalezeno": true
+  },
+  "profil:sken-70889546:P26V00000865": {
+   "doc_url": "https://zakazky.cenakhk.cz/contract_display_13275.html?open=doc_zad",
+   "hodnota": 14254915.0,
+   "misto": "mista plneni je ing. milos tichy, zastupce reditele, e-mail:tichy@ssrjaromer.cz, tel: +420 702 114 862."
+  },
+  "profil:sken-26001551:VZ-13294": {
+   "nenalezeno": true
+  },
+  "profil:sken-00295451:P26V00007214": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600306873": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600305827": {
    "nenalezeno": true
   }
  },
@@ -7156,7 +7182,13 @@
   "rvz:RVZ2600113925": {
    "nenalezeno": true
   },
-  "rvz:RVZ2500132037": {
+  "rvz:RVZ2600285068": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600291301": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2500168237": {
    "nenalezeno": true
   }
  }
