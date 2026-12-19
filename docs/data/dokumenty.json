@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-18T13:39:20+00:00",
-  "zd": 721,
+  "updated": "2026-12-19T13:00:47+00:00",
+  "zd": 722,
   "zpravy": 1639,
-  "novych": 1,
+  "novych": 0,
   "errors": []
  },
  "zd": {
@@ -2239,6 +2239,9 @@
    "nenalezeno": true
   },
   "rvz:RVZ2600305827": {
+   "nenalezeno": true
+  },
+  "profil:pvu:00270741:P26V00007292": {
    "nenalezeno": true
   }
  },

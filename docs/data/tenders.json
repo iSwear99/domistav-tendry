@@ -309,6 +309,34 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:00270741:P26V00007292",
+  "source": "profil:pvu:00270741",
+  "title": "ZŠ Proseč – pavilon odborných učeben: Vestavba do podkroví",
+  "authority": "Město Proseč",
+  "authority_ico": "00270741",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-18",
+  "deadline": "2027-01-13T08:30:00",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/zs-prosec-pavilon-odbornych-uceben-vestavba-do-podkrovi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 50,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/00270741"
+ },
+ {
   "id": "rvz:RVZ2600298598",
   "source": "isvz",
   "nen_id": "",
@@ -337,11 +365,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600306488",
@@ -451,11 +480,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "profil:sken-26001551:VZ-13294",
@@ -479,11 +509,12 @@
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 38,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_301.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "profil:sken-00295451:P26V00007214",
@@ -1032,7 +1063,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-18",
+  "nen_detail": "2026-12-19",
   "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
@@ -1166,9 +1197,7 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2026-12-18",
-  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
+  "loc_unknown": false
  },
  {
   "id": "profil:trutnov:VZ-1871",
@@ -1434,11 +1463,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600299350",
@@ -1554,11 +1584,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 37,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "rvz:RVZ2600305063",
@@ -5234,6 +5265,33 @@
   "no_value": true,
   "expired": true,
   "dist_km": 24,
+  "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:00238988:P26V00007300",
+  "source": "profil:pvu:00238988",
+  "title": "Výstavba fotovoltaické elektrárny v obci Běrunice – ZŠ a OÚ",
+  "authority": "Obec Běrunice",
+  "authority_ico": "00238988",
+  "cpv": [
+   "09332000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-18",
+  "deadline": "2026-11-09T10:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/00238988",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 30,
   "loc_unknown": false
  },
  {

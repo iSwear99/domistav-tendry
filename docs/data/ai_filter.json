@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-12-18T13:39:32+00:00",
+  "updated": "2026-12-19T13:01:03+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 0,
-  "celkem": 685,
+  "posouzeno_nyni": 1,
+  "celkem": 686,
   "counts": {
-   "ano": 303,
+   "ano": 304,
    "ne": 249,
    "nejisto": 133
   },
@@ -2703,6 +2703,10 @@
   "rvz:RVZ2600305827": {
    "verdikt": "ne",
    "duvod": "Stavební příprava dobíjecích stanic, elektroinstalace"
+  },
+  "profil:pvu:00270741:P26V00007292": {
+   "verdikt": "ano",
+   "duvod": "Vestavba do podkroví školy – pozemní stavitelství"
   },
   "rvz:RVZ2600113957": {
    "verdikt": "ano",

@@ -1,14 +1,14 @@
 {
  "last_isvz": "2026-12-17",
- "updated": "2026-12-18T13:38:14+00:00",
+ "updated": "2026-12-19T13:00:42+00:00",
  "counts": {
-  "total": 8661,
+  "total": 8663,
   "vz": 5349,
-  "vzmr": 3312,
-  "active": 71,
+  "vzmr": 3314,
+  "active": 67,
   "changed": 189,
   "competition": 1639,
-  "previous": 8662
+  "previous": 8661
  },
  "errors": [
   "proklik spravazeleznic.cz: <urlopen error timed out>",
