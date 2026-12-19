@@ -711,12 +711,12 @@
  },
  {
   "id": "rvz:RVZ2600112031",
-  "source": "profil:hradec-kralove",
+  "source": "isvz",
   "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – gastrotechnologie",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
   "winner": "Zich a spol., s.r.o.",
-  "winner_ico": "25267027",
+  "winner_ico": "",
   "awarded": "2026-11-25",
   "price_contracted": 12485800.0,
   "estimated": false,
@@ -730,15 +730,19 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "url": "https://tenderarena.cz/dodavatel/zakazka/904352",
   "bidders": [
    {
     "nazev": "Zich a spol., s.r.o.",
     "ico": "25267027",
+    "nid": "b4cd609b-0c47-4049-af70-a84b8edad79f",
     "cena": 12485800.0,
+    "poradi": null,
+    "vybran": true,
     "vyloucen": false
    }
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40485050"
  },
  {
   "id": "rvz:RVZ2600296645",
@@ -3464,6 +3468,48 @@
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00036221"
  },
  {
+  "id": "rvz:RVZ2600117842",
+  "source": "isvz",
+  "title": "Výstavba MŠ Podzámčí II v Hradci Králové  – TDS + BOZP",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "SAFETY PRO s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-11-03",
+  "price_contracted": 1648000.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/908985",
+  "bidders": [
+   {
+    "nazev": "SAFETY PRO s.r.o.",
+    "ico": "28571690",
+    "nid": "5c6ed481-8cbd-4987-aca8-b63498c8a8b8",
+    "cena": 1648000.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "IRBOS s.r.o.",
+    "ico": "25933094",
+    "nid": "149de725-e9cd-43bd-99cc-6aed9614ca95",
+    "cena": 1680000.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40204777"
+ },
+ {
   "id": "rvz:RVZ2600290190",
   "source": "isvz",
   "title": "NS 184100 - VZ 115 - Oprava CAP6",
@@ -3563,41 +3609,6 @@
     "cena": null,
     "poradi": 1,
     "vybran": true,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "rvz:RVZ2600117842",
-  "source": "profil:hradec-kralove",
-  "title": "Výstavba MŠ Podzámčí II v Hradci Králové  – TDS + BOZP",
-  "authority": "Statutární město Hradec Králové",
-  "authority_ico": "00268810",
-  "winner": "SAFETY PRO s.r.o.",
-  "winner_ico": "28571690",
-  "awarded": "2026-11-03",
-  "price_contracted": 1648000.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 4,
-  "loc_unknown": false,
-  "cpv": [],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/hradeckralove",
-  "bidders": [
-   {
-    "nazev": "SAFETY PRO s.r.o.",
-    "ico": "28571690",
-    "cena": 1648000.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "IRBOS s.r.o.",
-    "ico": "25933094",
-    "cena": 1680000.0,
     "vyloucen": false
    }
   ]
@@ -11607,6 +11618,61 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/39567393"
  },
  {
+  "id": "rvz:RVZ2600106793",
+  "source": "isvz",
+  "title": "Terminál A, nám. Jana Pernera – úprava bezbariérovosti – realizace",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "AKVITSTAV s.r.o.",
+  "winner_ico": "07904967",
+  "awarded": "2026-09-14",
+  "price_contracted": 3811432.29,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45233160"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020507",
+  "bidders": [
+   {
+    "nazev": "GRANO Skuteč spol. s r.o.",
+    "ico": "60913088",
+    "nid": "db3400bb-4f0e-402d-b5db-0689bf2036fc",
+    "cena": 4461201.13,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "AKVITSTAV s.r.o.",
+    "ico": "07904967",
+    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
+    "cena": 3811432.29,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ROJAR s.r.o.",
+    "ico": "02851873",
+    "nid": "f0a189a0-1fb7-4bca-8924-56f0900ad6ed",
+    "cena": 2909947.89,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false,
+    "duvod": "Nabídka neobsahovala úplný oceněný položkový rozpočet v rozsahu výkazu výměr; chyběl zejména oddíl VRN (vedlejší rozpočtové náklady). Dodavatel neprokázal, že tyto náklady byly zahrnuty v původní nabídkové ceně, a nedoložil jejich ocenění bez změny nabídky.",
+    "odstoupil": true
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/39547213"
+ },
+ {
   "id": "rvz:RVZ2600119045",
   "source": "isvz",
   "title": "PS 0110 – VÚ Brdy Stará kasárna – Oprava elektrorozvodů v objektu MCHC",
@@ -11893,56 +11959,6 @@
     "vyloucen": false
    }
   ]
- },
- {
-  "id": "rvz:RVZ2600106793",
-  "source": "profil:pardubice",
-  "title": "Terminál A, nám. Jana Pernera – úprava bezbariérovosti – realizace",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "AKVITSTAV s.r.o.",
-  "winner_ico": "07904967",
-  "awarded": "2026-09-14",
-  "price_contracted": null,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45233160"
-  ],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00020507",
-  "bidders": [
-   {
-    "nazev": "AKVITSTAV s.r.o.",
-    "ico": "07904967",
-    "cena": 3811432.29,
-    "vyloucen": false,
-    "nid": "8fa05d0f-9a74-4f2b-87c4-9f58245bdd44",
-    "vybran": true
-   },
-   {
-    "nazev": "GRANO Skuteč spol. s r.o.",
-    "ico": "60913088",
-    "cena": 4461201.13,
-    "vyloucen": false,
-    "nid": "db3400bb-4f0e-402d-b5db-0689bf2036fc"
-   },
-   {
-    "nazev": "ROJAR s.r.o.",
-    "ico": "02851873",
-    "cena": 2909947.89,
-    "vyloucen": false,
-    "odstoupil": true,
-    "duvod": "Nabídka neobsahovala úplný oceněný položkový rozpočet v rozsahu výkazu výměr; chyběl zejména oddíl VRN (vedlejší rozpočtové náklady). Dodavatel neprokázal, že tyto náklady byly zahrnuty v původní nabídkové ceně, a nedoložil jejich ocenění bez změny nabídky.",
-    "nid": "f0a189a0-1fb7-4bca-8924-56f0900ad6ed"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/39547213"
  },
  {
   "id": "profil:sken-00236195:VZ-607",
@@ -32336,6 +32352,65 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600069670",
+  "source": "isvz",
+  "title": "Rekonstrukce větrání sociálních zařízení ZŠ Bezručova",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "FleetCom s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-06-02",
+  "price_contracted": 1324776.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": 1324776.0,
+  "growth_pct": 0.0,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/870472",
+  "bidders": [
+   {
+    "nazev": "EVOSTA s.r.o.",
+    "ico": "03054225",
+    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Ing. Pavel Češka",
+    "ico": "63090422",
+    "nid": "464da423-8567-446e-9818-e3c9023c4be1",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "FleetCom s.r.o.",
+    "ico": "29135389",
+    "nid": "dfb6203b-0bb0-4ceb-aad8-a529adb7637f",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "KASTT, spol. s r.o.",
+    "ico": "13583948",
+    "nid": "0f51eca3-9104-45c6-aa5e-c2afe4466e68",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600100021",
   "source": "isvz",
   "title": "KAPLE LORETA - SANACE SKALNÍHO SVAHU",
@@ -32701,58 +32776,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38237679"
- },
- {
-  "id": "rvz:RVZ2600069670",
-  "source": "profil:hradec-kralove",
-  "title": "Rekonstrukce větrání sociálních zařízení ZŠ Bezručova",
-  "authority": "Statutární město Hradec Králové",
-  "authority_ico": "00268810",
-  "winner": "FleetCom s.r.o.",
-  "winner_ico": "29135389",
-  "awarded": "2026-06-02",
-  "price_contracted": 1324776.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 4,
-  "loc_unknown": false,
-  "cpv": [],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/hradeckralove",
-  "bidders": [
-   {
-    "nazev": "EVOSTA s.r.o.",
-    "ico": "03054225",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "81bc35fd-51af-4102-9ed5-1b564781938e"
-   },
-   {
-    "nazev": "Ing. Pavel Češka",
-    "ico": "63090422",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "464da423-8567-446e-9818-e3c9023c4be1"
-   },
-   {
-    "nazev": "FleetCom s.r.o.",
-    "ico": "29135389",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "dfb6203b-0bb0-4ceb-aad8-a529adb7637f",
-    "vybran": true
-   },
-   {
-    "nazev": "KASTT, spol. s r.o.",
-    "ico": "13583948",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "0f51eca3-9104-45c6-aa5e-c2afe4466e68"
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2600069699",
@@ -33721,6 +33744,67 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38146897"
  },
  {
+  "id": "rvz:RVZ2600076344",
+  "source": "isvz",
+  "title": "ZŠ Benešovo nám. – oprava tělocvičny",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "MAN podlahy s.r.o.",
+  "winner_ico": "28826302",
+  "awarded": "2026-05-27",
+  "price_contracted": 403252.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009375",
+  "bidders": [
+   {
+    "nazev": "MAN podlahy s.r.o.",
+    "ico": "28826302",
+    "cena": 403252.0,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "EKOLIK, s.r.o.",
+    "ico": "63217511",
+    "nid": "028017e9-5327-4503-9ac5-820c726ea133",
+    "cena": 447390.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "LUKO-STAVBY s.r.o.",
+    "ico": "14394120",
+    "nid": "291bd4c8-e0a8-49a6-92bd-6a469f7e0c27",
+    "cena": 780439.99,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Bricky s.r.o.",
+    "ico": "09707352",
+    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79",
+    "cena": 875400.0,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/38147765"
+ },
+ {
   "id": "rvz:RVZ2600076341",
   "source": "isvz",
   "title": "MŠ Gorkého – rozšíření prostoru tříd do ložnic",
@@ -33939,60 +34023,6 @@
    }
   ],
   "value": 3107270.66
- },
- {
-  "id": "rvz:RVZ2600076344",
-  "source": "profil:pardubice",
-  "title": "ZŠ Benešovo nám. – oprava tělocvičny",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "winner": "MAN podlahy s.r.o.",
-  "winner_ico": "28826302",
-  "awarded": "2026-05-27",
-  "price_contracted": 403252.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00009375",
-  "bidders": [
-   {
-    "nazev": "MAN podlahy s.r.o.",
-    "ico": "28826302",
-    "cena": 403252.0,
-    "vyloucen": false,
-    "vybran": true
-   },
-   {
-    "nazev": "LUKO-STAVBY s.r.o.",
-    "ico": "14394120",
-    "cena": 780439.99,
-    "vyloucen": false,
-    "nid": "291bd4c8-e0a8-49a6-92bd-6a469f7e0c27"
-   },
-   {
-    "nazev": "EKOLIK, s.r.o.",
-    "ico": "63217511",
-    "cena": 447390.0,
-    "vyloucen": false,
-    "nid": "028017e9-5327-4503-9ac5-820c726ea133"
-   },
-   {
-    "nazev": "Bricky s.r.o.",
-    "ico": "09707352",
-    "cena": 875400.0,
-    "vyloucen": false,
-    "nid": "4cda0a97-736b-4c61-8737-4e8139efcb79"
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38147765"
  },
  {
   "id": "rvz:RVZ2600051887",
@@ -35137,6 +35167,56 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600072721",
+  "source": "isvz",
+  "title": "Modernizace osvětlení areálu Farářství pozemního hokeje – Hradec Králové",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "Abatec CZ, s.r.o.",
+  "winner_ico": "",
+  "awarded": "2026-05-21",
+  "price_contracted": 1763560.0,
+  "estimated": false,
+  "value": null,
+  "price_paid": 1756254.0,
+  "growth_pct": -0.4,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZ",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/874165",
+  "bidders": [
+   {
+    "nazev": "EXX s.r.o.",
+    "ico": "63984261",
+    "nid": "b8e6b9e9-561b-483c-b97b-c6c608b2a8b2",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Abatec CZ, s.r.o.",
+    "ico": "25522884",
+    "nid": "3973df4c-d6f2-4b85-b698-8d8a474b4980",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "MATSON.CZ s.r.o.",
+    "ico": "22547550",
+    "nid": "9d7045a5-73fe-41ea-9ca5-3fed7712b945",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600109458",
   "source": "isvz",
   "title": "Rekonstrukce LC Perkmistr, LS Choceň",
@@ -35168,51 +35248,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/38066333"
- },
- {
-  "id": "rvz:RVZ2600072721",
-  "source": "profil:hradec-kralove",
-  "title": "Modernizace osvětlení areálu Farářství pozemního hokeje – Hradec Králové",
-  "authority": "Statutární město Hradec Králové",
-  "authority_ico": "00268810",
-  "winner": "Abatec CZ, s.r.o.",
-  "winner_ico": "25522884",
-  "awarded": "2026-05-21",
-  "price_contracted": 1756254.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 4,
-  "loc_unknown": false,
-  "cpv": [],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://www.tenderarena.cz/profily/hradeckralove",
-  "bidders": [
-   {
-    "nazev": "EXX s.r.o.",
-    "ico": "63984261",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "b8e6b9e9-561b-483c-b97b-c6c608b2a8b2"
-   },
-   {
-    "nazev": "Abatec CZ, s.r.o.",
-    "ico": "25522884",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "3973df4c-d6f2-4b85-b698-8d8a474b4980",
-    "vybran": true
-   },
-   {
-    "nazev": "MATSON.CZ s.r.o.",
-    "ico": "22547550",
-    "cena": null,
-    "vyloucen": false,
-    "nid": "9d7045a5-73fe-41ea-9ca5-3fed7712b945"
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2500227932",
@@ -56690,10 +56725,10 @@
     "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
    "rvz:RVZ2500168237"
-  ]
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
  },
  {
   "id": "rvz:RVZ2600001925",

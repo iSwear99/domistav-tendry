@@ -1,17 +1,17 @@
 {
- "last_isvz": "2026-12-17",
- "updated": "2026-12-19T13:00:42+00:00",
+ "last_isvz": "2026-12-19",
+ "updated": "2026-12-19T15:45:19+00:00",
  "counts": {
-  "total": 8663,
-  "vz": 5349,
-  "vzmr": 3314,
-  "active": 67,
+  "total": 8664,
+  "vz": 5355,
+  "vzmr": 3309,
+  "active": 71,
   "changed": 189,
   "competition": 1639,
   "previous": 8661
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>"
+  "profil:hradec-kralove: Stažení selhalo: https://www.tenderarena.cz/profily/hradeckralove/XMLdataVZ?od=20092026&do=19122026: HTTP Error 429: Too Many Requests",
+  "profil:horice: Stažení selhalo: https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0000671/XMLdataVZ?od=20092026&do=19122026: HTTP Error 429: Too Many Requests"
  ]
 }
