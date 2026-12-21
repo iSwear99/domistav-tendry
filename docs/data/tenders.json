@@ -52,6 +52,67 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:kr-pardubicky:VZ-6453",
+  "source": "profil:kr-pardubicky",
+  "title": "Energetické úspory metodou EPC  ve vybraných objektech  Nemocnice Pardubice a Nemocnice Chrudim",
+  "authority": "Pardubický kraj",
+  "authority_ico": "70892822",
+  "cpv": [
+   "71314000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-09-29",
+  "deadline": "2027-01-29T10:00:00",
+  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6453.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
+ },
+ {
+  "id": "rvz:RVZ2600298598",
+  "source": "isvz",
+  "nen_id": "",
+  "title": "Výstavba objektu učeben školy - Truhlářská ul., Hradec Králové - bourací a stavební práce",
+  "authority": "Královéhradecký kraj",
+  "authority_ico": "70889546",
+  "cpv": [
+   "45000000",
+   "45214200",
+   "45110000"
+  ],
+  "nuts": [
+   "CZ052"
+  ],
+  "value": 127742000.0,
+  "published": "2026-11-10",
+  "deadline": "2027-01-27T09:00:00",
+  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13272.html",
+  "place": "Ul. Truhlářská 462, Hradec Králové, pozemky st. p.č. 1727, p.č. 352/1, 352/9, 352/12, 361/1 v katastrálním území Pouchov",
+  "authority_seat": "",
+  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
+  "dist_km": 4,
+  "loc_unknown": false
+ },
+ {
   "id": "profil:pvu:26276437:P26V00007249",
   "source": "profil:pvu:26276437",
   "title": "Dobíjecí stanice pro elektrobusy Kroměřížských technických služeb, s.r.o.",
@@ -335,40 +396,6 @@
   "dist_km": 50,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/00270741"
- },
- {
-  "id": "rvz:RVZ2600298598",
-  "source": "isvz",
-  "nen_id": "",
-  "title": "Výstavba objektu učeben školy - Truhlářská ul., Hradec Králové - bourací a stavební práce",
-  "authority": "Královéhradecký kraj",
-  "authority_ico": "70889546",
-  "cpv": [
-   "45000000",
-   "45214200",
-   "45110000"
-  ],
-  "nuts": [
-   "CZ052"
-  ],
-  "value": 127742000.0,
-  "published": "2026-11-10",
-  "deadline": "2027-01-12T09:00:00",
-  "url": "https://zakazky.cenakhk.cz/profile_display_2.html/contract_display_13272.html",
-  "place": "Ul. Truhlářská 462, Hradec Králové, pozemky st. p.č. 1727, p.č. 352/1, 352/9, 352/12, 361/1 v katastrálním území Pouchov",
-  "authority_seat": "",
-  "authority_profile": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": false,
-  "expired": false,
-  "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "dist_km": 4,
-  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600306488",
@@ -1059,7 +1086,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-20",
+  "nen_detail": "2026-12-21",
   "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
@@ -1170,6 +1197,33 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:kr-pardubicky:VZ-6519",
+  "source": "profil:kr-pardubicky",
+  "title": "Gymnázium Vysoké Mýto – rekonstrukce střechy",
+  "authority": "Pardubický kraj",
+  "authority_ico": "70892822",
+  "cpv": [
+   "45453000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-12",
+  "deadline": "2026-12-31T10:00:00",
+  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6519.html",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 39,
+  "loc_unknown": false,
+  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
+ },
+ {
   "id": "rvz:RVZ2600304744",
   "source": "profil:pardubice",
   "title": "Rámcová smlouva o dílo - plynařské práce",
@@ -1194,7 +1248,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-20",
+  "nen_detail": "2026-12-21",
   "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
@@ -1341,33 +1395,6 @@
   "expired": false,
   "dist_km": 39,
   "loc_unknown": false
- },
- {
-  "id": "profil:kr-pardubicky:VZ-6519",
-  "source": "profil:kr-pardubicky",
-  "title": "Gymnázium Vysoké Mýto – rekonstrukce střechy",
-  "authority": "Pardubický kraj",
-  "authority_ico": "70892822",
-  "cpv": [
-   "45453000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-12",
-  "deadline": "2026-12-23T10:00:00",
-  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6519.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 39,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600301157",
@@ -1523,33 +1550,6 @@
   "expired": false,
   "dist_km": 39,
   "loc_unknown": false
- },
- {
-  "id": "profil:kr-pardubicky:VZ-6453",
-  "source": "profil:kr-pardubicky",
-  "title": "Energetické úspory metodou EPC  ve vybraných objektech  Nemocnice Pardubice a Nemocnice Chrudim",
-  "authority": "Pardubický kraj",
-  "authority_ico": "70892822",
-  "cpv": [
-   "71314000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-09-29",
-  "deadline": "2026-12-22T09:00:00",
-  "url": "https://zakazky.pardubickykraj.cz/profile_display_2.html/contract_display_6453.html",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "kw_match": true,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": false,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html"
  },
  {
   "id": "rvz:RVZ2600290461",
@@ -3292,35 +3292,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:pvu:00415227:P26V00006889",
-  "source": "profil:pvu:00415227",
-  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "42416130"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-18",
-  "deadline": "2026-12-03",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
- },
- {
   "id": "profil:sken-49534955:VZ-19397",
   "source": "profil:sken-49534955",
   "title": "Výmalba objektu Klášter Domova Rožďalovice, poskytovatel sociálních služeb II.",
@@ -4109,35 +4080,6 @@
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/brano-a-s"
- },
- {
-  "id": "profil:pvu:00415227:P26V00006777",
-  "source": "profil:pvu:00415227",
-  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-09",
-  "deadline": "2026-11-23",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-06"
  },
  {
   "id": "profil:kr-pardubicky:VZ-6516",
@@ -8339,10 +8281,30 @@
   "deadline": "2026-10-13T09:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031902",
   "place": "",
-  "state": "zahájen",
+  "state": "dokončen",
   "site_visit": "",
   "clarifications": 0,
   "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "MIROS Pardubice a.s.",
+    "ico": "27523934",
+    "cena": 1570740.93,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SMOLA HK a.s.",
+    "ico": "09137912",
+    "cena": 1628249.82,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ROJAR s.r.o.",
+    "ico": "02851873",
+    "cena": 1391170.18,
+    "vyloucen": false
+   }
+  ],
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
@@ -40988,7 +40950,6 @@
   "no_nuts": false,
   "no_value": true,
   "expired": true,
-  "profile_url": "https://www.tenderarena.cz/profily/LazneBohdanec",
   "dist_km": 15,
   "loc_unknown": false
  },
@@ -70986,7 +70947,6 @@
   "no_nuts": false,
   "no_value": false,
   "expired": true,
-  "profile_url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "dist_km": 31,
   "loc_unknown": false
  },
@@ -217898,6 +217858,35 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:00415227:P26V00006889",
+  "source": "profil:pvu:00415227",
+  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "42416130"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-18",
+  "deadline": "2026-12-03",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-21"
+ },
+ {
   "id": "profil:pvu:24272523:P26V00006885",
   "source": "profil:pvu:24272523",
   "title": "Stavební úpravy - revitalizace",
@@ -218348,6 +218337,35 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:00415227:P26V00006777",
+  "source": "profil:pvu:00415227",
+  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-09",
+  "deadline": "2026-11-23",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-21"
  },
  {
   "id": "rvz:RVZ2600301090",
@@ -228772,30 +228790,6 @@
   "loc_unknown": false
  },
  {
-  "id": "rvz:RVZ2500226136",
-  "source": "profil:lazne-bohdanec",
-  "title": "Demolice mostu a výstavba nové lávky přes Opatovický kanál",
-  "authority": "Město Lázně Bohdaneč",
-  "authority_ico": "00273350",
-  "cpv": [],
-  "nuts": [],
-  "value": null,
-  "published": "2025-12-15",
-  "deadline": "",
-  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
-  "place": "",
-  "state": "ukončeno plnění",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 15,
-  "loc_unknown": false
- },
- {
   "id": "rvz:RVZ2500226320",
   "source": "profil:skutec",
   "title": "Rozšíření zpevněné plochy u SeniorCentra ve Skutči",
@@ -228845,6 +228839,30 @@
   "no_value": true,
   "expired": true,
   "dist_km": 43,
+  "loc_unknown": false
+ },
+ {
+  "id": "rvz:RVZ2500226136",
+  "source": "profil:lazne-bohdanec",
+  "title": "Demolice mostu a výstavba nové lávky přes Opatovický kanál",
+  "authority": "Město Lázně Bohdaneč",
+  "authority_ico": "00273350",
+  "cpv": [],
+  "nuts": [],
+  "value": null,
+  "published": "2025-12-15",
+  "deadline": "",
+  "url": "https://www.tenderarena.cz/profily/LazneBohdanec",
+  "place": "",
+  "state": "ukončeno plnění",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 15,
   "loc_unknown": false
  },
  {

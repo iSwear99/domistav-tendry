@@ -1,14 +1,17 @@
 {
- "last_isvz": "2026-12-20",
- "updated": "2026-12-20T14:24:06+00:00",
+ "last_isvz": "2026-12-21",
+ "updated": "2026-12-21T16:32:41+00:00",
  "counts": {
   "total": 8664,
   "vz": 5355,
   "vzmr": 3309,
   "active": 71,
   "changed": 189,
-  "competition": 1639,
+  "competition": 1641,
   "previous": 8664
  },
- "errors": []
+ "errors": [
+  "profil:nove-mesto-nm: Stažení selhalo: https://www.egordion.cz/nabidkaGORDION/profilNmnm/XMLdataVZ?od=22092026&do=21122026: HTTP Error 429: Too Many Requests",
+  "profil:lazne-bohdanec: Stažení selhalo: https://www.tenderarena.cz/profily/LazneBohdanec/XMLdataVZ?od=22092026&do=21122026: HTTP Error 429: Too Many Requests"
+ ]
 }

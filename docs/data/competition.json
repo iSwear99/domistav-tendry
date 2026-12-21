@@ -1,5 +1,49 @@
 [
  {
+  "id": "rvz:RVZ2600288147",
+  "source": "profil:pardubice",
+  "title": "Rekonstrukce zastávky MHD – Jesničánky točna, směr do centra",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "winner": "MIROS Pardubice a.s.",
+  "winner_ico": "27523934",
+  "awarded": "2026-12-21",
+  "price_contracted": 1570740.93,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "cpv": [
+   "45233100"
+  ],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031902",
+  "bidders": [
+   {
+    "nazev": "MIROS Pardubice a.s.",
+    "ico": "27523934",
+    "cena": 1570740.93,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SMOLA HK a.s.",
+    "ico": "09137912",
+    "cena": 1628249.82,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ROJAR s.r.o.",
+    "ico": "02851873",
+    "cena": 1391170.18,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40906351"
+ },
+ {
   "id": "rvz:RVZ2600300810",
   "source": "profil:pardubice",
   "title": "Aquacentrum – oprava rozvaděče – havárie",
@@ -356,6 +400,56 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40640406"
+ },
+ {
+  "id": "rvz:RVZ2600098105",
+  "source": "profil:nachod",
+  "title": "Informační centrum, mini ZOO v oboře „Zámecký kopec“ v Náchodě",
+  "authority": "Město Náchod",
+  "authority_ico": "00272868",
+  "winner": "CE -  ING s.r.o.",
+  "winner_ico": "04475631",
+  "awarded": "2026-12-02",
+  "price_contracted": 29566593.31,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 37,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00016501",
+  "bidders": [
+   {
+    "nazev": "CE -  ING s.r.o.",
+    "ico": "04475631",
+    "cena": 29566593.31,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Průmstav Náchod s.r.o.",
+    "ico": "25275062",
+    "cena": 30866627.09,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Stavrecon Pardubice s.r.o.",
+    "ico": "05925801",
+    "cena": 32309384.9,
+    "vyloucen": false
+   },
+   {
+    "nazev": "Alprim CZ s.r.o.",
+    "ico": "28811470",
+    "cena": 31922744.1,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40730974"
  },
  {
   "id": "profil:kr-kralovehradecky:VZ-13149",
@@ -56660,9 +56754,9 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500132037",
+  "id": "rvz:RVZ2500168237",
   "source": "isvz",
-  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
+  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují - etapa I. - opakované zadávací řízení",
   "authority": "Město Nové Město nad Metují",
   "authority_ico": "00272876",
   "winner": "ŠPELDA s.r.o.",
@@ -56675,23 +56769,19 @@
   "growth_pct": null,
   "dist_km": 31,
   "loc_unknown": false,
-  "cpv": [
-   "45000000",
-   "45233160",
-   "45233100",
-   "77310000",
-   "45112710",
-   "45316100",
-   "45231300",
-   "37535280",
-   "39221260",
-   "45110000",
-   "45311100"
-  ],
+  "cpv": [],
   "kind": "VZ",
-  "kw_match": false,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
+  "kw_match": true,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/830876",
   "bidders": [
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   },
    {
     "nazev": "ŠPELDA s.r.o.",
     "ico": "28800125",
@@ -56699,18 +56789,12 @@
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
-   },
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "vyloucen": false
    }
   ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
-   "rvz:RVZ2500168237"
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
+   "rvz:RVZ2500132037"
+  ]
  },
  {
   "id": "rvz:RVZ2600001925",
