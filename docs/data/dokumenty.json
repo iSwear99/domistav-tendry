@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-21T16:33:26+00:00",
+  "updated": "2026-12-21T16:40:40+00:00",
   "zd": 722,
   "zpravy": 1641,
   "novych": 1,
@@ -7185,6 +7185,9 @@
   "rvz:RVZ2600113925": {
    "nenalezeno": true
   },
+  "rvz:RVZ2500132037": {
+   "nenalezeno": true
+  },
   "rvz:RVZ2600285068": {
    "nenalezeno": true
   },
@@ -7197,9 +7200,6 @@
   "rvz:RVZ2600098105": {
    "doc_url": "https://nen.nipez.cz/file?id=4863375775&amp;amp;typ=.pdf&amp;amp;velikost=259772B",
    "cena": 29566593.31
-  },
-  "rvz:RVZ2500168237": {
-   "nenalezeno": true
   }
  }
 }

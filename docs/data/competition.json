@@ -56754,9 +56754,9 @@
   ]
  },
  {
-  "id": "rvz:RVZ2500168237",
+  "id": "rvz:RVZ2500132037",
   "source": "isvz",
-  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují - etapa I. - opakované zadávací řízení",
+  "title": "Revitalizace parku Jiráskovy sady Nové Město nad Metují – etapa I. – opakované zadávací řízení",
   "authority": "Město Nové Město nad Metují",
   "authority_ico": "00272876",
   "winner": "ŠPELDA s.r.o.",
@@ -56769,19 +56769,23 @@
   "growth_pct": null,
   "dist_km": 31,
   "loc_unknown": false,
-  "cpv": [],
+  "cpv": [
+   "45000000",
+   "45233160",
+   "45233100",
+   "77310000",
+   "45112710",
+   "45316100",
+   "45231300",
+   "37535280",
+   "39221260",
+   "45110000",
+   "45311100"
+  ],
   "kind": "VZ",
-  "kw_match": true,
-  "url": "https://tenderarena.cz/dodavatel/zakazka/830876",
+  "kw_match": false,
+  "url": "https://www.egordion.cz/nabidkaGORDION/profilNmnm",
   "bidders": [
-   {
-    "nazev": "KVIS Pardubice a.s.",
-    "ico": "46506934",
-    "cena": null,
-    "poradi": null,
-    "vybran": false,
-    "vyloucen": false
-   },
    {
     "nazev": "ŠPELDA s.r.o.",
     "ico": "28800125",
@@ -56789,12 +56793,18 @@
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
+   },
+   {
+    "nazev": "KVIS Pardubice a.s.",
+    "ico": "46506934",
+    "cena": null,
+    "vyloucen": false
    }
   ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289",
   "slouceno": [
-   "rvz:RVZ2500132037"
-  ]
+   "rvz:RVZ2500168237"
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/36275289"
  },
  {
   "id": "rvz:RVZ2600001925",
