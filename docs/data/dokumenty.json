@@ -1,9 +1,9 @@
 {
  "meta": {
-  "updated": "2026-12-21T16:40:40+00:00",
-  "zd": 722,
+  "updated": "2026-12-22T14:52:35+00:00",
+  "zd": 725,
   "zpravy": 1641,
-  "novych": 1,
+  "novych": 2,
   "errors": []
  },
  "zd": {
@@ -2242,6 +2242,15 @@
    "nenalezeno": true
   },
   "profil:pvu:00270741:P26V00007292": {
+   "nenalezeno": true
+  },
+  "rvz:RVZ2600307706": {
+   "doc_url": "https://nen.nipez.cz/file?id=4864113743&amp;amp;typ=.pdf&amp;amp;velikost=538981B"
+  },
+  "rvz:RVZ2600307680": {
+   "doc_url": "https://nen.nipez.cz/file?id=4863781121&amp;amp;typ=.pdf&amp;amp;velikost=480176B"
+  },
+  "profil:pvu:44568657:P26V00007322": {
    "nenalezeno": true
   }
  },

@@ -107,11 +107,68 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
+ },
+ {
+  "id": "rvz:RVZ2600307706",
+  "source": "profil:jaromer",
+  "title": "Vojenská nemocnice – oprava krovu, komínů a střešní krytiny",
+  "authority": "Město Jaroměř",
+  "authority_ico": "00272728",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": 92177309.0,
+  "published": "2026-12-22",
+  "deadline": "2027-01-26T08:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027153",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "nen_detail": "2026-12-22",
+  "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalé vojenské nemocnice, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova vojenské nemocnice s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. V rámci plnění nebude realizována oprava střechy severního křídla budovy. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
+ },
+ {
+  "id": "rvz:RVZ2600307680",
+  "source": "profil:jaromer",
+  "title": "Jezdecká kasárna – oprava krovu, komínů a střešní krytiny",
+  "authority": "Město Jaroměř",
+  "authority_ico": "00272728",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": 119214716.0,
+  "published": "2026-12-21",
+  "deadline": "2027-01-26T08:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027152",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "kw_match": false,
+  "no_nuts": false,
+  "no_value": false,
+  "expired": false,
+  "dist_km": 19,
+  "loc_unknown": false,
+  "nen_detail": "2026-12-22",
+  "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalých jezdeckých kasáren, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova kasáren s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace.  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
  },
  {
   "id": "profil:pvu:26276437:P26V00007249",
@@ -399,6 +456,34 @@
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/00270741"
  },
  {
+  "id": "profil:pvu:44568657:P26V00007322",
+  "source": "profil:pvu:44568657",
+  "title": "Výstavba 3 chat – KEMP KRISTÝNA",
+  "authority": "Kristýna a.s.",
+  "authority_ico": "44568657",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-21",
+  "deadline": "2027-01-11T15:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/vystavba-3-chat-kemp-kristyna",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": null,
+  "loc_unknown": true,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/kristyna-a-s"
+ },
+ {
   "id": "rvz:RVZ2600306488",
   "source": "profil:hradec-kralove",
   "title": "Územní studie - US 08 Letištní bulvár – Věkoše – 1. část U Vrtule",
@@ -506,11 +591,12 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
  },
  {
   "id": "profil:sken-26001551:VZ-13294",
@@ -1088,7 +1174,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-21",
+  "nen_detail": "2026-12-22",
   "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
@@ -1250,7 +1336,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-21",
+  "nen_detail": "2026-12-22",
   "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
@@ -1490,11 +1576,39 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
-  "url_dead": 1
+  "url_dead": 2,
+  "link_dead": true
+ },
+ {
+  "id": "profil:pvu:00280551:P26V00007327",
+  "source": "profil:pvu:00280551",
+  "title": "Stavební úpravy sociálního zařízení a zázemí a vestavba OPG, zdr. středisko Lipovec",
+  "authority": "Obec Lipovec",
+  "authority_ico": "00280551",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-22",
+  "deadline": "2026-12-22T09:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/00280551",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 36,
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600299350",
@@ -1583,7 +1697,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": false,
-  "expired": false,
+  "expired": true,
   "dist_km": 37,
   "loc_unknown": false,
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
@@ -1611,7 +1725,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true
  },
@@ -1664,7 +1778,7 @@
   "kw_match": false,
   "no_nuts": true,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": null,
   "loc_unknown": true,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/sprava-ucelovych-zarizeni-prispevkova-organizace"
@@ -3297,6 +3411,35 @@
   "loc_unknown": false
  },
  {
+  "id": "profil:pvu:00415227:P26V00006889",
+  "source": "profil:pvu:00415227",
+  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "42416130"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-18",
+  "deadline": "2026-12-03",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-21"
+ },
+ {
   "id": "profil:sken-49534955:VZ-19397",
   "source": "profil:sken-49534955",
   "title": "Výmalba objektu Klášter Domova Rožďalovice, poskytovatel sociálních služeb II.",
@@ -4087,6 +4230,35 @@
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/brano-a-s"
  },
  {
+  "id": "profil:pvu:00415227:P26V00006777",
+  "source": "profil:pvu:00415227",
+  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
+  "authority": "Stavební bytové družstvo Havířov",
+  "authority_ico": "00415227",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-11-09",
+  "deadline": "2026-11-23",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 42,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
+  "lhuta_kontrola": "2026-12-21"
+ },
+ {
   "id": "profil:kr-pardubicky:VZ-6516",
   "source": "profil:kr-pardubicky",
   "title": "Dodávka a montáž klimatizačních jednotek v objektu A Krajského úřadu Pardubického kraje",
@@ -4306,6 +4478,33 @@
   "dist_km": 39,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/00271071"
+ },
+ {
+  "id": "profil:pvu:45978751:P26V00007334",
+  "source": "profil:pvu:45978751",
+  "title": "ZÁZEMÍ SPORTOVIŠTĚ TJ SOKOL DOHALICE – KABINY, p.č. 281/25, k.ú. DOHALICE II.",
+  "authority": "TJ Sokol Dohalice",
+  "authority_ico": "45978751",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-22",
+  "deadline": "2026-11-18T13:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/tj-sokol-dohalice",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 11,
+  "loc_unknown": false
  },
  {
   "id": "profil:pvu:00276472:P26V00007084",
@@ -5153,6 +5352,33 @@
   "profile_url": "https://zakazky.pardubickykraj.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false
+ },
+ {
+  "id": "profil:pvu:44568657:P26V00006336",
+  "source": "profil:pvu:44568657",
+  "title": "Výstavba 9 chatek – KEMP KRISTÝNA",
+  "authority": "Kristýna a.s.",
+  "authority_ico": "44568657",
+  "cpv": [
+   "45000000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-08",
+  "deadline": "2026-11-09T12:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/profil/kristyna-a-s",
+  "place": "",
+  "state": "zrušen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": false,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": true,
+  "dist_km": null,
+  "loc_unknown": true
  },
  {
   "id": "profil:pvu:48169188:P26V00006245",
@@ -216195,7 +216421,7 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2026-12-20"
+  "lhuta_kontrola": "2026-12-22"
  },
  {
   "id": "profil:sken-00268097:P26V00000014",
@@ -216854,35 +217080,6 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:pvu:00415227:P26V00006889",
-  "source": "profil:pvu:00415227",
-  "title": "Rekonstrukce výtahu bytového domu  na ulici Kosmonautů 1233/43, Havířov-Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "42416130"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-18",
-  "deadline": "2026-12-03",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/rekonstrukce-vytahu-bytoveho-domu-na-ulici-kosmonautu-1233-43-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": true,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-21"
- },
- {
   "id": "rvz:RVZ2600300026",
   "source": "isvz",
   "nen_id": "N006/26/V00037634",
@@ -217291,35 +217488,6 @@
   "expired": true,
   "dist_km": 36,
   "loc_unknown": false
- },
- {
-  "id": "profil:pvu:00415227:P26V00006777",
-  "source": "profil:pvu:00415227",
-  "title": "Výměna ležatých rozvodů vody bytového domu na ulici Junácká 2-18, Havířov–Podlesí",
-  "authority": "Stavební bytové družstvo Havířov",
-  "authority_ico": "00415227",
-  "cpv": [
-   "45000000"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-11-09",
-  "deadline": "2026-11-23",
-  "url": "https://www.vhodne-uverejneni.cz/zakazka/vymena-lezatych-rozvodu-vody-bytoveho-domu-na-ulici-junacka-2-18-havirov-podlesi",
-  "place": "",
-  "state": "zahájen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZ",
-  "authority_seat": "",
-  "kw_match": false,
-  "no_nuts": true,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 42,
-  "loc_unknown": false,
-  "profile_url": "https://www.vhodne-uverejneni.cz/profil/stavebni-bytove-druzstvo-havirov",
-  "lhuta_kontrola": "2026-12-21"
  },
  {
   "id": "rvz:RVZ2600298202",
@@ -219290,7 +219458,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-20"
+  "lhuta_kontrola": "2026-12-22"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -220584,7 +220752,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-20"
+  "lhuta_kontrola": "2026-12-22"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -222734,7 +222902,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-20",
+  "lhuta_kontrola": "2026-12-22",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
