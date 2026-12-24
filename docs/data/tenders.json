@@ -111,7 +111,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 3,
+  "url_dead": 4,
   "link_dead": true
  },
  {
@@ -139,7 +139,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-23",
+  "nen_detail": "2026-12-24",
   "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalé vojenské nemocnice, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova vojenské nemocnice s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. V rámci plnění nebude realizována oprava střechy severního křídla budovy. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
  },
  {
@@ -167,8 +167,36 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-23",
+  "nen_detail": "2026-12-24",
   "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalých jezdeckých kasáren, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova kasáren s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace.  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
+ },
+ {
+  "id": "profil:pvu:75061074:P26V00007351",
+  "source": "profil:pvu:75061074",
+  "title": "Zajištění ubytovacích, stravovacích a dalších služeb – adaptační kurzy 2027 - část 1 - Adaptační kurzy Třemošnice, Chvaletice, Chrudim",
+  "authority": "Centrum celoživotního vzdělávání - zařízení pro další vzdělávání pedagogických pracovníků Pardubického kraje",
+  "authority_ico": "75061074",
+  "cpv": [
+   "55100000"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-12-23",
+  "deadline": "2027-01-21T11:00:00",
+  "url": "https://www.vhodne-uverejneni.cz/zakazka/zajisteni-ubytovacich-stravovacich-a-dalsich-sluzeb-adaptacni-kurzy-2027-cast-1-adaptacni-kurzy-tremosnice-chvaletice-chrudim",
+  "place": "",
+  "state": "zahájen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZ",
+  "authority_seat": "",
+  "kw_match": true,
+  "no_nuts": true,
+  "no_value": true,
+  "expired": false,
+  "dist_km": 28,
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/centrum-celozivotniho-vzdelavani-zarizeni-pro-dalsi-vzdelavani-pedagogickych-pracovniku-pardubickeho-kraje"
  },
  {
   "id": "profil:pvu:26276437:P26V00007249",
@@ -595,7 +623,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 3,
+  "url_dead": 4,
   "link_dead": true
  },
  {
@@ -1201,7 +1229,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-23",
+  "nen_detail": "2026-12-24",
   "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
  },
  {
@@ -1335,7 +1363,9 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "nen_detail": "2026-12-24",
+  "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
   "id": "profil:trutnov:VZ-1871",
@@ -1509,7 +1539,7 @@
   "kw_match": false,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 21,
   "loc_unknown": false
  },
@@ -1542,7 +1572,7 @@
   "kw_match": true,
   "no_nuts": false,
   "no_value": true,
-  "expired": false,
+  "expired": true,
   "dist_km": 22,
   "loc_unknown": false
  },
@@ -19096,10 +19126,10 @@
   "loc_unknown": false
  },
  {
-  "id": "profil:sken-75061074:P26V00006151",
-  "source": "profil:sken-75061074",
+  "id": "profil:pvu:75061074:P26V00006151",
+  "source": "profil:pvu:75061074",
   "title": "Zajištění ubytovacích, stravovacích a dalších služeb – adaptační kurzy 2026 – Třemošnice",
-  "authority": "Centrum celoživotního vzdělávání-zařízení pro další vzdělávání pedagogických pracovníků Pardubického kraje",
+  "authority": "Centrum celoživotního vzdělávání - zařízení pro další vzdělávání pedagogických pracovníků Pardubického kraje",
   "authority_ico": "75061074",
   "cpv": [
    "55110000"
@@ -19122,12 +19152,14 @@
     "vyloucen": false
    }
   ],
+  "authority_seat": "",
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
   "expired": true,
   "dist_km": 39,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/centrum-celozivotniho-vzdelavani-zarizeni-pro-dalsi-vzdelavani-pedagogickych-pracovniku-pardubickeho-kraje"
  },
  {
   "id": "profil:pvu:70806268:P26V00005409",
@@ -20512,10 +20544,10 @@
   ]
  },
  {
-  "id": "profil:sken-75061074:P26V00006149",
-  "source": "profil:sken-75061074",
+  "id": "profil:pvu:75061074:P26V00006149",
+  "source": "profil:pvu:75061074",
   "title": "Zajištění ubytovacích, stravovacích a dalších služeb – adaptační kurzy 2026 – Chvaletice, Chrudim",
-  "authority": "Centrum celoživotního vzdělávání-zařízení pro další vzdělávání pedagogických pracovníků Pardubického kraje",
+  "authority": "Centrum celoživotního vzdělávání - zařízení pro další vzdělávání pedagogických pracovníků Pardubického kraje",
   "authority_ico": "75061074",
   "cpv": [
    "55110000"
@@ -20538,12 +20570,14 @@
     "vyloucen": false
    }
   ],
+  "authority_seat": "",
   "kw_match": true,
   "no_nuts": true,
   "no_value": true,
   "expired": true,
   "dist_km": 28,
-  "loc_unknown": false
+  "loc_unknown": false,
+  "profile_url": "https://www.vhodne-uverejneni.cz/profil/centrum-celozivotniho-vzdelavani-zarizeni-pro-dalsi-vzdelavani-pedagogickych-pracovniku-pardubickeho-kraje"
  },
  {
   "id": "profil:pvu:00636495:P26V00005280",
@@ -216419,7 +216453,7 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2026-12-22"
+  "lhuta_kontrola": "2026-12-24"
  },
  {
   "id": "profil:sken-00268097:P26V00000014",
@@ -219456,7 +219490,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-22"
+  "lhuta_kontrola": "2026-12-24"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -220750,7 +220784,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-22"
+  "lhuta_kontrola": "2026-12-24"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -222900,7 +222934,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-22",
+  "lhuta_kontrola": "2026-12-24",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {

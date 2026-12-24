@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-23T14:39:35+00:00",
-  "zd": 725,
+  "updated": "2026-12-24T14:39:10+00:00",
+  "zd": 726,
   "zpravy": 1641,
   "novych": 0,
   "errors": []
@@ -2251,6 +2251,9 @@
    "doc_url": "https://nen.nipez.cz/file?id=4863781121&amp;amp;typ=.pdf&amp;amp;velikost=480176B"
   },
   "profil:pvu:44568657:P26V00007322": {
+   "nenalezeno": true
+  },
+  "profil:pvu:75061074:P26V00007351": {
    "nenalezeno": true
   }
  },

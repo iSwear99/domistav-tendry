@@ -1,12 +1,12 @@
 {
  "meta": {
-  "updated": "2026-12-23T14:39:47+00:00",
+  "updated": "2026-12-24T14:39:25+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 0,
-  "celkem": 689,
+  "posouzeno_nyni": 1,
+  "celkem": 690,
   "counts": {
    "ano": 307,
-   "ne": 249,
+   "ne": 250,
    "nejisto": 133
   },
   "errors": []
@@ -2719,6 +2719,10 @@
   "profil:pvu:44568657:P26V00007322": {
    "verdikt": "ano",
    "duvod": "Novostavby objektů – pozemní stavitelství"
+  },
+  "profil:pvu:75061074:P26V00007351": {
+   "verdikt": "ne",
+   "duvod": "Ubytovací a stravovací služby, nikoli stavební práce"
   },
   "rvz:RVZ2600113957": {
    "verdikt": "ano",
