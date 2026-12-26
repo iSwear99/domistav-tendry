@@ -111,7 +111,7 @@
   "profile_url": "https://zakazky.cenakhk.cz/profile_display_2.html",
   "dist_km": 4,
   "loc_unknown": false,
-  "url_dead": 5,
+  "url_dead": 6,
   "link_dead": true
  },
  {
@@ -139,7 +139,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-25",
+  "nen_detail": "2026-12-26",
   "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalé vojenské nemocnice, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova vojenské nemocnice s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. V rámci plnění nebude realizována oprava střechy severního křídla budovy. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
  },
  {
@@ -152,7 +152,7 @@
    "45000000"
   ],
   "nuts": [],
-  "value": 119214716.0,
+  "value": null,
   "published": "2026-12-21",
   "deadline": "2027-01-26T08:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027152",
@@ -163,12 +163,10 @@
   "kind": "VZ",
   "kw_match": false,
   "no_nuts": false,
-  "no_value": false,
+  "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2026-12-25",
-  "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalých jezdeckých kasáren, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova kasáren s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace.  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 10:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
+  "loc_unknown": false
  },
  {
   "id": "profil:pvu:75061074:P26V00007351",
@@ -623,7 +621,7 @@
   "profile_url": "https://zakazky.trutnov.cz/profile_display_2.html",
   "dist_km": 43,
   "loc_unknown": false,
-  "url_dead": 5,
+  "url_dead": 6,
   "link_dead": true
  },
  {
@@ -1228,9 +1226,7 @@
   "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2026-12-25",
-  "predmet": "Předmětem plnění veřejné zakázky je realizace 1. etapy rekonstrukce vnitřních stájí v objektu S1 v areálu Dostihového závodiště v Pardubicích, která zahrnuje stavební úpravy stájí č. 3 a 4. V rámci stavebních úprav budou provedeny nové betonové podlahy s gumovou nášlapnou vrstvou, demontáž stávajících a montáž nových stájových boxů pro koně s ocelovou nosnou konstrukcí a dřevěnou či ocelovou výplní a vybudování umýváren pro koně. Dále dojde k úpravě osazení vstupních vrat včetně souvisejících nosných ocelových konstrukcí a základových patek, výměně výplní otvorů na severní straně objektu a odstranění a novému vyzdění severního obvodového zdiva z pórobetonových tvárnic, které bude opatřeno silikonovou omítkou. Součástí prací bude rovněž doplnění odvětrávání vnitřních prostor pomocí samočinných větracích hlavic a provedení nových rozvodů elektroinstalace, vnitřního vodovodu a splaškové areálové kanalizace."
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600302719",
@@ -1364,7 +1360,7 @@
   "expired": false,
   "dist_km": 19,
   "loc_unknown": false,
-  "nen_detail": "2026-12-25",
+  "nen_detail": "2026-12-26",
   "predmet": "Zajištění dodavatele plynařských prací v bytových domech ve vlastnictví statutárního města Pardubic na základě rámcové smlouvy, uzavřené mezi zadavatelem a vybraným dodavatelem.   Veškeré práce budou provedeny v rozsahu odpovídajícímu předpokládanému účelu a využití, za dodržení kvalitativních podmínek a jakosti, ve smyslu příslušných ČSN a prováděcích předpisů (bezpečnostní, hygienické a požární), platných v době zhotovení DÍLA, dále v souladu se  zákonem č. 283\\u002F2021 Sb., stavební zákon, ve znění pozdějších předpisů (dále též „stavební zákon“) a dále dle platných prováděcích vyhlášek a dle souvisejících předpisů platných a účinných v době realizace DÍLA, v souladu s předpisy o ochraně zdraví v platném znění, zák. č. 541\\u002F2020 Sb., o odpadech a vyhl. č. 8\\u002F2021 Sb., o Katalogu odpadů a posuzování vlastností odpadů (Katalog odpadů) a s předpisy o bezpečnosti staveb a technických zařízení.  Předmětem smlouvy bude závazek dodavatele poskytovat objednateli výkony spočívající v provádění prací při opravách a údržbě bytového fondu v majetku objednatele dle jednotlivých objednávek zadaných pověřenými zaměstnanci objednatele, jak je dále specifikováno, a závazek objednatele řá"
  },
  {
@@ -8367,6 +8363,52 @@
   "loc_unknown": false
  },
  {
+  "id": "rvz:RVZ2600288147",
+  "source": "profil:pardubice",
+  "title": "Rekonstrukce zastávky MHD – Jesničánky točna, směr do centra",
+  "authority": "Statutární město Pardubice",
+  "authority_ico": "00274046",
+  "cpv": [
+   "45233100"
+  ],
+  "nuts": [],
+  "value": null,
+  "published": "2026-10-02",
+  "deadline": "2026-10-13T09:00:00",
+  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031902",
+  "place": "",
+  "state": "dokončen",
+  "site_visit": "",
+  "clarifications": 0,
+  "kind": "VZMR",
+  "bidders": [
+   {
+    "nazev": "MIROS Pardubice a.s.",
+    "ico": "27523934",
+    "cena": 1570740.93,
+    "vyloucen": false
+   },
+   {
+    "nazev": "SMOLA HK a.s.",
+    "ico": "09137912",
+    "cena": 1628249.82,
+    "vyloucen": false
+   },
+   {
+    "nazev": "ROJAR s.r.o.",
+    "ico": "02851873",
+    "cena": 1391170.18,
+    "vyloucen": false
+   }
+  ],
+  "kw_match": true,
+  "no_nuts": false,
+  "no_value": true,
+  "expired": true,
+  "dist_km": 19,
+  "loc_unknown": false
+ },
+ {
   "id": "rvz:RVZ2600288327",
   "source": "profil:pardubice",
   "title": "ZŠ Ohrazenice – oprava střechy nad přístavbou",
@@ -8418,52 +8460,6 @@
    }
   ],
   "kw_match": false,
-  "no_nuts": false,
-  "no_value": true,
-  "expired": true,
-  "dist_km": 19,
-  "loc_unknown": false
- },
- {
-  "id": "rvz:RVZ2600288147",
-  "source": "profil:pardubice",
-  "title": "Rekonstrukce zastávky MHD – Jesničánky točna, směr do centra",
-  "authority": "Statutární město Pardubice",
-  "authority_ico": "00274046",
-  "cpv": [
-   "45233100"
-  ],
-  "nuts": [],
-  "value": null,
-  "published": "2026-10-02",
-  "deadline": "2026-10-13T09:00:00",
-  "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00031902",
-  "place": "",
-  "state": "dokončen",
-  "site_visit": "",
-  "clarifications": 0,
-  "kind": "VZMR",
-  "bidders": [
-   {
-    "nazev": "MIROS Pardubice a.s.",
-    "ico": "27523934",
-    "cena": 1570740.93,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SMOLA HK a.s.",
-    "ico": "09137912",
-    "cena": 1628249.82,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ROJAR s.r.o.",
-    "ico": "02851873",
-    "cena": 1391170.18,
-    "vyloucen": false
-   }
-  ],
-  "kw_match": true,
   "no_nuts": false,
   "no_value": true,
   "expired": true,
@@ -216451,7 +216447,7 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2026-12-24"
+  "lhuta_kontrola": "2026-12-26"
  },
  {
   "id": "profil:sken-00268097:P26V00000014",
@@ -219488,7 +219484,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2026-12-24"
+  "lhuta_kontrola": "2026-12-26"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -220782,7 +220778,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2026-12-24"
+  "lhuta_kontrola": "2026-12-26"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -222932,7 +222928,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2026-12-24",
+  "lhuta_kontrola": "2026-12-26",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
