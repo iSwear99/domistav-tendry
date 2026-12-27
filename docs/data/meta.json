@@ -1,17 +1,22 @@
 {
- "last_isvz": "2026-12-20",
- "updated": "2026-12-26T14:01:02+00:00",
+ "last_isvz": "2026-12-27",
+ "updated": "2026-12-27T11:01:02+00:00",
  "counts": {
-  "total": 8670,
-  "vz": 5353,
-  "vzmr": 3317,
-  "active": 65,
-  "changed": 191,
+  "total": 8671,
+  "vz": 5359,
+  "vzmr": 3312,
+  "active": 67,
+  "changed": 192,
   "competition": 1641,
   "previous": 8670
  },
  "errors": [
-  "proklik spravazeleznic.cz: <urlopen error timed out>",
-  "proklik zakazky.spravazeleznic.cz: <urlopen error timed out>"
+  "profil:hradec-kralove: Stažení selhalo: https://www.tenderarena.cz/profily/hradeckralove/XMLdataVZ?od=28092026&do=27122026: HTTP Error 429: Too Many Requests",
+  "profil:nove-mesto-nm: Stažení selhalo: https://www.egordion.cz/nabidkaGORDION/profilNmnm/XMLdataVZ?od=28092026&do=27122026: HTTP Error 429: Too Many Requests",
+  "profil:horice: Stažení selhalo: https://tenderarena.cz/dodavatel/seznam-profilu-zadavatelu/detail/Z0000671/XMLdataVZ?od=28092026&do=27122026: HTTP Error 429: Too Many Requests",
+  "profil:upice: Stažení selhalo: https://tenderarena.cz/profily/00278386/XMLdataVZ?od=28092026&do=27122026: HTTP Error 429: Too Many Requests",
+  "profil:lazne-bohdanec: Stažení selhalo: https://www.tenderarena.cz/profily/LazneBohdanec/XMLdataVZ?od=28092026&do=27122026: HTTP Error 429: Too Many Requests",
+  "pvu: /externi-zakazka/uceeb-firewall-01-2027: Stažení selhalo: https://www.vhodne-uverejneni.cz/externi-zakazka/uceeb-firewall-01-2027: HTTP Error 401: Unauthorized",
+  "pvu: /externi-zakazka/velke-albrechtice-275-vazaci-prostredky-1: Stažení selhalo: https://www.vhodne-uverejneni.cz/externi-zakazka/velke-albrechtice-275-vazaci-prostredky-1: HTTP Error 401: Unauthorized"
  ]
 }
