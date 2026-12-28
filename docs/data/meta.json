@@ -1,14 +1,14 @@
 {
  "last_isvz": "2026-12-28",
- "updated": "2026-12-28T12:13:35+00:00",
+ "updated": "2026-12-28T12:20:09+00:00",
  "counts": {
-  "total": 8678,
-  "vz": 5363,
-  "vzmr": 3315,
-  "active": 71,
-  "changed": 199,
-  "competition": 1647,
-  "previous": 8670
+  "total": 8671,
+  "vz": 5359,
+  "vzmr": 3312,
+  "active": 67,
+  "changed": 192,
+  "competition": 1642,
+  "previous": 8671
  },
  "errors": [
   "pvu: /externi-zakazka/uceeb-firewall-01-2027: Stažení selhalo: https://www.vhodne-uverejneni.cz/externi-zakazka/uceeb-firewall-01-2027: HTTP Error 401: Unauthorized",

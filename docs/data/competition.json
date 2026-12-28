@@ -1,48 +1,5 @@
 [
  {
-  "id": "rvz:RVZ2600294435",
-  "source": "profil:sken-00271055",
-  "title": "Celková revitalizace veřejného osvětlení v městysu Trhová Kamenice",
-  "authority": "Městys Trhová Kamenice",
-  "authority_ico": "00271055",
-  "winner": "Marek Cakl",
-  "winner_ico": "03460070",
-  "awarded": "2026-12-22",
-  "price_contracted": 2430856.33,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 45,
-  "loc_unknown": false,
-  "cpv": [],
-  "kind": "VZMR",
-  "kw_match": true,
-  "url": "https://www.profilyzadavatelu.cz/profil/mestrhkam",
-  "bidders": [
-   {
-    "nazev": "Marek Cakl",
-    "ico": "03460070",
-    "cena": 2430856.33,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Vladimír Hnízdo",
-    "ico": "72813521",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "Údaje, doklady, vzorky nebo modely předložené účastníkem zadávacího řízení nesplňují zadávací podmínky"
-   },
-   {
-    "nazev": "ELKOPO, s.r.o.",
-    "ico": "27531198",
-    "cena": null,
-    "vyloucen": true,
-    "duvod": "Údaje, doklady, vzorky nebo modely předložené účastníkem zadávacího řízení nesplňují zadávací podmínky"
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600288147",
   "source": "profil:pardubice",
   "title": "Rekonstrukce zastávky MHD – Jesničánky točna, směr do centra",
@@ -156,150 +113,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/40802006"
  },
  {
-  "id": "profil:sken-49534955:VZ-19397",
-  "source": "profil:sken-49534955",
-  "title": "Výmalba objektu Klášter Domova Rožďalovice, poskytovatel sociálních služeb II.",
-  "authority": "Domov Rožďalovice, poskytovatel sociálních služeb",
-  "authority_ico": "49534955",
-  "winner": "Astena interiér, s.r.o.",
-  "winner_ico": "28849761",
-  "awarded": "2026-12-14",
-  "price_contracted": 1450667.19,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 45,
-  "loc_unknown": false,
-  "cpv": [
-   "45442100"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://zakazky.kr-stredocesky.cz/profile_display_193.html",
-  "bidders": [
-   {
-    "nazev": "Astena interiér, s.r.o.",
-    "ico": "28849761",
-    "cena": 1450667.19,
-    "vyloucen": false
-   },
-   {
-    "nazev": "David Klement",
-    "ico": "72836733",
-    "cena": 0.0,
-    "vyloucen": true,
-    "duvod": "nepodal nabídku"
-   },
-   {
-    "nazev": "Jiří Chovanec",
-    "ico": "07382847",
-    "cena": 0.0,
-    "vyloucen": true,
-    "duvod": "nepodal nabídku"
-   },
-   {
-    "nazev": "SorTex.tsf, s.r.o.",
-    "ico": "23655089",
-    "cena": 1831669.96,
-    "vyloucen": true,
-    "duvod": "podal neúplnou nebo nepřijatelnou nabídku"
-   }
-  ]
- },
- {
-  "id": "profil:sken-48161110:VZ-6540",
-  "source": "profil:sken-48161110",
-  "title": "Úprava dispozic suterénu - Dům hudby Pardubice",
-  "authority": "Konzervatoř Pardubice",
-  "authority_ico": "48161110",
-  "winner": "Galand CZ s.r.o.",
-  "winner_ico": "02943891",
-  "awarded": "2026-12-10",
-  "price_contracted": 338333.69,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": 19,
-  "loc_unknown": false,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://zakazky.pardubickykraj.cz/profile_display_4291.html",
-  "bidders": [
-   {
-    "nazev": "BANYA art s.r.o.",
-    "ico": "22293787",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "EVOSTA s.r.o.",
-    "ico": "03054225",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Galand CZ s.r.o.",
-    "ico": "02943891",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Hozijiv s.r.o.",
-    "ico": "06111092",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MIGBAU s.r.o.",
-    "ico": "08742715",
-    "cena": null,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STAFI FINALIZACE STAVEB s.r.o.",
-    "ico": "25968203",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
- },
- {
-  "id": "rvz:RVZ2600300638",
-  "source": "profil:sken-25702556",
-  "title": "Dodávka serverů pro výstavbu produkčního clusteru platformy SAP HANA",
-  "authority": "ČEPS, a.s.",
-  "authority_ico": "25702556",
-  "winner": "ELSO PHILIPS SERVICE, spol. s r.o.",
-  "winner_ico": "48113336",
-  "awarded": "2026-12-10",
-  "price_contracted": 8882826.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "48820000"
-  ],
-  "kind": "VZ",
-  "kw_match": true,
-  "url": "https://www.egordion.cz/nabidkaGORDION/profilCEPS",
-  "bidders": [
-   {
-    "nazev": "ELSO PHILIPS SERVICE, spol. s r.o.",
-    "ico": "48113336",
-    "cena": null,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600300170",
   "source": "profil:hradec-kralove",
   "title": "Upgrade Flowmon",
@@ -330,7 +143,7 @@
  },
  {
   "id": "rvz:RVZ2600112028",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – stavba",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -349,7 +162,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "KERSON spol. s r.o.",
@@ -417,7 +230,7 @@
  },
  {
   "id": "rvz:RVZ2600110411",
-  "source": "profil:sken-00268810",
+  "source": "profil:hradec-kralove",
   "title": "Výstavba MŠ Podzámčí II v Hradci Králové",
   "authority": "Statutární město Hradec Králové",
   "authority_ico": "00268810",
@@ -436,7 +249,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/hradeckralove",
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
   "bidders": [
    {
     "nazev": "VALC, s.r.o.",
@@ -3990,6 +3803,48 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600296428",
+  "source": "isvz",
+  "title": "OPRAVA KOUPELNY PRO IMOBILNÍ UŽIVATELE",
+  "authority": "Domov pro seniory Heřmanův Městec",
+  "authority_ico": "70876258",
+  "winner": "Instal Hanousek s.r.o.",
+  "winner_ico": "06671918",
+  "awarded": "2026-11-02",
+  "price_contracted": 464013.11,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "45000000"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/927375",
+  "bidders": [
+   {
+    "nazev": "Instal Hanousek s.r.o.",
+    "ico": "06671918",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   },
+   {
+    "nazev": "RONING spol. s r.o.",
+    "ico": "62028405",
+    "cena": null,
+    "poradi": null,
+    "vybran": false,
+    "vyloucen": false
+   }
+  ],
+  "registr_url": "https://smlouvy.gov.cz/smlouva/40165793"
+ },
+ {
   "id": "rvz:RVZ2600296653",
   "source": "isvz",
   "title": "Hospitál Kuks, restaurování faksimile sochy alegorie Náboženství",
@@ -4306,45 +4161,6 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/40180253"
- },
- {
-  "id": "rvz:RVZ2600296428",
-  "source": "profil:sken-70876258",
-  "title": "OPRAVA KOUPELNY PRO IMOBILNÍ UŽIVATELE",
-  "authority": "Domov pro seniory Heřmanův Městec",
-  "authority_ico": "70876258",
-  "winner": "Instal Hanousek s.r.o.",
-  "winner_ico": "06671918",
-  "awarded": "2026-11-02",
-  "price_contracted": 464013.11,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "45000000"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://tenderarena.cz/profily/domovhm",
-  "bidders": [
-   {
-    "nazev": "Instal Hanousek s.r.o.",
-    "ico": "06671918",
-    "cena": 464013.11,
-    "vyloucen": false,
-    "vybran": true
-   },
-   {
-    "nazev": "RONING spol. s r.o.",
-    "ico": "62028405",
-    "cena": 503127.9,
-    "vyloucen": false
-   }
-  ],
-  "registr_url": "https://smlouvy.gov.cz/smlouva/40165793"
  },
  {
   "id": "rvz:RVZ2600287102",
@@ -21742,37 +21558,6 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38905906"
  },
  {
-  "id": "rvz:RVZ2600097510",
-  "source": "profil:sken-00497070",
-  "title": "Modernizace SŠAI – pořízení a instalace AVT a IT",
-  "authority": "Střední odborná škola automobilní, informatiky  a Gymnázium",
-  "authority_ico": "00497070",
-  "winner": "CSF, s.r.o.",
-  "winner_ico": "25289462",
-  "awarded": "2026-07-24",
-  "price_contracted": 23131551.5,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "30214000"
-  ],
-  "kind": "VZ",
-  "kw_match": true,
-  "url": "https://tenderarena.cz/profily/skolahostivar",
-  "bidders": [
-   {
-    "nazev": "CSF, s.r.o.",
-    "ico": "25289462",
-    "cena": 23131551.5,
-    "vyloucen": false
-   }
-  ]
- },
- {
   "id": "rvz:RVZ2600099482",
   "source": "isvz",
   "title": "26-108 Chrast – částečná výměna oplocení, realizace",
@@ -24218,6 +24003,38 @@
   "registr_url": "https://smlouvy.gov.cz/smlouva/38626956"
  },
  {
+  "id": "rvz:RVZ2600110036",
+  "source": "isvz",
+  "title": "OBNOVA TEXTILNÍCH TAPET V SALONKU",
+  "authority": "Domov pro seniory Heřmanův Městec",
+  "authority_ico": "70876258",
+  "winner": "Kmošek&Kmošek s.r.o.",
+  "winner_ico": "10940260",
+  "awarded": "2026-07-14",
+  "price_contracted": 425600.0,
+  "estimated": false,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 30,
+  "loc_unknown": false,
+  "cpv": [
+   "45432220"
+  ],
+  "kind": "VZ",
+  "kw_match": false,
+  "url": "https://tenderarena.cz/dodavatel/zakazka/902915",
+  "bidders": [
+   {
+    "nazev": "Kmošek&Kmošek s.r.o.",
+    "ico": "10940260",
+    "cena": null,
+    "poradi": null,
+    "vybran": true,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600109528",
   "source": "isvz",
   "title": "VP č. 3 z RD č. 25105002564 Opravy a servisní údržby elektrocentrál Perkins",
@@ -24321,38 +24138,6 @@
    }
   ],
   "value": 1259970.0
- },
- {
-  "id": "rvz:RVZ2600110036",
-  "source": "profil:sken-70876258",
-  "title": "OBNOVA TEXTILNÍCH TAPET V SALONKU",
-  "authority": "Domov pro seniory Heřmanův Městec",
-  "authority_ico": "70876258",
-  "winner": "Kmošek & Kmošek s.r.o.",
-  "winner_ico": "10940260",
-  "awarded": "2026-07-14",
-  "price_contracted": 425600.0,
-  "estimated": false,
-  "value": null,
-  "price_paid": null,
-  "growth_pct": null,
-  "dist_km": null,
-  "loc_unknown": true,
-  "cpv": [
-   "45432220"
-  ],
-  "kind": "VZMR",
-  "kw_match": false,
-  "url": "https://tenderarena.cz/profily/domovhm",
-  "bidders": [
-   {
-    "nazev": "Kmošek & Kmošek s.r.o.",
-    "ico": "10940260",
-    "cena": 425600.0,
-    "vyloucen": false,
-    "vybran": true
-   }
-  ]
  },
  {
   "id": "rvz:RVZ2600086613",
@@ -26039,7 +25824,6 @@
   "awarded": "2026-07-03",
   "price_contracted": 10067839.0,
   "estimated": false,
-  "value": null,
   "price_paid": null,
   "growth_pct": null,
   "dist_km": 26,
@@ -27425,35 +27209,13 @@
    {
     "nazev": "ELEKTRO MOSEV spol. s r.o.",
     "ico": "42228573",
-    "cena": 14353695.0,
+    "cena": null,
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
-   },
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": 15444470.14,
-    "vyloucen": false
-   },
-   {
-    "nazev": "J. Pišta a spol., společnost s r.o.",
-    "ico": "00578894",
-    "cena": 17378719.0,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavhaus s.r.o.",
-    "ico": "04469739",
-    "cena": 14470659.0,
-    "vyloucen": false
    }
   ],
-  "value": 15630080.0,
-  "registr_url": "https://smlouvy.gov.cz/smlouva/38587392",
-  "slouceno": [
-   "profil:sken-67439918:VZ-12803"
-  ]
+  "value": 15630080.0
  },
  {
   "id": "rvz:RVZ2600106935",
@@ -55010,101 +54772,13 @@
    {
     "nazev": "PS - STAV Náchod s.r.o.",
     "ico": "28858531",
-    "cena": 13257647.38,
+    "cena": null,
     "poradi": 1,
     "vybran": true,
     "vyloucen": false
-   },
-   {
-    "nazev": "ASJ s.r.o.",
-    "ico": "25281861",
-    "cena": 18893914.09,
-    "vyloucen": false
-   },
-   {
-    "nazev": "B.C.M. company s.r.o.",
-    "ico": "07890869",
-    "cena": 14810661.89,
-    "vyloucen": false
-   },
-   {
-    "nazev": "ELEKTRO MOSEV spol. s r.o.",
-    "ico": "42228573",
-    "cena": 16340383.53,
-    "vyloucen": false
-   },
-   {
-    "nazev": "HAS STAVBY s.r.o.",
-    "ico": "28786556",
-    "cena": 15964355.76,
-    "vyloucen": false
-   },
-   {
-    "nazev": "KERSON spol. s r.o.",
-    "ico": "45536040",
-    "cena": 14257175.33,
-    "vyloucen": false
-   },
-   {
-    "nazev": "MARHOLD a.s.",
-    "ico": "15050050",
-    "cena": 16480256.94,
-    "vyloucen": false
-   },
-   {
-    "nazev": "PETRAlaan s.r.o.",
-    "ico": "04157010",
-    "cena": 19200332.23,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Solution Construction s.r.o.",
-    "ico": "17708095",
-    "cena": 15286309.91,
-    "vyloucen": false
-   },
-   {
-    "nazev": "SORMIG stavební společnost s.r.o.",
-    "ico": "09063463",
-    "cena": 16597794.3,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STATING s.r.o.",
-    "ico": "25963864",
-    "cena": 14225933.26,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Stavrecon Pardubice s.r.o.",
-    "ico": "05925801",
-    "cena": 15466666.55,
-    "vyloucen": false
-   },
-   {
-    "nazev": "STYLBAU, s.r.o.",
-    "ico": "25957481",
-    "cena": 13944994.25,
-    "vyloucen": false
-   },
-   {
-    "nazev": "TOMIreko a.s.",
-    "ico": "28359216",
-    "cena": 15618280.67,
-    "vyloucen": false
-   },
-   {
-    "nazev": "Václav Daněk",
-    "ico": "41250257",
-    "cena": 14764667.52,
-    "vyloucen": false
    }
   ],
-  "value": 16789075.25,
-  "registr_url": "https://smlouvy.gov.cz/smlouva/36498069",
-  "slouceno": [
-   "profil:sken-60884746:VZ-12235"
-  ]
+  "value": 16789075.25
  },
  {
   "id": "rvz:RVZ2600037485",

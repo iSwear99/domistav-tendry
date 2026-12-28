@@ -1,8 +1,8 @@
 {
  "meta": {
-  "updated": "2026-12-28T12:13:42+00:00",
+  "updated": "2026-12-28T12:20:24+00:00",
   "model": "claude-opus-5",
-  "posouzeno_nyni": 4,
+  "posouzeno_nyni": 0,
   "celkem": 694,
   "counts": {
    "ano": 310,
@@ -2656,6 +2656,10 @@
    "verdikt": "ano",
    "duvod": "Stavební úpravy budovy stájí, pozemní stavitelství"
   },
+  "profil:pvu:00274933:P26V00007234": {
+   "verdikt": "ano",
+   "duvod": "Rekonstrukce bytu v budově"
+  },
   "rvz:RVZ2600307009": {
    "verdikt": "ne",
    "duvod": "Rekonstrukce ulice – dopravní infrastruktura, ne pozemní stavby"
@@ -2700,6 +2704,10 @@
    "verdikt": "ne",
    "duvod": "Stavební příprava dobíjecích stanic, elektroinstalace"
   },
+  "profil:pvu:00270741:P26V00007292": {
+   "verdikt": "ano",
+   "duvod": "Vestavba do podkroví školy – pozemní stavitelství"
+  },
   "rvz:RVZ2600307706": {
    "verdikt": "ano",
    "duvod": "Oprava střechy a krovu budovy – pozemní stavitelství"
@@ -2735,14 +2743,6 @@
   "rvz:RVZ2600065124": {
    "verdikt": "ne",
    "duvod": "Oprava místní komunikace – silniční stavba"
-  },
-  "profil:pvu:00274933:P26V00007234": {
-   "verdikt": "ano",
-   "duvod": "Rekonstrukce bytu v budově"
-  },
-  "profil:pvu:00270741:P26V00007292": {
-   "verdikt": "ano",
-   "duvod": "Vestavba do podkroví školy – pozemní stavitelství"
   },
   "profil:sken-00269760:P26V00006446": {
    "verdikt": "ano",
