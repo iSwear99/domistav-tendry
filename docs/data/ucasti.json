@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated": "2026-12-27T14:14:43+00:00",
+  "updated": "2026-12-28T12:13:35+00:00",
   "count": 29,
   "vyhra": 13,
   "prohra": 15,
@@ -9,11 +9,11 @@
  "ucasti": {
   "rvz:RVZ2600112028": {
    "id": "rvz:RVZ2600112028",
-   "source": "profil:hradec-kralove",
+   "source": "profil:sken-00268810",
    "title": "ZŠ Sever, Lužická 1208, Hradec Králové – stavební úpravy pavilonu stravování – stavba",
    "authority": "Statutární město Hradec Králové",
    "authority_ico": "00268810",
-   "url": "https://www.tenderarena.cz/profily/hradeckralove",
+   "url": "https://tenderarena.cz/profily/hradeckralove",
    "kind": "VZ",
    "published": "2026-07-23",
    "deadline": "2026-09-09T10:00:00",
@@ -86,7 +86,7 @@
    "winner_ico": "25957481",
    "price_contracted": 25849474.38,
    "awarded": "2026-12-08",
-   "authority_profile": "https://www.tenderarena.cz/profily/hradeckralove",
+   "authority_profile": "https://tenderarena.cz/profily/hradeckralove",
    "vysledek": "prohra",
    "my": {
     "cena": null,
@@ -95,10 +95,10 @@
     "odstoupil": null
    },
    "winner_cena": null,
-   "ceny_kontrola": "2026-12-12",
    "slouceno": [
     "rvz:RVZ2600111940"
-   ]
+   ],
+   "ceny_kontrola": "2026-12-12"
   },
   "profil:sken-00274101:VZ-284": {
    "id": "profil:sken-00274101:VZ-284",
