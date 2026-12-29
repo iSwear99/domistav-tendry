@@ -1,7 +1,7 @@
 {
  "meta": {
-  "updated": "2026-12-28T18:58:05+00:00",
-  "zd": 726,
+  "updated": "2026-12-29T15:39:43+00:00",
+  "zd": 727,
   "zpravy": 1642,
   "novych": 0,
   "errors": []
@@ -2254,6 +2254,9 @@
    "nenalezeno": true
   },
   "profil:pvu:75061074:P26V00007351": {
+   "nenalezeno": true
+  },
+  "profil:pvu:14801663:P26V00007367": {
    "nenalezeno": true
   }
  },
