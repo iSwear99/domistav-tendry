@@ -229,6 +229,35 @@
   ]
  },
  {
+  "id": "rvz:RVZ2600290363",
+  "source": "profil:hradec-kralove",
+  "title": "Dodávka 80 000 ks nábojů 9mm Luger FMJ 7,5g pro potřebu Městské policie Hradec Králové",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "STV ARMS, spol. s r.o.",
+  "winner_ico": "02223490",
+  "awarded": "2026-12-07",
+  "price_contracted": null,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZMR",
+  "kw_match": false,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "STV ARMS, spol. s r.o.",
+    "ico": "02223490",
+    "cena": 316000.0,
+    "vyloucen": false
+   }
+  ]
+ },
+ {
   "id": "rvz:RVZ2600110411",
   "source": "profil:hradec-kralove",
   "title": "Výstavba MŠ Podzámčí II v Hradci Králové",
@@ -9339,6 +9368,35 @@
    }
   ],
   "registr_url": "https://smlouvy.gov.cz/smlouva/39694897"
+ },
+ {
+  "id": "rvz:RVZ2600104716",
+  "source": "profil:hradec-kralove",
+  "title": "Hradec Králové – Městský kamerový systém – rekonstrukce dvou stávajících kamerových bodů a vybudování a integrace kamerových bodů Zamenhofova AUPARK, Katschnerka a S.K. Neumana / Kollárova",
+  "authority": "Statutární město Hradec Králové",
+  "authority_ico": "00268810",
+  "winner": "ASTOR-KOMPLEX s.r.o.",
+  "winner_ico": "47469781",
+  "awarded": "2026-09-25",
+  "price_contracted": null,
+  "estimated": false,
+  "value": null,
+  "price_paid": null,
+  "growth_pct": null,
+  "dist_km": 4,
+  "loc_unknown": false,
+  "cpv": [],
+  "kind": "VZMR",
+  "kw_match": true,
+  "url": "https://www.tenderarena.cz/profily/hradeckralove",
+  "bidders": [
+   {
+    "nazev": "ASTOR-KOMPLEX s.r.o.",
+    "ico": "47469781",
+    "cena": 1626700.0,
+    "vyloucen": false
+   }
+  ]
  },
  {
   "id": "rvz:RVZ2600121204",
