@@ -7743,6 +7743,13 @@
    "label": "hodnota",
    "old": "92 177 309 Kč",
    "new": "—"
+  },
+  {
+   "date": "2026-12-31",
+   "field": "value",
+   "label": "hodnota",
+   "old": "—",
+   "new": "92 177 309 Kč"
   }
  ],
  "rvz:RVZ2600307680": [
