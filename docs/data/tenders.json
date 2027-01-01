@@ -177,7 +177,7 @@
    "45000000"
   ],
   "nuts": [],
-  "value": 92177309.0,
+  "value": null,
   "published": "2026-12-22",
   "deadline": "2027-01-26T08:00:00",
   "url": "https://nen.nipez.cz/verejne-zakazky/detail-zakazky/N006-26-V00027153",
@@ -188,12 +188,10 @@
   "kind": "VZ",
   "kw_match": false,
   "no_nuts": false,
-  "no_value": false,
+  "no_value": true,
   "expired": false,
   "dist_km": 19,
-  "loc_unknown": false,
-  "nen_detail": "2027-01-01",
-  "predmet": "Předmětem zakázky je oprava střechy vč. komínů, krovů a krytin památkově chráněné budovy bývalé vojenské nemocnice, která je součástí bývalého pevnostního města Josefov vybudovaného v letech 1780-1790. Rozsáhlá dvoupatrová částečně podsklepená čtyřkřídlá budova vojenské nemocnice s velkým nádvořím se nachází ve východní části pevnostního komplexu Josefov. V rámci plnění nebude realizována oprava střechy severního křídla budovy. Předmět zakázky je podrobně specifikován přílohami této zadávací dokumentace  Prohlídka místa plnění se uskuteční dne  6. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí.  DALŠÍ PROHLÍDKA MÍSTA PLNĚNÍ se uskuteční dne 11. 1. 2027 od 11:00 hod., sraz na adrese: Masarykovo nám. 3, Josefov, Jaroměř, před hlavním vstupem do objektu z náměstí."
+  "loc_unknown": false
  },
  {
   "id": "rvz:RVZ2600307680",
@@ -217353,7 +217351,7 @@
   "dist_km": 40,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-javornice",
-  "lhuta_kontrola": "2027-01-01"
+  "lhuta_kontrola": "2026-12-31"
  },
  {
   "id": "profil:sken-00268097:P26V00000014",
@@ -220422,7 +220420,7 @@
   "dist_km": 32,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-chotovice",
-  "lhuta_kontrola": "2027-01-01"
+  "lhuta_kontrola": "2026-12-31"
  },
  {
   "id": "rvz:RVZ2600288140",
@@ -221733,7 +221731,7 @@
   "dist_km": 47,
   "loc_unknown": false,
   "profile_url": "https://www.vhodne-uverejneni.cz/profil/obec-rana",
-  "lhuta_kontrola": "2027-01-01"
+  "lhuta_kontrola": "2026-12-31"
  },
  {
   "id": "rvz:RVZ2600283802",
@@ -223883,7 +223881,7 @@
   "expired": false,
   "dist_km": 48,
   "loc_unknown": false,
-  "lhuta_kontrola": "2027-01-01",
+  "lhuta_kontrola": "2026-12-31",
   "profile_url": "https://www.e-zakazky.cz/Profil-Zadavatele/4f59a358-afe6-48b4-9a0f-9b1fd75784a1"
  },
  {
