@@ -7766,6 +7766,13 @@
    "label": "hodnota",
    "old": "—",
    "new": "119 214 716 Kč"
+  },
+  {
+   "date": "2027-01-01",
+   "field": "value",
+   "label": "hodnota",
+   "old": "119 214 716 Kč",
+   "new": "—"
   }
  ]
 }
