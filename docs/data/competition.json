@@ -1129,7 +1129,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://tenderarena.cz/profily/RSD",
+  "url": "https://www.tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "STRABAG SIS a.s.",
@@ -1302,7 +1302,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://tenderarena.cz/profily/RSD",
+  "url": "https://www.tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "STRABAG SIS a.s.",
@@ -7522,7 +7522,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/RSD",
+  "url": "https://www.tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "Skanska a.s.",
@@ -8432,7 +8432,7 @@
   ],
   "kind": "VZ",
   "kw_match": true,
-  "url": "https://tenderarena.cz/profily/RSD",
+  "url": "https://www.tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "Skanska a.s.",
@@ -33418,7 +33418,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://caslav.profilzadavatele-vz.cz/profile_cent_2633.html",
+  "url": "",
   "bidders": [
    {
     "nazev": "ROKOS STAVBY, s.r.o.",
@@ -40409,11 +40409,11 @@
   "authority": "Město Golčův Jeníkov",
   "authority_ico": "00267406",
   "winner": "TERMGAS s.r.o.",
-  "winner_ico": "26007967",
+  "winner_ico": "",
   "awarded": "2026-04-27",
   "price_contracted": 15289802.0,
   "estimated": false,
-  "value": 15432859.57,
+  "value": null,
   "price_paid": 15289801.95,
   "growth_pct": -0.0,
   "dist_km": 49,
@@ -42561,7 +42561,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://zakazky.liberec.cz/",
+  "url": "https://nen.nipez.cz/profil/MOVratislavice",
   "bidders": [
    {
     "nazev": "PEDASTA dopravní stavby, s.r.o.",
@@ -43358,7 +43358,7 @@
   ],
   "kind": "VZ",
   "kw_match": false,
-  "url": "https://tenderarena.cz/profily/RSD",
+  "url": "https://www.tenderarena.cz/profily/RSD",
   "bidders": [
    {
     "nazev": "SWIETELSKY stavební s.r.o.",
